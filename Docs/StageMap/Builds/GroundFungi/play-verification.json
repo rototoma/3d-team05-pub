@@ -1,0 +1,11 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "playCameraImage": "play.png",
+  "returnedToEditMode": true,
+  "runtimeErrorsAfterCursor276": 0,
+  "unityConsoleGroundTruthErrorsAfterPlay": 0,
+  "unityConsoleGroundTruthWarningsAfterPlay": 0,
+  "preCommitExitCode": 0,
+  "pipelineCommandCorrection": "play was rejected; editor_play and editor_stop succeeded",
+  "postPlayValidationPassed": true
+}

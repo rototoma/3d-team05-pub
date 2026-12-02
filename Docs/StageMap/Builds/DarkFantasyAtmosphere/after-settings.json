@@ -1,0 +1,25 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "sky": "Assets/06.Materials/StageMap/DarkFantasyAtmosphere/C_NightSky.mat",
+  "sun": {
+    "intensity": 1.02,
+    "color": "RGBA(0.796, 0.831, 0.906, 1.000)",
+    "rotation": "(38.00, 318.00, 0.00)",
+    "shadowStrength": 0.9
+  },
+  "ambient": {
+    "sky": "RGBA(0.388, 0.471, 0.553, 1.000)",
+    "equator": "RGBA(0.247, 0.322, 0.396, 1.000)",
+    "ground": "RGBA(0.145, 0.208, 0.286, 1.000)"
+  },
+  "fog": {
+    "fog": true,
+    "mode": "Linear",
+    "color": "RGBA(0.302, 0.384, 0.443, 1.000)",
+    "start": 24.0,
+    "end": 120.0
+  },
+  "profiles": [
+    "Assets/06.Materials/StageMap/DarkFantasyAtmosphere/C_DarkFantasy_Profile.asset"
+  ]
+}

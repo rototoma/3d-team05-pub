@@ -1,0 +1,11 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "modeEffectAttached": true,
+  "targetAssigned": true,
+  "priority": 20.0,
+  "weight": 1.0,
+  "isGlobal": true,
+  "aboveStageVolume": true,
+  "originalTeamScriptsUnchanged": true,
+  "saved": true
+}

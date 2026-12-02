@@ -1,0 +1,916 @@
+{
+  "props": [
+    {
+      "name": "North_HangingRootArch_Hero",
+      "active": true,
+      "bounds": "Center: (0.00, 16.95, 74.00), Extents: (14.50, 9.00, 2.00)",
+      "renderers": [
+        {
+          "name": "EA_Environment_Nature_Root_1e_LOD0",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "North_f9d79b18540781b409123d84f4042064_2100000"
+          ]
+        },
+        {
+          "name": "EA_Environment_Nature_Root_1e_LOD1",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "North_f9d79b18540781b409123d84f4042064_2100000"
+          ]
+        },
+        {
+          "name": "EA_Environment_Nature_Root_1e_LOD2",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "North_f9d79b18540781b409123d84f4042064_2100000"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "North_RootArch_Left",
+      "active": true,
+      "bounds": "Center: (-26.50, 14.58, 72.00), Extents: (10.55, 6.50, 5.47)",
+      "renderers": [
+        {
+          "name": "EA_Environment_Nature_Root_1c_LOD0",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "North_f9d79b18540781b409123d84f4042064_2100000"
+          ]
+        },
+        {
+          "name": "EA_Environment_Nature_Root_1c_LOD1",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "North_f9d79b18540781b409123d84f4042064_2100000"
+          ]
+        },
+        {
+          "name": "EA_Environment_Nature_Root_1c_LOD2",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "North_f9d79b18540781b409123d84f4042064_2100000"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "North_RootArch_Right",
+      "active": true,
+      "bounds": "Center: (28.00, 14.59, 77.00), Extents: (11.02, 7.50, 5.64)",
+      "renderers": [
+        {
+          "name": "EA_Environment_Nature_Root_1c_LOD0",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "North_f9d79b18540781b409123d84f4042064_2100000"
+          ]
+        },
+        {
+          "name": "EA_Environment_Nature_Root_1c_LOD1",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "North_f9d79b18540781b409123d84f4042064_2100000"
+          ]
+        },
+        {
+          "name": "EA_Environment_Nature_Root_1c_LOD2",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "North_f9d79b18540781b409123d84f4042064_2100000"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "East_StoneSpire_0",
+      "active": true,
+      "bounds": "Center: (80.00, 12.88, -28.00), Extents: (5.97, 6.50, 6.78)",
+      "renderers": [
+        {
+          "name": "EA01_Env_Clif_01a",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "East_SubtleSpireGlow_0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "East_StoneSpire_1",
+      "active": true,
+      "bounds": "Center: (82.00, 16.79, -12.00), Extents: (8.40, 10.00, 8.40)",
+      "renderers": [
+        {
+          "name": "EA01_Env_Clif_01b",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "East_SubtleSpireGlow_0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "East_StoneSpire_2",
+      "active": true,
+      "bounds": "Center: (80.00, 21.63, 4.00), Extents: (6.49, 13.50, 5.60)",
+      "renderers": [
+        {
+          "name": "EA01_Env_Clif_01c",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "East_SubtleSpireGlow_0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "East_StoneSpire_3",
+      "active": true,
+      "bounds": "Center: (82.00, 18.58, 21.00), Extents: (8.46, 8.50, 8.46)",
+      "renderers": [
+        {
+          "name": "EA01_Env_Clif_01a",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "East_SubtleSpireGlow_0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "East_StoneSpire_4",
+      "active": true,
+      "bounds": "Center: (80.00, 14.60, 37.00), Extents: (5.21, 5.50, 6.17)",
+      "renderers": [
+        {
+          "name": "EA01_Env_Clif_01b",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "East_SubtleSpireGlow_0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "South_LeafyCrown_Hero",
+      "active": true,
+      "bounds": "Center: (10.00, 11.27, -59.00), Extents: (5.25, 3.75, 3.00)",
+      "renderers": [
+        {
+          "name": "EA01_Env_Bush_02f",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "South_LeafyRevision_87e2e64dcf35a7d47918fad806aae690"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "South_RoundedBush_Left",
+      "active": true,
+      "bounds": "Center: (-18.00, 10.43, -58.00), Extents: (2.85, 2.35, 2.63)",
+      "renderers": [
+        {
+          "name": "EA01_Env_Bush_02b",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "South_LeafyRevision_87e2e64dcf35a7d47918fad806aae690"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "South_LowBush_Left",
+      "active": true,
+      "bounds": "Center: (-18.00, 5.82, -51.00), Extents: (2.33, 1.40, 2.04)",
+      "renderers": [
+        {
+          "name": "EA01_Env_Bush_02b",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "South_LeafyRevision_87e2e64dcf35a7d47918fad806aae690"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "South_BroadLeaves_Center",
+      "active": true,
+      "bounds": "Center: (5.00, 6.21, -51.00), Extents: (2.22, 1.45, 2.01)",
+      "renderers": [
+        {
+          "name": "EA_Swamp_Leaf_01c_PRE",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "South_LeafyRevision_87e2e64dcf35a7d47918fad806aae690"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "South_LowBush_Right",
+      "active": true,
+      "bounds": "Center: (15.00, 6.07, -51.00), Extents: (2.29, 1.55, 1.98)",
+      "renderers": [
+        {
+          "name": "EA01_Env_Bush_02b",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "South_LeafyRevision_87e2e64dcf35a7d47918fad806aae690"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "South_RoundStone_Left",
+      "active": true,
+      "bounds": "Center: (-18.00, 9.27, -65.00), Extents: (1.70, 1.15, 1.60)",
+      "renderers": [
+        {
+          "name": "EA01_Env_Rock_01b",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "South_LeafyRevision_87e2e64dcf35a7d47918fad806aae690"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "South_RoundStone_Center",
+      "active": true,
+      "bounds": "Center: (6.00, 8.22, -66.00), Extents: (1.87, 1.00, 1.87)",
+      "renderers": [
+        {
+          "name": "EA01_Env_Rock_01b",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "South_LeafyRevision_87e2e64dcf35a7d47918fad806aae690"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "South_RoundStone_Right",
+      "active": true,
+      "bounds": "Center: (15.00, 8.97, -66.00), Extents: (2.12, 1.10, 2.01)",
+      "renderers": [
+        {
+          "name": "EA01_Env_Rock_01b",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "South_LeafyRevision_87e2e64dcf35a7d47918fad806aae690"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "West_FallenTrunk_Hero",
+      "active": true,
+      "bounds": "Center: (-77.00, 14.06, -4.00), Extents: (2.69, 4.80, 12.77)",
+      "renderers": [
+        {
+          "name": "EA_Swamp_BrokenTree_01a_PRE",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "West_02eb900d31cf96241b49053a4faf08b8_2100000"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "West_FallenTrunk_North",
+      "active": true,
+      "bounds": "Center: (-77.00, 12.36, 23.00), Extents: (3.94, 5.08, 10.45)",
+      "renderers": [
+        {
+          "name": "EA_Swamp_BrokenTree_02a_PRE",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "West_02eb900d31cf96241b49053a4faf08b8_2100000"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "West_FallenTrunk_South",
+      "active": true,
+      "bounds": "Center: (-77.00, 10.68, -28.00), Extents: (3.76, 3.16, 8.92)",
+      "renderers": [
+        {
+          "name": "EA_Swamp_BrokenTree_01a_PRE",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "West_02eb900d31cf96241b49053a4faf08b8_2100000"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "West_BrokenSnag_0",
+      "active": true,
+      "bounds": "Center: (-84.00, 12.96, -41.00), Extents: (3.08, 5.78, 2.50)",
+      "renderers": [
+        {
+          "name": "EA_Swamp_BrokenTree_01a_PRE",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "West_02eb900d31cf96241b49053a4faf08b8_2100000"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "West_BrokenSnag_1",
+      "active": true,
+      "bounds": "Center: (-86.00, 15.86, -16.00), Extents: (3.82, 7.67, 3.80)",
+      "renderers": [
+        {
+          "name": "EA_Swamp_BrokenTree_02a_PRE",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "West_02eb900d31cf96241b49053a4faf08b8_2100000"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "West_BrokenSnag_2",
+      "active": true,
+      "bounds": "Center: (-84.00, 18.67, -1.00), Extents: (2.66, 9.54, 2.58)",
+      "renderers": [
+        {
+          "name": "EA_Swamp_BrokenTree_01a_PRE",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "West_02eb900d31cf96241b49053a4faf08b8_2100000"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "West_BrokenSnag_3",
+      "active": true,
+      "bounds": "Center: (-84.00, 14.92, 8.00), Extents: (3.54, 5.61, 3.54)",
+      "renderers": [
+        {
+          "name": "EA_Swamp_BrokenTree_02a_PRE",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "West_02eb900d31cf96241b49053a4faf08b8_2100000"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "West_BrokenSnag_4",
+      "active": true,
+      "bounds": "Center: (-84.00, 15.40, 37.00), Extents: (3.46, 7.72, 2.91)",
+      "renderers": [
+        {
+          "name": "EA_Swamp_BrokenTree_01a_PRE",
+          "enabled": true,
+          "active": true,
+          "materials": [
+            "West_02eb900d31cf96241b49053a4faf08b8_2100000"
+          ]
+        }
+      ]
+    }
+  ],
+  "existingForest": [
+    {
+      "name": "AncientTree_0",
+      "activeSelf": true,
+      "position": "(-79.64, 13.16, 20.04)",
+      "meshes": [
+        "EA03_Environment_Nature_Tree_1a_LOD0",
+        "EA03_Environment_Nature_Tree_1a_LOD1",
+        "EA03_Environment_Nature_Tree_1a_LOD2"
+      ]
+    },
+    {
+      "name": "AncientTree_1",
+      "activeSelf": true,
+      "position": "(-47.99, 13.83, 75.61)",
+      "meshes": [
+        "EA03_Environment_Nature_Tree_1a_LOD0",
+        "EA03_Environment_Nature_Tree_1a_LOD1",
+        "EA03_Environment_Nature_Tree_1a_LOD2"
+      ]
+    },
+    {
+      "name": "AncientTree_2",
+      "activeSelf": true,
+      "position": "(18.61, 13.19, 82.17)",
+      "meshes": [
+        "EA03_Environment_Nature_Tree_1a_LOD0",
+        "EA03_Environment_Nature_Tree_1a_LOD1",
+        "EA03_Environment_Nature_Tree_1a_LOD2"
+      ]
+    },
+    {
+      "name": "AncientTree_3",
+      "activeSelf": true,
+      "position": "(76.02, 13.22, 44.33)",
+      "meshes": [
+        "EA03_Environment_Nature_Tree_1a_LOD0",
+        "EA03_Environment_Nature_Tree_1a_LOD1",
+        "EA03_Environment_Nature_Tree_1a_LOD2"
+      ]
+    },
+    {
+      "name": "AncientTree_4",
+      "activeSelf": true,
+      "position": "(83.35, 12.66, -28.11)",
+      "meshes": [
+        "EA03_Environment_Nature_Tree_1a_LOD0",
+        "EA03_Environment_Nature_Tree_1a_LOD1",
+        "EA03_Environment_Nature_Tree_1a_LOD2"
+      ]
+    },
+    {
+      "name": "AncientTree_5",
+      "activeSelf": true,
+      "position": "(-74.29, 13.28, -46.32)",
+      "meshes": [
+        "EA03_Environment_Nature_Tree_1a_LOD0",
+        "EA03_Environment_Nature_Tree_1a_LOD1",
+        "EA03_Environment_Nature_Tree_1a_LOD2"
+      ]
+    },
+    {
+      "name": "AncientRoot_0",
+      "activeSelf": true,
+      "position": "(-62.77, 8.66, 16.51)",
+      "meshes": [
+        "EA_Swamp_Root_05a"
+      ]
+    },
+    {
+      "name": "AncientRoot_1",
+      "activeSelf": true,
+      "position": "(62.46, 7.09, 4.78)",
+      "meshes": [
+        "EA_Swamp_Root_05a"
+      ]
+    },
+    {
+      "name": "AncientRoot_2",
+      "activeSelf": true,
+      "position": "(-24.27, 6.79, 63.04)",
+      "meshes": [
+        "EA_Swamp_Root_05a"
+      ]
+    },
+    {
+      "name": "AncientRoot_3",
+      "activeSelf": true,
+      "position": "(42.94, 7.00, 55.06)",
+      "meshes": [
+        "EA_Swamp_Root_05a"
+      ]
+    },
+    {
+      "name": "RootCanopy_0",
+      "activeSelf": true,
+      "position": "(-59.72, 34.14, 3.84)",
+      "meshes": [
+        "EA_Environment_Nature_Root_1c_LOD0",
+        "EA_Environment_Nature_Root_1c_LOD1",
+        "EA_Environment_Nature_Root_1c_LOD2"
+      ]
+    },
+    {
+      "name": "RootCanopy_1",
+      "activeSelf": true,
+      "position": "(-62.69, 33.02, 38.36)",
+      "meshes": [
+        "EA_Environment_Nature_Root_1c_LOD0",
+        "EA_Environment_Nature_Root_1c_LOD1",
+        "EA_Environment_Nature_Root_1c_LOD2"
+      ]
+    },
+    {
+      "name": "RootCanopy_2",
+      "activeSelf": true,
+      "position": "(62.28, 33.37, 3.84)",
+      "meshes": [
+        "EA_Environment_Nature_Root_1c_LOD0",
+        "EA_Environment_Nature_Root_1c_LOD1",
+        "EA_Environment_Nature_Root_1c_LOD2"
+      ]
+    },
+    {
+      "name": "RootCanopy_3",
+      "activeSelf": true,
+      "position": "(59.31, 32.32, 38.36)",
+      "meshes": [
+        "EA_Environment_Nature_Root_1c_LOD0",
+        "EA_Environment_Nature_Root_1c_LOD1",
+        "EA_Environment_Nature_Root_1c_LOD2"
+      ]
+    },
+    {
+      "name": "GlowShelf_0",
+      "activeSelf": true,
+      "position": "(-52.00, 9.38, 14.00)",
+      "meshes": [
+        "EA_Swamp_Fungus_04a"
+      ]
+    },
+    {
+      "name": "GlowShelf_1",
+      "activeSelf": true,
+      "position": "(-52.98, 11.87, 20.07)",
+      "meshes": [
+        "EA_Swamp_Fungus_01a"
+      ]
+    },
+    {
+      "name": "GlowShelf_2",
+      "activeSelf": true,
+      "position": "(-52.00, 14.83, 20.60)",
+      "meshes": [
+        "EA_Swamp_Fungus_04a"
+      ]
+    },
+    {
+      "name": "GlowShelf_3",
+      "activeSelf": true,
+      "position": "(-52.98, 17.40, 26.67)",
+      "meshes": [
+        "EA_Swamp_Fungus_01a"
+      ]
+    },
+    {
+      "name": "GlowShelf_4",
+      "activeSelf": true,
+      "position": "(52.00, 10.34, 3.00)",
+      "meshes": [
+        "EA_Swamp_Fungus_04a"
+      ]
+    },
+    {
+      "name": "GlowShelf_5",
+      "activeSelf": true,
+      "position": "(52.98, 13.07, 3.53)",
+      "meshes": [
+        "EA_Swamp_Fungus_01a"
+      ]
+    },
+    {
+      "name": "GlowShelf_6",
+      "activeSelf": true,
+      "position": "(52.00, 15.95, 9.60)",
+      "meshes": [
+        "EA_Swamp_Fungus_04a"
+      ]
+    },
+    {
+      "name": "GlowShelf_7",
+      "activeSelf": true,
+      "position": "(52.98, 18.16, 10.13)",
+      "meshes": [
+        "EA_Swamp_Fungus_01a"
+      ]
+    },
+    {
+      "name": "SmallFungus_0_0",
+      "activeSelf": true,
+      "position": "(-33.01, 0.02, -15.90)",
+      "meshes": [
+        "EA01_Env_Mushroom_01"
+      ]
+    },
+    {
+      "name": "SmallFungus_0_1",
+      "activeSelf": true,
+      "position": "(-32.09, 0.09, -17.43)",
+      "meshes": [
+        "EA01_Env_Mushroom_03"
+      ]
+    },
+    {
+      "name": "SmallFungus_0_2",
+      "activeSelf": true,
+      "position": "(-34.49, 0.01, -17.90)",
+      "meshes": [
+        "EA01_Env_Mushroom_06"
+      ]
+    },
+    {
+      "name": "SmallFungus_0_3",
+      "activeSelf": true,
+      "position": "(-31.96, 0.09, -16.10)",
+      "meshes": [
+        "EA01_Env_Mushroom_01"
+      ]
+    },
+    {
+      "name": "FungalBounce_0",
+      "activeSelf": true,
+      "position": "(-33.00, 1.04, -17.00)",
+      "meshes": []
+    },
+    {
+      "name": "SmallFungus_1_0",
+      "activeSelf": true,
+      "position": "(-34.91, 0.01, 20.60)",
+      "meshes": [
+        "EA01_Env_Mushroom_01"
+      ]
+    },
+    {
+      "name": "SmallFungus_1_1",
+      "activeSelf": true,
+      "position": "(-36.38, 0.04, 18.89)",
+      "meshes": [
+        "EA01_Env_Mushroom_03"
+      ]
+    },
+    {
+      "name": "SmallFungus_1_2",
+      "activeSelf": true,
+      "position": "(-36.68, 0.02, 20.23)",
+      "meshes": [
+        "EA01_Env_Mushroom_06"
+      ]
+    },
+    {
+      "name": "SmallFungus_1_3",
+      "activeSelf": true,
+      "position": "(-34.79, 0.03, 20.99)",
+      "meshes": [
+        "EA01_Env_Mushroom_01"
+      ]
+    },
+    {
+      "name": "FungalBounce_1",
+      "activeSelf": true,
+      "position": "(-36.00, 1.02, 20.00)",
+      "meshes": []
+    },
+    {
+      "name": "SmallFungus_2_0",
+      "activeSelf": true,
+      "position": "(33.19, 0.00, 27.55)",
+      "meshes": [
+        "EA01_Env_Mushroom_01"
+      ]
+    },
+    {
+      "name": "SmallFungus_2_1",
+      "activeSelf": true,
+      "position": "(30.71, -0.02, 27.23)",
+      "meshes": [
+        "EA01_Env_Mushroom_03"
+      ]
+    },
+    {
+      "name": "SmallFungus_2_2",
+      "activeSelf": true,
+      "position": "(32.73, 0.00, 29.10)",
+      "meshes": [
+        "EA01_Env_Mushroom_06"
+      ]
+    },
+    {
+      "name": "SmallFungus_2_3",
+      "activeSelf": true,
+      "position": "(32.27, 0.02, 28.18)",
+      "meshes": [
+        "EA01_Env_Mushroom_01"
+      ]
+    },
+    {
+      "name": "FungalBounce_2",
+      "activeSelf": true,
+      "position": "(32.00, 1.00, 28.00)",
+      "meshes": []
+    },
+    {
+      "name": "SmallFungus_3_0",
+      "activeSelf": true,
+      "position": "(32.19, 0.13, -31.09)",
+      "meshes": [
+        "EA01_Env_Mushroom_01"
+      ]
+    },
+    {
+      "name": "SmallFungus_3_1",
+      "activeSelf": true,
+      "position": "(31.00, 0.47, -29.73)",
+      "meshes": [
+        "EA01_Env_Mushroom_03"
+      ]
+    },
+    {
+      "name": "SmallFungus_3_2",
+      "activeSelf": true,
+      "position": "(33.46, 0.47, -29.08)",
+      "meshes": [
+        "EA01_Env_Mushroom_06"
+      ]
+    },
+    {
+      "name": "SmallFungus_3_3",
+      "activeSelf": true,
+      "position": "(31.09, 0.26, -30.80)",
+      "meshes": [
+        "EA01_Env_Mushroom_01"
+      ]
+    },
+    {
+      "name": "FungalBounce_3",
+      "activeSelf": true,
+      "position": "(32.00, 1.32, -30.00)",
+      "meshes": []
+    },
+    {
+      "name": "SmallFungus_4_0",
+      "activeSelf": true,
+      "position": "(-7.98, 0.00, 35.27)",
+      "meshes": [
+        "EA01_Env_Mushroom_01"
+      ]
+    },
+    {
+      "name": "SmallFungus_4_1",
+      "activeSelf": true,
+      "position": "(-6.77, -0.02, 37.05)",
+      "meshes": [
+        "EA01_Env_Mushroom_03"
+      ]
+    },
+    {
+      "name": "SmallFungus_4_2",
+      "activeSelf": true,
+      "position": "(-6.21, 0.00, 35.87)",
+      "meshes": [
+        "EA01_Env_Mushroom_06"
+      ]
+    },
+    {
+      "name": "SmallFungus_4_3",
+      "activeSelf": true,
+      "position": "(-8.25, 0.02, 34.95)",
+      "meshes": [
+        "EA01_Env_Mushroom_01"
+      ]
+    },
+    {
+      "name": "FungalBounce_4",
+      "activeSelf": true,
+      "position": "(-7.00, 1.00, 36.00)",
+      "meshes": []
+    },
+    {
+      "name": "SmallFungus_5_0",
+      "activeSelf": true,
+      "position": "(34.75, 0.09, -0.69)",
+      "meshes": [
+        "EA01_Env_Mushroom_01"
+      ]
+    },
+    {
+      "name": "SmallFungus_5_1",
+      "activeSelf": true,
+      "position": "(37.21, 0.03, -0.15)",
+      "meshes": [
+        "EA01_Env_Mushroom_03"
+      ]
+    },
+    {
+      "name": "SmallFungus_5_2",
+      "activeSelf": true,
+      "position": "(35.39, 0.03, -1.98)",
+      "meshes": [
+        "EA01_Env_Mushroom_06"
+      ]
+    },
+    {
+      "name": "SmallFungus_5_3",
+      "activeSelf": true,
+      "position": "(35.55, 0.06, -1.33)",
+      "meshes": [
+        "EA01_Env_Mushroom_01"
+      ]
+    },
+    {
+      "name": "FungalBounce_5",
+      "activeSelf": true,
+      "position": "(36.00, 1.05, -1.00)",
+      "meshes": []
+    },
+    {
+      "name": "AmbientSpores",
+      "activeSelf": true,
+      "position": "(0.00, 3.00, 0.00)",
+      "meshes": []
+    },
+    {
+      "name": "GiantFungus_01",
+      "activeSelf": true,
+      "position": "(-59.90, 9.44, -3.61)",
+      "meshes": [
+        "C_BroadFungus_0"
+      ]
+    },
+    {
+      "name": "GiantFungus_02",
+      "activeSelf": true,
+      "position": "(-61.96, 8.67, 46.00)",
+      "meshes": [
+        "C_BroadFungus_1"
+      ]
+    },
+    {
+      "name": "GiantFungus_03",
+      "activeSelf": true,
+      "position": "(-15.22, 9.48, 64.00)",
+      "meshes": [
+        "C_BroadFungus_0"
+      ]
+    },
+    {
+      "name": "GiantFungus_04",
+      "activeSelf": true,
+      "position": "(30.48, 9.92, 61.73)",
+      "meshes": [
+        "C_BroadFungus_1"
+      ]
+    },
+    {
+      "name": "GiantFungus_05",
+      "activeSelf": true,
+      "position": "(60.21, 7.77, 22.75)",
+      "meshes": [
+        "C_BroadFungus_0"
+      ]
+    },
+    {
+      "name": "GiantFungus_06",
+      "activeSelf": true,
+      "position": "(57.71, 7.93, -21.89)",
+      "meshes": [
+        "C_BroadFungus_1"
+      ]
+    },
+    {
+      "name": "GiantFungus_07",
+      "activeSelf": true,
+      "position": "(-57.88, 7.91, -42.19)",
+      "meshes": [
+        "C_BroadFungus_0"
+      ]
+    },
+    {
+      "name": "GiantFungus_08",
+      "activeSelf": false,
+      "position": "(35.92, 8.30, -59.50)",
+      "meshes": [
+        "C_BroadFungus_1"
+      ]
+    },
+    {
+      "name": "HangingFungalVines",
+      "activeSelf": true,
+      "position": "(0.00, 0.00, 0.00)",
+      "meshes": [
+        "C_HangingFungalVines"
+      ]
+    }
+  ]
+}

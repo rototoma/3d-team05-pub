@@ -1,0 +1,32 @@
+{
+  "bridgeCorrections": [
+    {
+      "bridge": "B1_Wide_Deck_With_Sloped_Ends",
+      "skin": "B1_Reclaimed_Wooden_Bridge",
+      "visibleDeckHeight": 0.3788343,
+      "collisionHeight": 0.3788343,
+      "hiddenRampsRemoved": true
+    },
+    {
+      "bridge": "B2_Wide_Deck_With_Sloped_Ends",
+      "skin": "B2_Reclaimed_Wooden_Bridge",
+      "visibleDeckHeight": 0.3703746,
+      "collisionHeight": 0.3703746,
+      "hiddenRampsRemoved": true
+    },
+    {
+      "bridge": "B3_Wide_Deck_With_Sloped_Ends",
+      "skin": "B3_Reclaimed_Wooden_Bridge",
+      "visibleDeckHeight": 0.3788343,
+      "collisionHeight": 0.3788343,
+      "hiddenRampsRemoved": true
+    }
+  ],
+  "voxelSize": 0.04,
+  "buildHeightMesh": true,
+  "terrainUnchanged": true,
+  "hutGeometryAndCollidersUnchanged": true,
+  "sharedSourceAssetsUnchanged": true,
+  "tileSize": 64,
+  "agentClimb": 0.35
+}

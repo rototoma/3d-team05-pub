@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bdb54316be322e4ebc19f82ce2d9b96, type: 3}
+  m_Name: Augmentation_SpearOfLight
+  m_EditorClassIdentifier: Assembly-CSharp::AugmentationDataSO
+  _type: 0
+  _image: {fileID: 21300000, guid: c2768a9cd42c436ea17f7549e05eb55b, type: 3}
+  _nameText: "\uBE5B\uC758 \uCC3D"
+  _descriptionText: "\uADA4\uB3C4 \uAD11\uC120(Q) \uD0C0\uACA9\uB9C8\uB2E4 \uBE5B \uC2A4\uD0DD +{OrbitalLightStacksPerHit:0}"
+  _id: 106
+  _maxStack: 1
+  _targets: 4
+  _effectKinds: 8
+  _stats:
+  - _type: 132
+    _value: 2
+    _isPerStack: 0

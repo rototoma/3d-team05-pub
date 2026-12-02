@@ -1,0 +1,20 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "backup": "Temp/StageMap/GroundFungi/C-before-thinning-20261112-170815.unity",
+  "beforeCount": 100,
+  "afterCount": 50,
+  "forms": {
+    "V2": 17,
+    "V5": 17,
+    "V6": 16
+  },
+  "removedAnchors": 50,
+  "originalAnchorAndSizeChecksPassed": true,
+  "changedOtherComponents": [],
+  "addedOtherComponents": [],
+  "changedProtectedFiles": [],
+  "colliders": 0,
+  "lights": 0,
+  "sceneSaved": true,
+  "passed": true
+}

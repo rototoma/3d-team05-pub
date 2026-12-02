@@ -1,0 +1,5 @@
+PASS Case_Flat: ground contact 48/48; excluded-layer leaks=0
+PASS Case_Slope_24deg: ground contact 48/48; excluded-layer leaks=0
+PASS Case_HillCrest: ground contact 48/48; excluded-layer leaks=0
+PASS Case_Steps: ground contact 42/44; excluded-layer leaks=0
+PASS: four geometry cases rendered; 45-75 degree angle fade; world-up particles; shared decal materials; active gameplay scene preserved.

@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbf2d7cc47ecf9f418a00f2451e42dbf, type: 3}
+  m_Name: PlayerLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::SoundLibrarySO
+  _sounds:
+  - _key: PlayerGetHit
+    _clips:
+    - {fileID: 8300000, guid: f3ba437a0dfb7db41ae6a78d3af1e8b3, type: 3}
+    - {fileID: 8300000, guid: d240fd6818fb44e47920489280e75129, type: 3}
+    _volume: 0.7
+  - _key: PlayerLightToDark
+    _clips:
+    - {fileID: 8300000, guid: d8523a6533f8858488d79eac38d3ba0d, type: 3}
+    _volume: 0.2
+  - _key: PlayerLightToDarkDoubling
+    _clips:
+    - {fileID: 8300000, guid: fbed2ba2b5eed0a44b3dcb07bd96bcb1, type: 3}
+    _volume: 0.4
+  - _key: PlayerDarkToLight
+    _clips:
+    - {fileID: 8300000, guid: acdfff179e4756943bc56f612a868943, type: 3}
+    _volume: 0.4
+  - _key: PlayerDarkToLightDoubling
+    _clips:
+    - {fileID: 8300000, guid: 22c132b6e167dd648b220c84271e4b60, type: 3}
+    _volume: 0.4
+  - _key: PlayerChangeWeapon
+    _clips:
+    - {fileID: 8300000, guid: e2e87cf96d5963b49865b9de6549bb70, type: 3}
+    _volume: 0.4
+  - _key: PlayerHealthWarn
+    _clips:
+    - {fileID: 8300000, guid: 6d78865cf8452d34b8f88de6a94cbd04, type: 3}
+    _volume: 0.3
+  - _key: PlayerRespawn
+    _clips:
+    - {fileID: 8300000, guid: 46c2e3c50ff4c7a4b95cc532470f733e, type: 3}
+    _volume: 0.7

@@ -1,0 +1,35 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "isPlaying": false,
+  "geometryAndCollisionUnchanged": true,
+  "shaderErrors": [],
+  "shaders": [
+    {
+      "name": "Team05/StageMap/StylizedRamp",
+      "isSupported": true
+    },
+    {
+      "name": "Universal Render Pipeline/Particles/Unlit",
+      "isSupported": true
+    },
+    {
+      "name": "Team05/StageMap/AtmosphereSky",
+      "isSupported": true
+    }
+  ],
+  "passes": [
+    "UniversalForwardOnly",
+    "SHADOWCASTER",
+    "DepthOnly",
+    "DepthNormalsOnly"
+  ],
+  "materials": [
+    "Assets/06.Materials/StageMap/RoR2Study/C_SleepingWoods-C-Ground.mat",
+    "Assets/06.Materials/StageMap/RoR2Study/C_Stage_EA_Colorsheet.mat",
+    "Assets/06.Materials/StageMap/RoR2Study/C_Gimmick_Stone.mat",
+    "Assets/06.Materials/StageMap/RoR2Study/C_Gimmick_Gold.mat",
+    "Assets/06.Materials/StageMap/RoR2Study/C_DarkMist.mat",
+    "Assets/06.Materials/StageMap/RoR2Study/C_Preview_Player_Charcoal.mat"
+  ],
+  "pipeline": "Assets/Settings/PC_RPAsset.asset"
+}

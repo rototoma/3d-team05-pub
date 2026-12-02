@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57c99f4d8cd00584cb566ae348971aa8, type: 3}
+  m_Name: SandWormEliteDataSO
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterDataSO
+  _baseHealth: 800
+  _baseMoveSpeed: 0
+  _baseDamage: 20
+  _attackCoolTime: 5
+  _attackRange: 15
+  _baseExp: 7
+  _attackWindUpTime: 0
+  _attackRecoveryTime: 0.5
+  _attackAngle: 90
+  _damagedTime: 0.1
+  _damagedColor: {r: 1, g: 0, b: 0, a: 1}
+  _deathFadeDelay: 2
+  _deathFadeDuration: 2
+  _baseLightStack: 6
+  _lightStackDeclineTime: 8
+  _lightStackDeclineInterval: 2

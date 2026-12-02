@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "key": "LeftShift",
+      "mode": "Dark",
+      "switched": true,
+      "exposure": 0.6,
+      "filter": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "vignette": 0.1,
+      "timeScale": 1.0
+    },
+    {
+      "key": "RightShift",
+      "mode": "Light",
+      "switched": true,
+      "exposure": 0.6,
+      "filter": "RGBA(1.000, 0.970, 0.880, 1.000)",
+      "vignette": 0.1,
+      "timeScale": 1.0
+    }
+  ],
+  "lightGroundSrgbMean": 0.33117673993502211,
+  "darkGroundSrgbMean": 0.34492004716301,
+  "darkToLightRatio": 1.0414984072573585,
+  "sceneGroundNotBlackened": true
+}

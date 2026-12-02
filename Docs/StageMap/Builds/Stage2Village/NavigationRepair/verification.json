@@ -1,0 +1,145 @@
+{
+  "savedSceneReloaded": true,
+  "buildHeightMesh": true,
+  "voxelSize": 0.04,
+  "triangles": 3475,
+  "routeProbes": 83,
+  "samples": 13900,
+  "maximumHeightGap": 0.06483841,
+  "maximumCoarseGap": 0.286834657,
+  "unsupported": 0,
+  "disconnected": 0,
+  "bridgeControllerWalks": {
+    "flatDeckCrossings": 18,
+    "shoreToShoreCrossings": 6,
+    "records": [
+      {
+        "bridge": "B1_Wide_Deck_With_Sloped_Ends",
+        "lane": -1.8,
+        "sign": -1.0,
+        "flatFrames": 165,
+        "maximumGroundedFootGap": 0.080028
+      },
+      {
+        "bridge": "B1_Wide_Deck_With_Sloped_Ends",
+        "lane": -1.8,
+        "sign": 1.0,
+        "flatFrames": 167,
+        "maximumGroundedFootGap": 0.080028
+      },
+      {
+        "bridge": "B1_Wide_Deck_With_Sloped_Ends",
+        "lane": 0.0,
+        "sign": -1.0,
+        "flatFrames": 245,
+        "maximumGroundedFootGap": 0.080028
+      },
+      {
+        "bridge": "B1_Wide_Deck_With_Sloped_Ends",
+        "lane": 0.0,
+        "sign": 1.0,
+        "flatFrames": 247,
+        "maximumGroundedFootGap": 0.080028
+      },
+      {
+        "bridge": "B1_Wide_Deck_With_Sloped_Ends",
+        "lane": 1.8,
+        "sign": -1.0,
+        "flatFrames": 245,
+        "maximumGroundedFootGap": 0.080028
+      },
+      {
+        "bridge": "B1_Wide_Deck_With_Sloped_Ends",
+        "lane": 1.8,
+        "sign": 1.0,
+        "flatFrames": 247,
+        "maximumGroundedFootGap": 0.080028
+      },
+      {
+        "bridge": "B2_Wide_Deck_With_Sloped_Ends",
+        "lane": -1.8,
+        "sign": -1.0,
+        "flatFrames": 162,
+        "maximumGroundedFootGap": 0.08000383
+      },
+      {
+        "bridge": "B2_Wide_Deck_With_Sloped_Ends",
+        "lane": -1.8,
+        "sign": 1.0,
+        "flatFrames": 162,
+        "maximumGroundedFootGap": 0.08000383
+      },
+      {
+        "bridge": "B2_Wide_Deck_With_Sloped_Ends",
+        "lane": 0.0,
+        "sign": -1.0,
+        "flatFrames": 164,
+        "maximumGroundedFootGap": 0.08000383
+      },
+      {
+        "bridge": "B2_Wide_Deck_With_Sloped_Ends",
+        "lane": 0.0,
+        "sign": 1.0,
+        "flatFrames": 164,
+        "maximumGroundedFootGap": 0.08000383
+      },
+      {
+        "bridge": "B2_Wide_Deck_With_Sloped_Ends",
+        "lane": 1.8,
+        "sign": -1.0,
+        "flatFrames": 166,
+        "maximumGroundedFootGap": 0.08000383
+      },
+      {
+        "bridge": "B2_Wide_Deck_With_Sloped_Ends",
+        "lane": 1.8,
+        "sign": 1.0,
+        "flatFrames": 166,
+        "maximumGroundedFootGap": 0.08000383
+      },
+      {
+        "bridge": "B3_Wide_Deck_With_Sloped_Ends",
+        "lane": -1.8,
+        "sign": -1.0,
+        "flatFrames": 132,
+        "maximumGroundedFootGap": 0.080028
+      },
+      {
+        "bridge": "B3_Wide_Deck_With_Sloped_Ends",
+        "lane": -1.8,
+        "sign": 1.0,
+        "flatFrames": 135,
+        "maximumGroundedFootGap": 0.080028
+      },
+      {
+        "bridge": "B3_Wide_Deck_With_Sloped_Ends",
+        "lane": 0.0,
+        "sign": -1.0,
+        "flatFrames": 134,
+        "maximumGroundedFootGap": 0.080028
+      },
+      {
+        "bridge": "B3_Wide_Deck_With_Sloped_Ends",
+        "lane": 0.0,
+        "sign": 1.0,
+        "flatFrames": 137,
+        "maximumGroundedFootGap": 0.080028
+      },
+      {
+        "bridge": "B3_Wide_Deck_With_Sloped_Ends",
+        "lane": 1.8,
+        "sign": -1.0,
+        "flatFrames": 139,
+        "maximumGroundedFootGap": 0.080028
+      },
+      {
+        "bridge": "B3_Wide_Deck_With_Sloped_Ends",
+        "lane": 1.8,
+        "sign": 1.0,
+        "flatFrames": 140,
+        "maximumGroundedFootGap": 0.080028
+      }
+    ]
+  },
+  "visualSceneUnchanged": true
+}

@@ -1,0 +1,10 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "material": "Assets/06.Materials/StageMap/GroundDetail/C_ForestFloor.mat",
+  "shader": "Team05/StageMap/DetailedForestFloor",
+  "protectedFiles": 399,
+  "changedExistingFiles": [],
+  "sceneComponentsPreserved": true,
+  "shaderErrors": [],
+  "applied": true
+}

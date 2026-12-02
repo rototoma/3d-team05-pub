@@ -1,0 +1,21 @@
+{
+  "count": 16,
+  "checks": [
+    "all arrow slots eligible: Assets/03.Prefabs/Player/LightArrowVFX.prefab",
+    "all slots applied: Assets/03.Prefabs/Player/LightArrowVFX.prefab",
+    "all original shader properties, textures, UV, keywords, queues preserved: Assets/03.Prefabs/Player/LightArrowVFX.prefab",
+    "particle modules and attack scripts untouched: Assets/03.Prefabs/Player/LightArrowVFX.prefab",
+    "Undo restores every arrow slot: Assets/03.Prefabs/Player/LightArrowVFX.prefab",
+    "Redo restores graphic shaders: Assets/03.Prefabs/Player/LightArrowVFX.prefab",
+    "reapply reuses cache: Assets/03.Prefabs/Player/LightArrowVFX.prefab",
+    "original materials, shader graph, shaders and prefab unchanged: Assets/03.Prefabs/Player/LightArrowVFX.prefab",
+    "all arrow slots eligible: Assets/03.Prefabs/VFX/Attack/LightArrow.prefab",
+    "all slots applied: Assets/03.Prefabs/VFX/Attack/LightArrow.prefab",
+    "all original shader properties, textures, UV, keywords, queues preserved: Assets/03.Prefabs/VFX/Attack/LightArrow.prefab",
+    "particle modules and attack scripts untouched: Assets/03.Prefabs/VFX/Attack/LightArrow.prefab",
+    "Undo restores every arrow slot: Assets/03.Prefabs/VFX/Attack/LightArrow.prefab",
+    "Redo restores graphic shaders: Assets/03.Prefabs/VFX/Attack/LightArrow.prefab",
+    "reapply reuses cache: Assets/03.Prefabs/VFX/Attack/LightArrow.prefab",
+    "original materials, shader graph, shaders and prefab unchanged: Assets/03.Prefabs/VFX/Attack/LightArrow.prefab"
+  ]
+}

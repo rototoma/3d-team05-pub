@@ -1,0 +1,19 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "existingGeometryCollidersCharacterMaterialsAndProtectedFilesUnchanged": true,
+  "allowedExistingTransformChanges": [
+    "Directional Light.rotation"
+  ],
+  "componentFailures": [],
+  "characterMaterialBindingsUnchanged": true,
+  "protectedFilesUnchanged": true,
+  "newColliders": 0,
+  "largePropsOutsideBoundary": true,
+  "minimumLargePropClearance": 1.90564728,
+  "boundaryMistDensity": 0.146666661,
+  "boundaryMistInnerStart": 0.8,
+  "newMeshRenderers": 75,
+  "addedShadowCastingLights": 0,
+  "shaderErrors": [],
+  "saved": true
+}

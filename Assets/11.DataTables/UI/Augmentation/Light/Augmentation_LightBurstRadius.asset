@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bdb54316be322e4ebc19f82ce2d9b96, type: 3}
+  m_Name: Augmentation_LightBurstRadius
+  m_EditorClassIdentifier: Assembly-CSharp::AugmentationDataSO
+  _type: 0
+  _image: {fileID: 21300000, guid: be72ca0bbf7d4d59bc2048202c0eb8a6, type: 3}
+  _nameText: "\uAD11\uD718 \uD655\uC0B0"
+  _descriptionText: "\uBE5B \uD3ED\uBC1C \uBC18\uACBD +{LightBurstRadiusRate:%}"
+  _id: 104
+  _maxStack: 2
+  _targets: 8
+  _effectKinds: 1
+  _stats:
+  - _type: 120
+    _value: 0.8
+    _isPerStack: 1

@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbf2d7cc47ecf9f418a00f2451e42dbf, type: 3}
+  m_Name: UISoundLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::SoundLibrarySO
+  _sounds:
+  - _key: UI_Augment_OpenFlash
+    _clips:
+    - {fileID: 8300000, guid: 18b4526745a3cc847866441bd213354d, type: 3}
+    _volume: 0.17
+  - _key: UI_Augment_OpenRise
+    _clips:
+    - {fileID: 8300000, guid: 9bb548b0aa07d4a4899ca0dbd1e29053, type: 3}
+    _volume: 0.2
+  - _key: UI_Augment_CardAppear
+    _clips:
+    - {fileID: 8300000, guid: 8c495715ae31a734bad81151575fd9a8, type: 3}
+    _volume: 0.2
+  - _key: UI_Augment_CardHover
+    _clips:
+    - {fileID: 8300000, guid: 0789f330668e8e14ea75dc932e7f57cf, type: 3}
+    - {fileID: 8300000, guid: 152559ed64c71464489995d4d37b31cb, type: 3}
+    _volume: 0.25
+  - _key: UI_Augment_Select
+    _clips:
+    - {fileID: 8300000, guid: 9bb548b0aa07d4a4899ca0dbd1e29053, type: 3}
+    _volume: 0.3
+  - _key: UI_Augment_WaveArrive
+    _clips:
+    - {fileID: 8300000, guid: aa0690f684278844f897d5c2a5fe29a0, type: 3}
+    _volume: 0.5
+  - _key: UI_DeathBoard_Open
+    _clips:
+    - {fileID: 8300000, guid: b11e6ffa6f2c3434494ae7836b39d5fa, type: 3}
+    _volume: 0.8
+  - _key: UI_DeathBoard_CardAppear
+    _clips:
+    - {fileID: 8300000, guid: b3946ca05c3d57440b07bd1c4c19fe89, type: 3}
+    _volume: 0.2
+  - _key: UI_DeathBoard_CardHover
+    _clips:
+    - {fileID: 8300000, guid: 0a1a60f223cc0844eb93b86a239c93a4, type: 3}
+    _volume: 1
+  - _key: UI_DeathBoard_Select
+    _clips:
+    - {fileID: 8300000, guid: f98d957e56172554a9d01bcea3aa6b02, type: 3}
+    _volume: 0.7
+  - _key: UI_StageBanner_Sweep
+    _clips:
+    - {fileID: 8300000, guid: 8163999e074345a44bf0e261ed94b8f1, type: 3}
+    _volume: 0.5
+  - _key: UI_StageBanner_Bell
+    _clips:
+    - {fileID: 8300000, guid: 52af362e64f6d37498213af8cfee574f, type: 3}
+    _volume: 0.3
+  - _key: UI_StageBanner_Hide
+    _clips:
+    - {fileID: 8300000, guid: 10640d02518ad244c9322735ae5b0280, type: 3}
+    _volume: 0.5
+  - _key: UI_WaveBanner_Open
+    _clips:
+    - {fileID: 8300000, guid: 2b39caad1449e4b468359bb5442d6dbc, type: 3}
+    _volume: 0.7
+  - _key: UI_WaveBanner_Close
+    _clips:
+    - {fileID: 8300000, guid: 1b8731c56c248aa48b6eb43d636f3d8a, type: 3}
+    _volume: 0.8
+  - _key: UI_ClearBanner_Show
+    _clips:
+    - {fileID: 8300000, guid: f9ab0fde61d51c44ca72160338113eb6, type: 3}
+    _volume: 0.5
+  - _key: UI_HealthOrb_Heartbeat
+    _clips:
+    - {fileID: 8300000, guid: e7f767a9de80a7c40af7cf546ae8cad3, type: 3}
+    _volume: 0.56
+  - _key: UI_HealthOrb_HeartbeatSecond
+    _clips:
+    - {fileID: 8300000, guid: e7f767a9de80a7c40af7cf546ae8cad3, type: 3}
+    _volume: 0.468
+  - _key: UI_Button_Hover
+    _clips:
+    - {fileID: 8300000, guid: 0789f330668e8e14ea75dc932e7f57cf, type: 3}
+    - {fileID: 8300000, guid: 152559ed64c71464489995d4d37b31cb, type: 3}
+    _volume: 0.25

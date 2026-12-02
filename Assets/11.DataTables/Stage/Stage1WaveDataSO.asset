@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80c2bdb89f8ce7848b1b0a84bf1b6549, type: 3}
+  m_Name: Stage1WaveDataSO
+  m_EditorClassIdentifier: Assembly-CSharp::StageWaveDataSO
+  _stageName: "\uC81C 1 \uAD6C\uC5ED \xB7 \uC7A0\uB4E0 \uC232"
+  _enemyLevel: 1
+  _waves:
+  - _batches:
+    - _startTime: 0
+      _groups:
+      - _monsterPrefab: {fileID: 1451749575059944854, guid: 16f5bfc5431dd694e860ed9d2d7464e2, type: 3}
+        _count: 4
+    - _startTime: 8
+      _groups:
+      - _monsterPrefab: {fileID: 1451749575059944854, guid: 16f5bfc5431dd694e860ed9d2d7464e2, type: 3}
+        _count: 5
+    - _startTime: 16
+      _groups:
+      - _monsterPrefab: {fileID: 1451749575059944854, guid: 16f5bfc5431dd694e860ed9d2d7464e2, type: 3}
+        _count: 7
+    _guardianPrefab: {fileID: 0}
+  - _batches:
+    - _startTime: 0
+      _groups:
+      - _monsterPrefab: {fileID: 1451749575059944854, guid: 16f5bfc5431dd694e860ed9d2d7464e2, type: 3}
+        _count: 3
+      - _monsterPrefab: {fileID: 7991473517178992360, guid: cfbb556ab369de2499697e928dd56a56, type: 3}
+        _count: 3
+    - _startTime: 8
+      _groups:
+      - _monsterPrefab: {fileID: 1451749575059944854, guid: 16f5bfc5431dd694e860ed9d2d7464e2, type: 3}
+        _count: 4
+      - _monsterPrefab: {fileID: 7991473517178992360, guid: cfbb556ab369de2499697e928dd56a56, type: 3}
+        _count: 2
+    - _startTime: 16
+      _groups:
+      - _monsterPrefab: {fileID: 1451749575059944854, guid: 16f5bfc5431dd694e860ed9d2d7464e2, type: 3}
+        _count: 5
+      - _monsterPrefab: {fileID: 7991473517178992360, guid: cfbb556ab369de2499697e928dd56a56, type: 3}
+        _count: 3
+    _guardianPrefab: {fileID: 0}
+  - _batches:
+    - _startTime: 0
+      _groups:
+      - _monsterPrefab: {fileID: 1451749575059944854, guid: 16f5bfc5431dd694e860ed9d2d7464e2, type: 3}
+        _count: 3
+    - _startTime: 8
+      _groups:
+      - _monsterPrefab: {fileID: 1451749575059944854, guid: 16f5bfc5431dd694e860ed9d2d7464e2, type: 3}
+        _count: 2
+      - _monsterPrefab: {fileID: 7991473517178992360, guid: cfbb556ab369de2499697e928dd56a56, type: 3}
+        _count: 1
+    - _startTime: 16
+      _groups:
+      - _monsterPrefab: {fileID: 1451749575059944854, guid: 16f5bfc5431dd694e860ed9d2d7464e2, type: 3}
+        _count: 3
+      - _monsterPrefab: {fileID: 7991473517178992360, guid: cfbb556ab369de2499697e928dd56a56, type: 3}
+        _count: 1
+    _guardianPrefab: {fileID: 2818154203537100208, guid: 4bea8c9e66bca7945a1b9a2e8c7ac70e, type: 3}

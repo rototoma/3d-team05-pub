@@ -1,0 +1,22 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "isPlaying": true,
+  "hdr": true,
+  "postProcessing": true,
+  "playerGrounded": true,
+  "sky": "Assets/06.Materials/StageMap/DarkFantasyAtmosphere/C_NightSky.mat",
+  "bloomIntensity": 0.32,
+  "bloomThreshold": 1.1,
+  "exposure": 0.15,
+  "saturation": -8.0,
+  "lights": [
+    {
+      "name": "Atmosphere_ReadabilityFill",
+      "intensity": 0.12
+    },
+    {
+      "name": "Directional Light",
+      "intensity": 1.02
+    }
+  ]
+}

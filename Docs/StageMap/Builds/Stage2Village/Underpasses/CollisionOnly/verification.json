@@ -1,0 +1,127 @@
+{
+  "targets": [
+    "H1_West_MossRoof",
+    "H2_SouthWest_WarmWood",
+    "H4_East_MossRoof",
+    "H6_NorthEast_Weathered"
+  ],
+  "savedSceneReloaded": true,
+  "originalRouteProbes": 83,
+  "underHouseProbes": 32,
+  "controllerTraversals": 15,
+  "walks": [
+    {
+      "home": "H1_West_MossRoof",
+      "axis": 0,
+      "sign": -1.0,
+      "lane": 0.0,
+      "distance": 0.0001945519
+    },
+    {
+      "home": "H1_West_MossRoof",
+      "axis": 0,
+      "sign": 1.0,
+      "lane": 0.0,
+      "distance": 0.000192644569
+    },
+    {
+      "home": "H1_West_MossRoof",
+      "axis": 1,
+      "sign": -1.0,
+      "lane": 0.0,
+      "distance": 0.117188156
+    },
+    {
+      "home": "H1_West_MossRoof",
+      "axis": 1,
+      "sign": 1.0,
+      "lane": 0.0,
+      "distance": 0.0230464935
+    },
+    {
+      "home": "H2_SouthWest_WarmWood",
+      "axis": 0,
+      "sign": -1.0,
+      "lane": 0.0,
+      "distance": 0.000453948975
+    },
+    {
+      "home": "H2_SouthWest_WarmWood",
+      "axis": 0,
+      "sign": 1.0,
+      "lane": 0.0,
+      "distance": 0.0008136133
+    },
+    {
+      "home": "H2_SouthWest_WarmWood",
+      "axis": 1,
+      "sign": -1.0,
+      "lane": 0.0,
+      "distance": 0.03633517
+    },
+    {
+      "home": "H2_SouthWest_WarmWood",
+      "axis": 1,
+      "sign": 1.0,
+      "lane": 0.0,
+      "distance": 0.0362684131
+    },
+    {
+      "home": "H4_East_MossRoof",
+      "axis": 0,
+      "sign": 1.0,
+      "lane": 0.0,
+      "distance": 9.15726E-05
+    },
+    {
+      "home": "H4_East_MossRoof",
+      "axis": 1,
+      "sign": -1.0,
+      "lane": -1.3,
+      "distance": 0.09473613
+    },
+    {
+      "home": "H4_East_MossRoof",
+      "axis": 1,
+      "sign": 1.0,
+      "lane": -1.3,
+      "distance": 0.09166139
+    },
+    {
+      "home": "H6_NorthEast_Weathered",
+      "axis": 0,
+      "sign": -1.0,
+      "lane": 0.0,
+      "distance": 0.004179001
+    },
+    {
+      "home": "H6_NorthEast_Weathered",
+      "axis": 0,
+      "sign": 1.0,
+      "lane": 0.0,
+      "distance": 0.032497406
+    },
+    {
+      "home": "H6_NorthEast_Weathered",
+      "axis": 1,
+      "sign": -1.0,
+      "lane": 0.0,
+      "distance": 0.0329456329
+    },
+    {
+      "home": "H6_NorthEast_Weathered",
+      "axis": 1,
+      "sign": 1.0,
+      "lane": 0.0,
+      "distance": 0.0007171631
+    }
+  ],
+  "navMeshTriangles": 630,
+  "disconnectedNavMeshTriangles": 0,
+  "originalTerrainAssetUnchanged": true,
+  "visualGeometryRestored": true,
+  "terrainRestored": true,
+  "unchangedHouseCount": 3,
+  "preservedH6": false,
+  "existingSourceAssetsUnchanged": true
+}

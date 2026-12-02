@@ -1,0 +1,97 @@
+{
+  "targets": [
+    "H1_West_MossRoof",
+    "H2_SouthWest_WarmWood",
+    "H4_East_MossRoof",
+    "H6_NorthEast_Weathered"
+  ],
+  "visualHeightRestored": true,
+  "stiltLengthRestored": true,
+  "terrainRestored": true,
+  "onlyLowerCollisionRemoved": true,
+  "collisionClearance": 2.4,
+  "existingAssetsUnchanged": true,
+  "houses": [
+    {
+      "Name": "H1_West_MossRoof",
+      "Raise": 0.0,
+      "DeckY": 2.35,
+      "MaxGround": 2.20000029,
+      "MinimumClearance": 2.4,
+      "Center": [
+        -35.0,
+        10.000001
+      ],
+      "Size": [
+        11.2000046,
+        7.59999847
+      ]
+    },
+    {
+      "Name": "H2_SouthWest_WarmWood",
+      "Raise": 0.0,
+      "DeckY": 2.45,
+      "MaxGround": 1.437804,
+      "MinimumClearance": 2.4,
+      "Center": [
+        -40.1632,
+        -29.5317726
+      ],
+      "Size": [
+        11.5828323,
+        9.836472
+      ]
+    },
+    {
+      "Name": "H4_East_MossRoof",
+      "Raise": 0.0,
+      "DeckY": 3.0,
+      "MaxGround": 2.40000033,
+      "MinimumClearance": 2.4,
+      "Center": [
+        36.0,
+        9.000002
+      ],
+      "Size": [
+        11.7197418,
+        8.447201
+      ]
+    },
+    {
+      "Name": "H6_NorthEast_Weathered",
+      "Raise": 0.0,
+      "DeckY": 0.75,
+      "MaxGround": 0.04253817,
+      "MinimumClearance": 2.4,
+      "Center": [
+        30.0,
+        35.0
+      ],
+      "Size": [
+        12.1774979,
+        13.061203
+      ]
+    }
+  ],
+  "interiorBlockedTargets": [
+    "H1_West_MossRoof",
+    "H4_East_MossRoof"
+  ],
+  "interiorCollisionChanges": [
+    {
+      "name": "H1_West_MossRoof",
+      "previousCollisionBottom": 4.60000038,
+      "interiorCollisionBottom": 2.35301614,
+      "interiorFloorTop": 2.50666618,
+      "upperCollisionTop": 8.16707
+    },
+    {
+      "name": "H4_East_MossRoof",
+      "previousCollisionBottom": 4.8,
+      "interiorCollisionBottom": 2.99937224,
+      "interiorFloorTop": 3.15302229,
+      "upperCollisionTop": 8.813427
+    }
+  ],
+  "otherFiveHouseCollidersUnchanged": true
+}

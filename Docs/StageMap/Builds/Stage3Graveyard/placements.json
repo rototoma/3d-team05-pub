@@ -1,0 +1,1226 @@
+[
+  {
+    "name": "S1_Great_Angel",
+    "source": "Assets/03.Prefabs/Stage/Stage3Graveyard/Memorial_1.prefab",
+    "position": {
+      "x": 0.00340247154,
+      "y": 0.0203328412,
+      "z": 39.0000076
+    }
+  },
+  {
+    "name": "S2_Terrace_Memorial",
+    "source": "Assets/03.Prefabs/Stage/Stage3Graveyard/Memorial_2.prefab",
+    "position": {
+      "x": -33.0000038,
+      "y": 2.00000024,
+      "z": -26.0000057
+    }
+  },
+  {
+    "name": "S3_Terrace_Memorial",
+    "source": "Assets/03.Prefabs/Stage/Stage3Graveyard/Memorial_3.prefab",
+    "position": {
+      "x": 32.99737,
+      "y": 2.25021052,
+      "z": -26.0
+    }
+  },
+  {
+    "name": "S4_Terrace_Memorial",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Characters/Statue/EA_Characters_Statue_Clean_1d_PRE.prefab",
+    "position": {
+      "x": -33.0,
+      "y": 2.55848527,
+      "z": 29.0050774
+    }
+  },
+  {
+    "name": "S5_Terrace_Memorial",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Characters/Statue/EA_Characters_Statue_Clean_1e_PRE.prefab",
+    "position": {
+      "x": 33.01163,
+      "y": 2.79994059,
+      "z": 28.9996948
+    }
+  },
+  {
+    "name": "S6_West_Watcher",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Characters/Statue/EA_Characters_Statue_Clean_1f_PRE.prefab",
+    "position": {
+      "x": -37.0458527,
+      "y": 0.00507436274,
+      "z": 0.0117416382
+    }
+  },
+  {
+    "name": "T1_SouthWest_Stairs_0",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Stairs/Clean/EA_Stairs_Clean_Steps_01a_PRE.prefab",
+    "position": {
+      "x": -3.001111,
+      "y": 1.0,
+      "z": -23.9999924
+    }
+  },
+  {
+    "name": "T1_SouthWest_Stairs_90",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Stairs/Clean/EA_Stairs_Clean_Steps_01a_PRE.prefab",
+    "position": {
+      "x": -22.00001,
+      "y": 1.0,
+      "z": 0.998888969
+    }
+  },
+  {
+    "name": "Grave_1",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01a_PRE.prefab",
+    "position": {
+      "x": -28.0,
+      "y": 2.0,
+      "z": -24.9295979
+    }
+  },
+  {
+    "name": "Grave_2",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01b_PRE.prefab",
+    "position": {
+      "x": -23.9789963,
+      "y": 2.0,
+      "z": -24.8560314
+    }
+  },
+  {
+    "name": "Grave_3",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01c_PRE.prefab",
+    "position": {
+      "x": -20.01863,
+      "y": 2.05666423,
+      "z": -24.9236183
+    }
+  },
+  {
+    "name": "Grave_4",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01d_PRE.prefab",
+    "position": {
+      "x": -31.9921818,
+      "y": 2.0,
+      "z": -19.9320183
+    }
+  },
+  {
+    "name": "Grave_5",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01e_PRE.prefab",
+    "position": {
+      "x": -28.0,
+      "y": 2.00301647,
+      "z": -19.9999943
+    }
+  },
+  {
+    "name": "Grave_6",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01a_PRE.prefab",
+    "position": {
+      "x": -23.9938641,
+      "y": 2.0,
+      "z": -19.9298649
+    }
+  },
+  {
+    "name": "Grave_7",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01b_PRE.prefab",
+    "position": {
+      "x": -19.9665279,
+      "y": 2.0,
+      "z": -19.85841
+    }
+  },
+  {
+    "name": "Grave_8",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01c_PRE.prefab",
+    "position": {
+      "x": -32.0186272,
+      "y": 2.05666423,
+      "z": -14.9236193
+    }
+  },
+  {
+    "name": "Grave_9",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01d_PRE.prefab",
+    "position": {
+      "x": -27.9981365,
+      "y": 2.0,
+      "z": -14.9315948
+    }
+  },
+  {
+    "name": "Grave_10",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01e_PRE.prefab",
+    "position": {
+      "x": -24.0000668,
+      "y": 2.00301647,
+      "z": -15.0
+    }
+  },
+  {
+    "name": "Grave_11",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01a_PRE.prefab",
+    "position": {
+      "x": -20.0,
+      "y": 2.0,
+      "z": -14.9295969
+    }
+  },
+  {
+    "name": "Ruined_Wall_0",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Arch/Wall_02/EA_Arch_Wall_02_Ruin_01a_PRE.prefab",
+    "position": {
+      "x": -37.0,
+      "y": 0.713493943,
+      "z": -10.0
+    }
+  },
+  {
+    "name": "Ruined_Wall_1",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Arch/Wall_02/EA_Arch_Wall_02_Ruin_01a_PRE.prefab",
+    "position": {
+      "x": -33.0,
+      "y": 0.713493943,
+      "z": -10.0
+    }
+  },
+  {
+    "name": "Ruined_Wall_2",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Arch/Wall_02/EA_Arch_Wall_02_Ruin_01a_PRE.prefab",
+    "position": {
+      "x": -19.0,
+      "y": 0.713493943,
+      "z": -10.0
+    }
+  },
+  {
+    "name": "Ruined_Wall_3",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Arch/Wall_02/EA_Arch_Wall_02_Ruin_01a_PRE.prefab",
+    "position": {
+      "x": -15.0,
+      "y": 0.713493943,
+      "z": -10.0
+    }
+  },
+  {
+    "name": "Iron_Side_0",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": -38.0,
+      "y": 0.934385061,
+      "z": -26.0000057
+    }
+  },
+  {
+    "name": "Iron_Side_1",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": -38.0,
+      "y": 0.934385061,
+      "z": -22.0000057
+    }
+  },
+  {
+    "name": "Iron_Side_2",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": -38.0,
+      "y": 0.934385061,
+      "z": -18.0000057
+    }
+  },
+  {
+    "name": "Iron_Side_3",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": -38.0,
+      "y": 0.934385061,
+      "z": -14.0000057
+    }
+  },
+  {
+    "name": "Iron_Back_4",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": -31.9999943,
+      "y": 0.713493943,
+      "z": -30.0
+    }
+  },
+  {
+    "name": "Iron_Back_5",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": -27.9999943,
+      "y": 0.713493943,
+      "z": -30.0
+    }
+  },
+  {
+    "name": "Iron_Back_6",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": -23.9999943,
+      "y": 0.713493943,
+      "z": -30.0
+    }
+  },
+  {
+    "name": "Iron_Back_7",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": -19.9999943,
+      "y": 0.713493943,
+      "z": -30.0
+    }
+  },
+  {
+    "name": "T2_SouthEast_Stairs_180",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Stairs/Clean/EA_Stairs_Clean_Steps_01a_PRE.prefab",
+    "position": {
+      "x": 3.00111,
+      "y": 1.125,
+      "z": -16.00001
+    }
+  },
+  {
+    "name": "T2_SouthEast_Stairs_90",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Stairs/Clean/EA_Stairs_Clean_Steps_01a_PRE.prefab",
+    "position": {
+      "x": 29.99999,
+      "y": 1.125,
+      "z": 0.998888969
+    }
+  },
+  {
+    "name": "Grave_12",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01b_PRE.prefab",
+    "position": {
+      "x": 20.0210037,
+      "y": 2.25,
+      "z": -24.8560314
+    }
+  },
+  {
+    "name": "Grave_13",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01c_PRE.prefab",
+    "position": {
+      "x": 23.98137,
+      "y": 2.30666423,
+      "z": -24.9236183
+    }
+  },
+  {
+    "name": "Grave_14",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01d_PRE.prefab",
+    "position": {
+      "x": 28.0018635,
+      "y": 2.25,
+      "z": -24.9315948
+    }
+  },
+  {
+    "name": "Grave_15",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01e_PRE.prefab",
+    "position": {
+      "x": 20.0,
+      "y": 2.25301647,
+      "z": -19.9999943
+    }
+  },
+  {
+    "name": "Grave_16",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01a_PRE.prefab",
+    "position": {
+      "x": 24.0061359,
+      "y": 2.25,
+      "z": -19.9298649
+    }
+  },
+  {
+    "name": "Grave_17",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01b_PRE.prefab",
+    "position": {
+      "x": 28.0334721,
+      "y": 2.25,
+      "z": -19.85841
+    }
+  },
+  {
+    "name": "Grave_18",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01c_PRE.prefab",
+    "position": {
+      "x": 31.9881,
+      "y": 2.30666423,
+      "z": -19.922287
+    }
+  },
+  {
+    "name": "Grave_19",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01d_PRE.prefab",
+    "position": {
+      "x": 20.0018635,
+      "y": 2.25,
+      "z": -14.9315948
+    }
+  },
+  {
+    "name": "Grave_20",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01e_PRE.prefab",
+    "position": {
+      "x": 23.9999332,
+      "y": 2.25301647,
+      "z": -15.0
+    }
+  },
+  {
+    "name": "Grave_21",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01a_PRE.prefab",
+    "position": {
+      "x": 28.0,
+      "y": 2.25,
+      "z": -14.9295969
+    }
+  },
+  {
+    "name": "Grave_22",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01b_PRE.prefab",
+    "position": {
+      "x": 32.0210037,
+      "y": 2.25,
+      "z": -14.8560314
+    }
+  },
+  {
+    "name": "Ruined_Wall_4",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Arch/Wall_02/EA_Arch_Wall_02_Ruin_01a_PRE.prefab",
+    "position": {
+      "x": 15.0,
+      "y": 0.8026807,
+      "z": -10.0
+    }
+  },
+  {
+    "name": "Ruined_Wall_5",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Arch/Wall_02/EA_Arch_Wall_02_Ruin_01a_PRE.prefab",
+    "position": {
+      "x": 19.0,
+      "y": 0.8026807,
+      "z": -10.0
+    }
+  },
+  {
+    "name": "Ruined_Wall_6",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Arch/Wall_02/EA_Arch_Wall_02_Ruin_01a_PRE.prefab",
+    "position": {
+      "x": 33.0,
+      "y": 0.8026807,
+      "z": -10.0
+    }
+  },
+  {
+    "name": "Ruined_Wall_7",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Arch/Wall_02/EA_Arch_Wall_02_Ruin_01a_PRE.prefab",
+    "position": {
+      "x": 37.0,
+      "y": 0.8026807,
+      "z": -10.0
+    }
+  },
+  {
+    "name": "Iron_Side_8",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": 38.0,
+      "y": 1.05118322,
+      "z": -26.0000057
+    }
+  },
+  {
+    "name": "Iron_Side_9",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": 38.0,
+      "y": 1.05118322,
+      "z": -22.0000057
+    }
+  },
+  {
+    "name": "Iron_Side_10",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": 38.0,
+      "y": 1.05118322,
+      "z": -18.0000057
+    }
+  },
+  {
+    "name": "Iron_Side_11",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": 38.0,
+      "y": 1.05118322,
+      "z": -14.0000057
+    }
+  },
+  {
+    "name": "Iron_Back_12",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": 20.0000057,
+      "y": 0.8026807,
+      "z": -30.0
+    }
+  },
+  {
+    "name": "Iron_Back_13",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": 24.0000057,
+      "y": 0.8026807,
+      "z": -30.0
+    }
+  },
+  {
+    "name": "Iron_Back_14",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": 28.0000057,
+      "y": 0.8026807,
+      "z": -30.0
+    }
+  },
+  {
+    "name": "Iron_Back_15",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": 32.0000076,
+      "y": 0.8026807,
+      "z": -30.0
+    }
+  },
+  {
+    "name": "T3_NorthWest_Stairs_0",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Stairs/Clean/EA_Stairs_Clean_Steps_01a_PRE.prefab",
+    "position": {
+      "x": -3.001111,
+      "y": 1.25,
+      "z": 19.0000076
+    }
+  },
+  {
+    "name": "T3_NorthWest_Stairs_-90",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Stairs/Clean/EA_Stairs_Clean_Steps_01a_PRE.prefab",
+    "position": {
+      "x": -29.99999,
+      "y": 1.25,
+      "z": 2.00111055
+    }
+  },
+  {
+    "name": "Grave_23",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01c_PRE.prefab",
+    "position": {
+      "x": -32.0186272,
+      "y": 2.55666423,
+      "z": 18.0763817
+    }
+  },
+  {
+    "name": "Grave_24",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01d_PRE.prefab",
+    "position": {
+      "x": -27.9981365,
+      "y": 2.5,
+      "z": 18.0684052
+    }
+  },
+  {
+    "name": "Grave_25",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01e_PRE.prefab",
+    "position": {
+      "x": -24.0000668,
+      "y": 2.50301647,
+      "z": 18.0
+    }
+  },
+  {
+    "name": "Grave_26",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01a_PRE.prefab",
+    "position": {
+      "x": -20.0,
+      "y": 2.5,
+      "z": 18.0704021
+    }
+  },
+  {
+    "name": "Grave_27",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01b_PRE.prefab",
+    "position": {
+      "x": -31.9665279,
+      "y": 2.5,
+      "z": 23.14159
+    }
+  },
+  {
+    "name": "Grave_28",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01c_PRE.prefab",
+    "position": {
+      "x": -28.0119,
+      "y": 2.55666423,
+      "z": 23.077713
+    }
+  },
+  {
+    "name": "Grave_29",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01d_PRE.prefab",
+    "position": {
+      "x": -23.9921818,
+      "y": 2.5,
+      "z": 23.0679817
+    }
+  },
+  {
+    "name": "Grave_30",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01e_PRE.prefab",
+    "position": {
+      "x": -20.0,
+      "y": 2.50301647,
+      "z": 23.0000057
+    }
+  },
+  {
+    "name": "Grave_31",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01a_PRE.prefab",
+    "position": {
+      "x": -28.0,
+      "y": 2.5,
+      "z": 28.0704021
+    }
+  },
+  {
+    "name": "Grave_32",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01b_PRE.prefab",
+    "position": {
+      "x": -23.9789963,
+      "y": 2.5,
+      "z": 28.1439686
+    }
+  },
+  {
+    "name": "Grave_33",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01c_PRE.prefab",
+    "position": {
+      "x": -20.01863,
+      "y": 2.55666423,
+      "z": 28.0763817
+    }
+  },
+  {
+    "name": "Ruined_Wall_8",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Arch/Wall_02/EA_Arch_Wall_02_Ruin_01a_PRE.prefab",
+    "position": {
+      "x": -37.0,
+      "y": 0.8918674,
+      "z": 13.0
+    }
+  },
+  {
+    "name": "Ruined_Wall_9",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Arch/Wall_02/EA_Arch_Wall_02_Ruin_01a_PRE.prefab",
+    "position": {
+      "x": -33.0,
+      "y": 0.8918674,
+      "z": 13.0
+    }
+  },
+  {
+    "name": "Ruined_Wall_10",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Arch/Wall_02/EA_Arch_Wall_02_Ruin_01a_PRE.prefab",
+    "position": {
+      "x": -19.0,
+      "y": 0.8918674,
+      "z": 13.0
+    }
+  },
+  {
+    "name": "Ruined_Wall_11",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Arch/Wall_02/EA_Arch_Wall_02_Ruin_01a_PRE.prefab",
+    "position": {
+      "x": -15.0,
+      "y": 0.8918674,
+      "z": 13.0
+    }
+  },
+  {
+    "name": "Iron_Side_16",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": -38.0,
+      "y": 1.16798139,
+      "z": 16.9999943
+    }
+  },
+  {
+    "name": "Iron_Side_17",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": -38.0,
+      "y": 1.16798139,
+      "z": 20.9999943
+    }
+  },
+  {
+    "name": "Iron_Side_18",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": -38.0,
+      "y": 1.16798139,
+      "z": 24.9999943
+    }
+  },
+  {
+    "name": "Iron_Side_19",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": -38.0,
+      "y": 1.16798139,
+      "z": 28.9999943
+    }
+  },
+  {
+    "name": "Iron_Back_20",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": -31.9999943,
+      "y": 0.8918674,
+      "z": 33.0
+    }
+  },
+  {
+    "name": "Iron_Back_21",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": -27.9999943,
+      "y": 0.8918674,
+      "z": 33.0
+    }
+  },
+  {
+    "name": "Iron_Back_22",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": -23.9999943,
+      "y": 0.8918674,
+      "z": 33.0
+    }
+  },
+  {
+    "name": "Iron_Back_23",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": -19.9999943,
+      "y": 0.8918674,
+      "z": 33.0
+    }
+  },
+  {
+    "name": "T4_NorthEast_Stairs_180",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Stairs/Clean/EA_Stairs_Clean_Steps_01a_PRE.prefab",
+    "position": {
+      "x": 3.00111,
+      "y": 1.4000001,
+      "z": 26.99999
+    }
+  },
+  {
+    "name": "T4_NorthEast_Stairs_-90",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Stairs/Clean/EA_Stairs_Clean_Steps_01a_PRE.prefab",
+    "position": {
+      "x": 22.00001,
+      "y": 1.4000001,
+      "z": 2.00111055
+    }
+  },
+  {
+    "name": "Grave_34",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01d_PRE.prefab",
+    "position": {
+      "x": 20.0018635,
+      "y": 2.8,
+      "z": 18.0684052
+    }
+  },
+  {
+    "name": "Grave_35",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01e_PRE.prefab",
+    "position": {
+      "x": 23.9999332,
+      "y": 2.80301642,
+      "z": 18.0
+    }
+  },
+  {
+    "name": "Grave_36",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01a_PRE.prefab",
+    "position": {
+      "x": 28.0,
+      "y": 2.8,
+      "z": 18.0704021
+    }
+  },
+  {
+    "name": "Grave_37",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01b_PRE.prefab",
+    "position": {
+      "x": 32.0210037,
+      "y": 2.8,
+      "z": 18.1439686
+    }
+  },
+  {
+    "name": "Grave_38",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01c_PRE.prefab",
+    "position": {
+      "x": 19.9881,
+      "y": 2.85666418,
+      "z": 23.077713
+    }
+  },
+  {
+    "name": "Grave_39",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01d_PRE.prefab",
+    "position": {
+      "x": 24.0078182,
+      "y": 2.8,
+      "z": 23.0679817
+    }
+  },
+  {
+    "name": "Grave_40",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01e_PRE.prefab",
+    "position": {
+      "x": 28.0,
+      "y": 2.80301642,
+      "z": 23.0000057
+    }
+  },
+  {
+    "name": "Grave_41",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01a_PRE.prefab",
+    "position": {
+      "x": 32.0061378,
+      "y": 2.8,
+      "z": 23.0701351
+    }
+  },
+  {
+    "name": "Grave_42",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01b_PRE.prefab",
+    "position": {
+      "x": 20.0210037,
+      "y": 2.8,
+      "z": 28.1439686
+    }
+  },
+  {
+    "name": "Grave_43",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01c_PRE.prefab",
+    "position": {
+      "x": 23.98137,
+      "y": 2.85666418,
+      "z": 28.0763817
+    }
+  },
+  {
+    "name": "Grave_44",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Grave/Stone/EA_Grave_Stone_Mini_01d_PRE.prefab",
+    "position": {
+      "x": 28.0018635,
+      "y": 2.8,
+      "z": 28.0684052
+    }
+  },
+  {
+    "name": "Ruined_Wall_12",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Arch/Wall_02/EA_Arch_Wall_02_Ruin_01a_PRE.prefab",
+    "position": {
+      "x": 15.0,
+      "y": 0.998891532,
+      "z": 13.0
+    }
+  },
+  {
+    "name": "Ruined_Wall_13",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Arch/Wall_02/EA_Arch_Wall_02_Ruin_01a_PRE.prefab",
+    "position": {
+      "x": 19.0,
+      "y": 0.998891532,
+      "z": 13.0
+    }
+  },
+  {
+    "name": "Ruined_Wall_14",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Arch/Wall_02/EA_Arch_Wall_02_Ruin_01a_PRE.prefab",
+    "position": {
+      "x": 33.0,
+      "y": 0.998891532,
+      "z": 13.0
+    }
+  },
+  {
+    "name": "Ruined_Wall_15",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Arch/Wall_02/EA_Arch_Wall_02_Ruin_01a_PRE.prefab",
+    "position": {
+      "x": 37.0,
+      "y": 0.998891532,
+      "z": 13.0
+    }
+  },
+  {
+    "name": "Iron_Side_24",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": 38.0,
+      "y": 1.30813909,
+      "z": 16.9999943
+    }
+  },
+  {
+    "name": "Iron_Side_25",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": 38.0,
+      "y": 1.30813909,
+      "z": 20.9999943
+    }
+  },
+  {
+    "name": "Iron_Side_26",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": 38.0,
+      "y": 1.30813909,
+      "z": 24.9999943
+    }
+  },
+  {
+    "name": "Iron_Side_27",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": 38.0,
+      "y": 1.30813909,
+      "z": 28.9999943
+    }
+  },
+  {
+    "name": "Iron_Back_28",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": 20.0000057,
+      "y": 0.998891532,
+      "z": 33.0
+    }
+  },
+  {
+    "name": "Iron_Back_29",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": 24.0000057,
+      "y": 0.998891532,
+      "z": 33.0
+    }
+  },
+  {
+    "name": "Iron_Back_30",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": 28.0000057,
+      "y": 0.998891532,
+      "z": 33.0
+    }
+  },
+  {
+    "name": "Iron_Back_31",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Fence/EA_Exterior_Fence_01a_PRE.prefab",
+    "position": {
+      "x": 32.0000076,
+      "y": 0.998891532,
+      "z": 33.0
+    }
+  },
+  {
+    "name": "Broken_Column_16",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Rubbish/Column/EA_Rubbish_Column_01a_PRE.prefab",
+    "position": {
+      "x": -9.999984,
+      "y": 0.00238062371,
+      "z": -38.9999962
+    }
+  },
+  {
+    "name": "Broken_Column_17",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Rubbish/Column/EA_Rubbish_Column_01a_PRE.prefab",
+    "position": {
+      "x": 10.0000162,
+      "y": 0.0160926674,
+      "z": -38.9999962
+    }
+  },
+  {
+    "name": "Broken_Column_18",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Rubbish/Column/EA_Rubbish_Column_01a_PRE.prefab",
+    "position": {
+      "x": -9.999984,
+      "y": 0.00370539655,
+      "z": 37.0000038
+    }
+  },
+  {
+    "name": "Broken_Column_19",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Rubbish/Column/EA_Rubbish_Column_01a_PRE.prefab",
+    "position": {
+      "x": 10.0000162,
+      "y": 0.0,
+      "z": 37.0000038
+    }
+  },
+  {
+    "name": "Cemetery_Tree_0",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA_Environment_Nature_Tree_3a_PRE.prefab",
+    "position": {
+      "x": 50.0029526,
+      "y": 3.30157328,
+      "z": 0.0391592979
+    }
+  },
+  {
+    "name": "Cemetery_Tree_1",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA03_Environment_Nature_Tree_1a_PRE.prefab",
+    "position": {
+      "x": 49.86953,
+      "y": 3.929085,
+      "z": 18.0481014
+    }
+  },
+  {
+    "name": "Cemetery_Tree_2",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA_Environment_Nature_Tree_3a_PRE.prefab",
+    "position": {
+      "x": 46.5831757,
+      "y": 3.21940756,
+      "z": 39.037487
+    }
+  },
+  {
+    "name": "Cemetery_Tree_3",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA03_Environment_Nature_Tree_1a_PRE.prefab",
+    "position": {
+      "x": 28.4312744,
+      "y": 3.541405,
+      "z": 49.45407
+    }
+  },
+  {
+    "name": "Cemetery_Tree_4",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA_Environment_Nature_Tree_3a_PRE.prefab",
+    "position": {
+      "x": 8.770434,
+      "y": 3.18742919,
+      "z": 49.95664
+    }
+  },
+  {
+    "name": "Cemetery_Tree_5",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA03_Environment_Nature_Tree_1a_PRE.prefab",
+    "position": {
+      "x": -8.706093,
+      "y": 4.101164,
+      "z": 50.0184746
+    }
+  },
+  {
+    "name": "Cemetery_Tree_6",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA_Environment_Nature_Tree_3a_PRE.prefab",
+    "position": {
+      "x": -28.5192,
+      "y": 2.4882288,
+      "z": 49.4693565
+    }
+  },
+  {
+    "name": "Cemetery_Tree_7",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA03_Environment_Nature_Tree_1a_PRE.prefab",
+    "position": {
+      "x": -46.6019363,
+      "y": 4.18218136,
+      "z": 38.95025
+    }
+  },
+  {
+    "name": "Cemetery_Tree_8",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA_Environment_Nature_Tree_3a_PRE.prefab",
+    "position": {
+      "x": -49.7880974,
+      "y": 2.87806988,
+      "z": 18.0845985
+    }
+  },
+  {
+    "name": "Cemetery_Tree_9",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA03_Environment_Nature_Tree_1a_PRE.prefab",
+    "position": {
+      "x": -50.0361824,
+      "y": 4.143195,
+      "z": 0.121973433
+    }
+  },
+  {
+    "name": "Cemetery_Tree_10",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA_Environment_Nature_Tree_3a_PRE.prefab",
+    "position": {
+      "x": -49.74906,
+      "y": 2.87760973,
+      "z": -18.07266
+    }
+  },
+  {
+    "name": "Cemetery_Tree_11",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA03_Environment_Nature_Tree_1a_PRE.prefab",
+    "position": {
+      "x": -46.4655228,
+      "y": 4.18518543,
+      "z": -39.1524925
+    }
+  },
+  {
+    "name": "Cemetery_Tree_12",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA_Environment_Nature_Tree_3a_PRE.prefab",
+    "position": {
+      "x": -28.5448761,
+      "y": 2.48831463,
+      "z": -49.50108
+    }
+  },
+  {
+    "name": "Cemetery_Tree_13",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA03_Environment_Nature_Tree_1a_PRE.prefab",
+    "position": {
+      "x": -8.93228149,
+      "y": 4.096347,
+      "z": -49.9270859
+    }
+  },
+  {
+    "name": "Cemetery_Tree_14",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA_Environment_Nature_Tree_3a_PRE.prefab",
+    "position": {
+      "x": 8.773989,
+      "y": 3.18749213,
+      "z": -49.9159775
+    }
+  },
+  {
+    "name": "Cemetery_Tree_15",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA03_Environment_Nature_Tree_1a_PRE.prefab",
+    "position": {
+      "x": 28.6698952,
+      "y": 3.5515008,
+      "z": -49.40335
+    }
+  },
+  {
+    "name": "Cemetery_Tree_16",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA_Environment_Nature_Tree_3a_PRE.prefab",
+    "position": {
+      "x": 46.6029549,
+      "y": 3.218148,
+      "z": -39.0731964
+    }
+  },
+  {
+    "name": "Cemetery_Tree_17",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA03_Environment_Nature_Tree_1a_PRE.prefab",
+    "position": {
+      "x": 49.70007,
+      "y": 3.929409,
+      "z": -18.2236042
+    }
+  },
+  {
+    "name": "Cold_Lantern_0",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab",
+    "position": {
+      "x": -12.0760965,
+      "y": 0.0199754573,
+      "z": -11.9981632
+    }
+  },
+  {
+    "name": "Cold_Lantern_1",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab",
+    "position": {
+      "x": 11.9239035,
+      "y": 0.0,
+      "z": -11.9981632
+    }
+  },
+  {
+    "name": "Cold_Lantern_2",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab",
+    "position": {
+      "x": -12.0760965,
+      "y": 0.009592242,
+      "z": 13.0018368
+    }
+  },
+  {
+    "name": "Cold_Lantern_3",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab",
+    "position": {
+      "x": 11.9239035,
+      "y": 0.009050622,
+      "z": 13.0018368
+    }
+  },
+  {
+    "name": "Cold_Lantern_4",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab",
+    "position": {
+      "x": -9.076097,
+      "y": 0.00237272726,
+      "z": -35.99816
+    }
+  },
+  {
+    "name": "Cold_Lantern_5",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab",
+    "position": {
+      "x": 8.923903,
+      "y": 0.0227635279,
+      "z": -35.99816
+    }
+  },
+  {
+    "name": "Cold_Lantern_6",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab",
+    "position": {
+      "x": -7.076097,
+      "y": 0.00303326128,
+      "z": 34.00184
+    }
+  },
+  {
+    "name": "Cold_Lantern_7",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab",
+    "position": {
+      "x": 6.923903,
+      "y": 0.0,
+      "z": 34.00184
+    }
+  }
+]

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 122c46cec2cff8a4fa01fb1a333d409d, type: 3}
+  m_Name: TitanSummonPatternSO
+  m_EditorClassIdentifier: Assembly-CSharp::BossSummonPatternSO
+  _weight: 15
+  _minRange: 0
+  _maxRange: 100
+  _cooldown: 20
+  _weightModifiers:
+  - _conditionType: 0
+    _comparison: 1
+    _threshold: 20
+    _ifTrue: 1.5
+    _ifFalse: 1
+    _hasDefaults: 1
+  _maxDuration: 10
+  _clip: {fileID: -623603649343465320, guid: b36f653f196fc784995abbc203de3183, type: 3}
+  _animatorStateName: Summon
+  _animatorTrigger: Summon
+  _groups:
+  - _monsterPrefab: {fileID: 4150610015857260848, guid: b0bf0e335e398dc429916db0276d98e4, type: 3}
+    _count: 3
+  - _monsterPrefab: {fileID: 2022306010607132988, guid: ab7c4c315bb560941a0bf532f1d05b75, type: 3}
+    _count: 5
+  _spawnInterval: 0.4
+  _minRadius: 4
+  _maxRadius: 8
+  _navMeshSampleRadius: 2
+  _maxHeightDifference: 2
+  _positionRetryCount: 10

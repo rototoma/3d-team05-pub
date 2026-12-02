@@ -1,0 +1,21 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "oldDressingRemaining": 0,
+  "replacements": 100,
+  "shapeVariants": 7,
+  "tones": {
+    "Cyan": 60,
+    "IceBlue": 20,
+    "Mint": 20
+  },
+  "newColliders": 0,
+  "newLights": 0,
+  "sameAnchorsAndSizeEnvelope": true,
+  "changedOtherComponents": [],
+  "addedOtherComponents": [],
+  "protectedFiles": 488,
+  "changedProtectedFiles": [],
+  "shaderCompiles": true,
+  "sceneSaved": true,
+  "passed": true
+}

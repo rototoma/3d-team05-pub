@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_BossHUDShadow
+  m_Shader: {fileID: 4800000, guid: bcd4d308948003c4797bfcf2b99956b9, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: _LightColor
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _CornerRadius: 80
+    - _DarkWeight: 0
+    - _EdgeMargin: 40
+    - _EdgeSoftness: 45
+    - _InnerVariation: 0.5
+    - _LightWeight: 0
+    - _NoiseScale: 70
+    - _ShadowAlpha: 0.65
+    - _StarCellSize: 8
+    - _StarDensity: 0.55
+    - _StarIntensity: 1.4
+    - _StarRayLength: 7
+    - _StarSharpness: 18
+    - _StarSize: 1.4
+    - _StarSpeed: 1.3
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    - _WarpAmount: 14
+    - _WarpSpeed: 0.18
+    - _WispEdgeBias: 70
+    - _WispIntensity: 1.3
+    - _WispPulseSpeed: 0.35
+    - _WispPulseThreshold: 0.62
+    - _WispScale: 55
+    - _WispSharpness: 6
+    - _WispSpeed: 0.55
+    - _WriggleAmount: 22
+    - _WriggleSpeed: 0.45
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _DarkColor: {r: 0.55, g: 0.18, b: 0.95, a: 1}
+    - _LightColor: {r: 1.6, g: 1.45, b: 1, a: 1}
+    - _RectSize: {r: 960, g: 240, b: 0, a: 0}
+    - _ShadowColor: {r: 0.01, g: 0.008, b: 0.02, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

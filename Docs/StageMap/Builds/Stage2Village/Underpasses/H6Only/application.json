@@ -1,0 +1,25 @@
+{
+  "target": "H6_NorthEast_Weathered",
+  "removedSolidHouseBoxes": 1,
+  "exactGeometryColliders": 2,
+  "terrainUnchanged": true,
+  "otherSixHousesUnchanged": true,
+  "existingSourceAssetsUnchanged": true,
+  "houses": [
+    {
+      "Name": "H6_NorthEast_Weathered",
+      "Raise": 2.54253817,
+      "DeckY": 3.29253817,
+      "MaxGround": 0.04253817,
+      "MinimumClearance": 2.8,
+      "Center": [
+        30.0,
+        35.0
+      ],
+      "Size": [
+        12.1774979,
+        13.061203
+      ]
+    }
+  ]
+}

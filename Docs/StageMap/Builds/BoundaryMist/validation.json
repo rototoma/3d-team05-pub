@@ -1,0 +1,16 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "existingSceneMaterialsGeometryStyleAndAtmosphereUnchanged": true,
+  "fogPresent": true,
+  "noFogCollider": true,
+  "fogRendererCount": 1,
+  "renderQueue": 2950,
+  "imageComparison": {
+    "foregroundMeanRgbDifference": 1.67850721E-05,
+    "boundaryMeanRgbDifference": 0.0395076349,
+    "foregroundPreserved": true,
+    "boundaryChanged": true
+  },
+  "shaderErrors": [],
+  "saved": true
+}

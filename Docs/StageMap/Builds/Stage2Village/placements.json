@@ -1,0 +1,854 @@
+[
+  {
+    "name": "H1_West_MossRoof",
+    "source": "Assets/03.Prefabs/Stage/Stage2Village/House_MossRoof.prefab"
+  },
+  {
+    "name": "H1_West_MossRoof_Stilt_Deck",
+    "source": "Assets/EmaceArt/SwampArch_2025/Prefabs/Bridge/EA_Bld_Wood_MarshBridge_01b_PRE.prefab"
+  },
+  {
+    "name": "H1_West_MossRoof_Entry",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab"
+  },
+  {
+    "name": "H2_SouthWest_WarmWood",
+    "source": "Assets/03.Prefabs/Stage/Stage2Village/House_WarmTimber.prefab"
+  },
+  {
+    "name": "H2_SouthWest_WarmWood_Stilt_Deck",
+    "source": "Assets/EmaceArt/SwampArch_2025/Prefabs/Bridge/EA_Bld_Wood_MarshBridge_01b_PRE.prefab"
+  },
+  {
+    "name": "H2_SouthWest_WarmWood_Entry",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab"
+  },
+  {
+    "name": "H3_SouthEast_Weathered",
+    "source": "Assets/03.Prefabs/Stage/Stage2Village/House_Stormworn.prefab"
+  },
+  {
+    "name": "H3_SouthEast_Weathered_Stilt_Deck",
+    "source": "Assets/EmaceArt/SwampArch_2025/Prefabs/Bridge/EA_Bld_Wood_MarshBridge_01b_PRE.prefab"
+  },
+  {
+    "name": "H3_SouthEast_Weathered_Entry",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab"
+  },
+  {
+    "name": "H4_East_MossRoof",
+    "source": "Assets/03.Prefabs/Stage/Stage2Village/House_MossRoof.prefab"
+  },
+  {
+    "name": "H4_East_MossRoof_Stilt_Deck",
+    "source": "Assets/EmaceArt/SwampArch_2025/Prefabs/Bridge/EA_Bld_Wood_MarshBridge_01b_PRE.prefab"
+  },
+  {
+    "name": "H4_East_MossRoof_Entry",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab"
+  },
+  {
+    "name": "H5_NorthWest_Dock",
+    "source": "Assets/03.Prefabs/Stage/Stage2Village/House_WarmTimber.prefab"
+  },
+  {
+    "name": "H5_NorthWest_Dock_Stilt_Deck",
+    "source": "Assets/EmaceArt/SwampArch_2025/Prefabs/Bridge/EA_Bld_Wood_MarshBridge_01b_PRE.prefab"
+  },
+  {
+    "name": "H5_NorthWest_Dock_Entry",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab"
+  },
+  {
+    "name": "H6_NorthEast_Weathered",
+    "source": "Assets/03.Prefabs/Stage/Stage2Village/House_Stormworn.prefab"
+  },
+  {
+    "name": "H6_NorthEast_Weathered_Stilt_Deck",
+    "source": "Assets/EmaceArt/SwampArch_2025/Prefabs/Bridge/EA_Bld_Wood_MarshBridge_01b_PRE.prefab"
+  },
+  {
+    "name": "H6_NorthEast_Weathered_Entry",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab"
+  },
+  {
+    "name": "H7_South_Entry_Hut",
+    "source": "Assets/03.Prefabs/Stage/Stage2Village/House_MossRoof.prefab"
+  },
+  {
+    "name": "H7_South_Entry_Hut_Stilt_Deck",
+    "source": "Assets/EmaceArt/SwampArch_2025/Prefabs/Bridge/EA_Bld_Wood_MarshBridge_01b_PRE.prefab"
+  },
+  {
+    "name": "H7_South_Entry_Hut_Entry",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab"
+  },
+  {
+    "name": "T1_NorthHigh_Landmark",
+    "source": "Assets/EmaceArt/SwampArch_2025/Prefabs/Bld_Tower/EA_WatchTower_Merge_01a_PRE.prefab"
+  },
+  {
+    "name": "T2_East_Ruined_Watchtower",
+    "source": "Assets/EmaceArt/SwampArch_2025/Prefabs/Bld_Tower/EA_WatchTower_Ruin_01a_PRE.prefab"
+  },
+  {
+    "name": "B1_Reclaimed_Wooden_Bridge",
+    "source": "Assets/EmaceArt/SwampArch_2025/Prefabs/Bridge/EA_Bld_Wood_MarshBridge_01a_PRE.prefab"
+  },
+  {
+    "name": "B1_Lantern_-1",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab"
+  },
+  {
+    "name": "B1_Lantern_1",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab"
+  },
+  {
+    "name": "B2_Reclaimed_Wooden_Bridge",
+    "source": "Assets/EmaceArt/SwampArch_2025/Prefabs/Bridge/EA_Bld_Wood_MarshBridge_01b_PRE.prefab"
+  },
+  {
+    "name": "B2_Lantern_-1",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab"
+  },
+  {
+    "name": "B2_Lantern_1",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab"
+  },
+  {
+    "name": "B3_Reclaimed_Wooden_Bridge",
+    "source": "Assets/EmaceArt/SwampArch_2025/Prefabs/Bridge/EA_Bld_Wood_MarshBridge_01a_PRE.prefab"
+  },
+  {
+    "name": "B3_Lantern_-1",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab"
+  },
+  {
+    "name": "B3_Lantern_1",
+    "source": "Assets/EmaceArt/Necropoly/Prefabs/Exterior/Lantern/EA_Exterior_Lantern_Solid_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree5_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree10_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree8a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree5_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_4",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree10_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_5",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree8a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_6",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree5_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_7",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree10_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_8",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree8a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_9",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree5_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_10",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree10_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_11",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree8a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_12",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree5_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_13",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree10_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_14",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree8a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_15",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree5_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_16",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree10_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_17",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree8a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_18",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree5_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_19",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree10_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_20",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree8a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_21",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree5_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_22",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree10_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_23",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree8a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_24",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree5_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_25",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree10_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_26",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree8a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_27",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree5_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_28",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree10_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_29",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree8a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_30",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree5_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_31",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree10_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_32",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree8a_PRE.prefab"
+  },
+  {
+    "name": "Mangrove_Backdrop_33",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree5_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01c_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_4",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01a_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_9",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01c_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_10",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01a_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_14",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01a_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_15",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01c_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_19",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01c_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_21",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01c_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_23",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01c_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_28",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01a_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_35",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01c_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_36",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01a_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_41",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01c_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_44",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01a_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_46",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01a_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_50",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01a_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_55",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01c_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_56",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01a_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_57",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01c_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_59",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01c_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_61",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01c_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_65",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01c_PRE.prefab"
+  },
+  {
+    "name": "Bank_Fern_71",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Bushes/EA_Swamp_Leaf_01c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_20_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_20_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_20_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_20_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_32_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_32_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_32_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_32_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_36_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_36_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_36_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_36_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_42_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_42_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_42_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_42_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_47_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_47_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_47_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_47_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_48_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_48_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_48_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_48_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_49_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_49_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_49_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_49_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_55_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_55_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_55_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_55_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_57_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_57_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_57_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_57_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_69_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_69_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_69_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_69_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_79_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_79_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_79_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_79_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_82_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_82_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_82_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_82_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_89_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_89_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_89_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_89_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_91_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_91_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_91_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_91_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_99_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_99_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_99_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_99_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_103_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_103_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_103_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_103_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_107_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_107_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_107_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_107_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_113_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_113_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_113_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_113_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_120_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_120_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_120_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_120_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_121_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_121_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_121_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_121_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_124_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_124_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_124_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_124_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_131_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_131_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_131_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_131_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_134_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_134_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_134_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_134_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_143_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_143_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_143_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_143_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_144_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_144_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_144_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_144_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_147_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_147_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_147_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_147_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_148_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_148_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_148_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_148_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_160_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_160_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_160_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_160_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_181_0",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_181_1",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_Dead_03b_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_181_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03a_PRE.prefab"
+  },
+  {
+    "name": "Reed_Tuft_181_3",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Grass/EA_Swamp_Grass_03c_PRE.prefab"
+  },
+  {
+    "name": "Bank_Root_2",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Roots/EA_Swamp_Root_Mud_01a_PRE.prefab"
+  },
+  {
+    "name": "Bank_Root_9",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Roots/EA_Swamp_Root_Moss_01a_PRE.prefab"
+  },
+  {
+    "name": "Sunken_Boat_0",
+    "source": "Assets/EmaceArt/SwampArch_2025/Prefabs/Wooden Prop/EA_Prop_Boat_Broken_01a_PRE.prefab"
+  },
+  {
+    "name": "Sunken_Boat_1",
+    "source": "Assets/EmaceArt/SwampArch_2025/Prefabs/Wooden Prop/EA_Prop_Boat_Broken_01a_PRE.prefab"
+  },
+  {
+    "name": "Fallen_Stump_34",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_BrokenTree_02a_PRE.prefab"
+  },
+  {
+    "name": "Fallen_Stump_35",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_BrokenTree_02a_PRE.prefab"
+  },
+  {
+    "name": "Fallen_Stump_36",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_BrokenTree_02a_PRE.prefab"
+  },
+  {
+    "name": "Fallen_Stump_37",
+    "source": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_BrokenTree_02a_PRE.prefab"
+  }
+]

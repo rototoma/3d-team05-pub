@@ -1,0 +1,129 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Map.unity",
+  "playMode": false,
+  "checkedRamps": 12,
+  "failedPaths": 0,
+  "paths": [
+    {
+      "id": "P1",
+      "direction": "East",
+      "footFound": true,
+      "topFound": true,
+      "midFound": true,
+      "complete": true,
+      "toCenter": true
+    },
+    {
+      "id": "P1",
+      "direction": "North",
+      "footFound": true,
+      "topFound": true,
+      "midFound": true,
+      "complete": true,
+      "toCenter": true
+    },
+    {
+      "id": "P2",
+      "direction": "West",
+      "footFound": true,
+      "topFound": true,
+      "midFound": true,
+      "complete": true,
+      "toCenter": true
+    },
+    {
+      "id": "P2",
+      "direction": "North",
+      "footFound": true,
+      "topFound": true,
+      "midFound": true,
+      "complete": true,
+      "toCenter": true
+    },
+    {
+      "id": "P3",
+      "direction": "East",
+      "footFound": true,
+      "topFound": true,
+      "midFound": true,
+      "complete": true,
+      "toCenter": true
+    },
+    {
+      "id": "P3",
+      "direction": "North",
+      "footFound": true,
+      "topFound": true,
+      "midFound": true,
+      "complete": true,
+      "toCenter": true
+    },
+    {
+      "id": "P4",
+      "direction": "West",
+      "footFound": true,
+      "topFound": true,
+      "midFound": true,
+      "complete": true,
+      "toCenter": true
+    },
+    {
+      "id": "P4",
+      "direction": "North",
+      "footFound": true,
+      "topFound": true,
+      "midFound": true,
+      "complete": true,
+      "toCenter": true
+    },
+    {
+      "id": "P5",
+      "direction": "East",
+      "footFound": true,
+      "topFound": true,
+      "midFound": true,
+      "complete": true,
+      "toCenter": true
+    },
+    {
+      "id": "P5",
+      "direction": "South",
+      "footFound": true,
+      "topFound": true,
+      "midFound": true,
+      "complete": true,
+      "toCenter": true
+    },
+    {
+      "id": "P6",
+      "direction": "West",
+      "footFound": true,
+      "topFound": true,
+      "midFound": true,
+      "complete": true,
+      "toCenter": true
+    },
+    {
+      "id": "P6",
+      "direction": "South",
+      "footFound": true,
+      "topFound": true,
+      "midFound": true,
+      "complete": true,
+      "toCenter": true
+    }
+  ],
+  "shaders": [
+    {
+      "name": "Universal Render Pipeline/Lit",
+      "supported": true
+    },
+    {
+      "name": "Universal Render Pipeline/Particles/Unlit",
+      "supported": true
+    }
+  ],
+  "roots": 9,
+  "meshTriangles": 1202297,
+  "boundarySegments": 8
+}

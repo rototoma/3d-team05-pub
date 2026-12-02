@@ -1,0 +1,14 @@
+{
+    "count": 9,
+    "checks": [
+        "prefab saved at Stage root",
+        "existing Exp component and default amount",
+        "unit root scale and three visual renderers",
+        "no colliders, rigidbodies or per-orb lights",
+        "moving pickup creates a real trail",
+        "unchanged Exp script awards each pickup once",
+        "all three collected pickups destroyed",
+        "shader compiles after rendering: Team05/Stage/ExperienceOrb",
+        "shader compiles after rendering: Team05/Stage/ExperienceOrbTrail"
+    ]
+}

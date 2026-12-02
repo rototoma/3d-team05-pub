@@ -1,0 +1,125 @@
+{
+  "nav": {
+    "data": "Assets/11.DataTables/StageMap/SleepingWoods/NavMesh-SleepingWoods-C-Playable.asset",
+    "vertices": 350,
+    "triangles": 146,
+    "outsideVertices": 0,
+    "maximumBoundaryExcess": -0.8202438,
+    "checks": [
+      {
+        "name": "P1_Top_2.2m",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "P2_Top_2.4m",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "P3_Top_2m",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "P4_Top_2.5m",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "H1_Top_4.5m",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "P1_Ramp_-45deg_to_Ground",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "P1_Ramp_160deg_to_Ground",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "P2_Ramp_180deg_to_Ground",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "P2_Ramp_-45deg_to_Ground",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "P3_Ramp_0deg_to_Ground",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "P3_Ramp_90deg_to_Ground",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "P4_Ramp_135deg_to_Ground",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "P4_Ramp_0deg_to_Ground",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "H1_Ramp_-90deg_to_P1",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "B1_BridgeDeck",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "B2_BridgeDeck",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "FilledGround_East",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "FilledGround_West",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "PlayerStart",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "PortalSpawn_AfterWave3",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "GuardianCombat_ClearRadius10",
+        "sampled": true,
+        "connected": true
+      },
+      {
+        "name": "RemovedTreeSite",
+        "sampled": true,
+        "connected": true
+      }
+    ],
+    "failures": []
+  },
+  "treeRemoved": true,
+  "canopyDecorations": 25,
+  "newColliders": 0
+}

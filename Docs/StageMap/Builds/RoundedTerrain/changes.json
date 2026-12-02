@@ -1,0 +1,827 @@
+{
+  "smoothingSigmaMeters": 2,
+  "kernelRadiusMeters": 6,
+  "removedDepressionVertices": 825,
+  "disabledCliffShoulders": 40,
+  "moved": [
+    {
+      "name": "OuterCanopy_0_0",
+      "delta": 0.129823685
+    },
+    {
+      "name": "OuterCanopy_0_1",
+      "delta": -0.006239891
+    },
+    {
+      "name": "OuterCanopy_0_2",
+      "delta": -0.154878616
+    },
+    {
+      "name": "OuterCanopy_0_3",
+      "delta": -0.0389347076
+    },
+    {
+      "name": "OuterCanopy_0_4",
+      "delta": 0.138400555
+    },
+    {
+      "name": "OuterCanopy_0_5",
+      "delta": 0.07454872
+    },
+    {
+      "name": "OuterCanopy_0_6",
+      "delta": -0.103120804
+    },
+    {
+      "name": "OuterCanopy_0_7",
+      "delta": -0.0923757553
+    },
+    {
+      "name": "OuterCanopy_0_8",
+      "delta": 0.0165681839
+    },
+    {
+      "name": "OuterCanopy_0_9",
+      "delta": 0.204740047
+    },
+    {
+      "name": "OuterCanopy_0_10",
+      "delta": 0.01797676
+    },
+    {
+      "name": "OuterCanopy_0_11",
+      "delta": 0.0173368454
+    },
+    {
+      "name": "OuterCanopy_0_12",
+      "delta": 0.09342384
+    },
+    {
+      "name": "OuterCanopy_1_0",
+      "delta": -0.0190286636
+    },
+    {
+      "name": "OuterCanopy_1_1",
+      "delta": -0.140938759
+    },
+    {
+      "name": "OuterCanopy_1_2",
+      "delta": 0.0203275681
+    },
+    {
+      "name": "OuterCanopy_1_3",
+      "delta": 0.0457935333
+    },
+    {
+      "name": "OuterCanopy_2_0",
+      "delta": -0.163393021
+    },
+    {
+      "name": "OuterCanopy_2_1",
+      "delta": 0.0594367981
+    },
+    {
+      "name": "OuterCanopy_2_2",
+      "delta": 0.233236313
+    },
+    {
+      "name": "OuterCanopy_2_3",
+      "delta": 0.0111370087
+    },
+    {
+      "name": "OuterCanopy_2_4",
+      "delta": 0.040725708
+    },
+    {
+      "name": "OuterCanopy_2_5",
+      "delta": 0.225597858
+    },
+    {
+      "name": "OuterCanopy_2_6",
+      "delta": 0.103022575
+    },
+    {
+      "name": "OuterCanopy_2_7",
+      "delta": -0.03086853
+    },
+    {
+      "name": "OuterCanopy_2_8",
+      "delta": 0.0638065338
+    },
+    {
+      "name": "OuterCanopy_2_9",
+      "delta": 0.0644545555
+    },
+    {
+      "name": "OuterCanopy_2_10",
+      "delta": 0.187653542
+    },
+    {
+      "name": "OuterCanopy_2_11",
+      "delta": 0.03414631
+    },
+    {
+      "name": "OuterCanopy_2_12",
+      "delta": -0.0210094452
+    },
+    {
+      "name": "OuterCanopy_3_0",
+      "delta": 0.1672411
+    },
+    {
+      "name": "OuterCanopy_3_1",
+      "delta": 0.02073574
+    },
+    {
+      "name": "OuterCanopy_3_3",
+      "delta": 0.0647954941
+    },
+    {
+      "name": "OuterCanopy_4_0",
+      "delta": -0.0979414
+    },
+    {
+      "name": "OuterCanopy_4_1",
+      "delta": -0.00242519379
+    },
+    {
+      "name": "OuterCanopy_4_2",
+      "delta": 0.165737152
+    },
+    {
+      "name": "OuterCanopy_4_3",
+      "delta": 0.111588478
+    },
+    {
+      "name": "OuterCanopy_4_4",
+      "delta": 0.107780457
+    },
+    {
+      "name": "OuterCanopy_4_5",
+      "delta": 0.0995883942
+    },
+    {
+      "name": "OuterCanopy_4_6",
+      "delta": -0.002202034
+    },
+    {
+      "name": "OuterCanopy_4_7",
+      "delta": 0.0109643936
+    },
+    {
+      "name": "OuterCanopy_4_8",
+      "delta": -0.177638054
+    },
+    {
+      "name": "OuterCanopy_4_9",
+      "delta": -0.269918442
+    },
+    {
+      "name": "OuterCanopy_4_10",
+      "delta": -0.0327425
+    },
+    {
+      "name": "OuterCanopy_4_11",
+      "delta": -0.0378885269
+    },
+    {
+      "name": "OuterCanopy_4_12",
+      "delta": -0.111348152
+    },
+    {
+      "name": "OuterCanopy_5_0",
+      "delta": -0.05844593
+    },
+    {
+      "name": "OuterCanopy_5_1",
+      "delta": -0.114052773
+    },
+    {
+      "name": "OuterCanopy_5_2",
+      "delta": -0.105765343
+    },
+    {
+      "name": "OuterCanopy_5_3",
+      "delta": -0.187503815
+    },
+    {
+      "name": "OuterCanopy_6_0",
+      "delta": 0.106616974
+    },
+    {
+      "name": "OuterCanopy_6_1",
+      "delta": -0.00475978851
+    },
+    {
+      "name": "OuterCanopy_6_2",
+      "delta": -0.212815285
+    },
+    {
+      "name": "OuterCanopy_6_3",
+      "delta": -0.03298664
+    },
+    {
+      "name": "OuterCanopy_6_4",
+      "delta": -0.134400368
+    },
+    {
+      "name": "OuterCanopy_6_5",
+      "delta": -0.064888
+    },
+    {
+      "name": "OuterCanopy_6_6",
+      "delta": -0.1533289
+    },
+    {
+      "name": "OuterCanopy_6_7",
+      "delta": -0.06828976
+    },
+    {
+      "name": "OuterCanopy_6_10",
+      "delta": -0.0100183487
+    },
+    {
+      "name": "OuterCanopy_6_11",
+      "delta": -0.129731178
+    },
+    {
+      "name": "OuterCanopy_6_12",
+      "delta": -0.003364563
+    },
+    {
+      "name": "OuterCanopy_7_0",
+      "delta": 0.05726528
+    },
+    {
+      "name": "OuterCanopy_7_1",
+      "delta": -0.07820892
+    },
+    {
+      "name": "OuterCanopy_7_2",
+      "delta": -0.2873125
+    },
+    {
+      "name": "OuterCanopy_7_3",
+      "delta": -0.278305054
+    },
+    {
+      "name": "InnerEdgeTree_0",
+      "delta": 0.00563397352
+    },
+    {
+      "name": "InnerEdgeTree_3",
+      "delta": 0.0357575752
+    },
+    {
+      "name": "InnerEdgeTree_4",
+      "delta": 0.005056036
+    },
+    {
+      "name": "Backdrop_Canopy_0",
+      "delta": 0.118233681
+    },
+    {
+      "name": "Backdrop_Canopy_1",
+      "delta": 0.719158649
+    },
+    {
+      "name": "Backdrop_Canopy_2",
+      "delta": 0.0330314636
+    },
+    {
+      "name": "Backdrop_Canopy_3",
+      "delta": 0.140229225
+    },
+    {
+      "name": "Backdrop_Canopy_4",
+      "delta": 0.770066738
+    },
+    {
+      "name": "Backdrop_Canopy_5",
+      "delta": -0.0291461945
+    },
+    {
+      "name": "Backdrop_Canopy_6",
+      "delta": 0.787479162
+    },
+    {
+      "name": "Backdrop_Canopy_7",
+      "delta": 0.06002617
+    },
+    {
+      "name": "Backdrop_Canopy_8",
+      "delta": -0.03939438
+    },
+    {
+      "name": "Backdrop_Canopy_9",
+      "delta": 0.7223456
+    },
+    {
+      "name": "CoverRock_1",
+      "delta": 0.2920115
+    },
+    {
+      "name": "CoverRock_3",
+      "delta": 0.00642852439
+    },
+    {
+      "name": "Understory_1",
+      "delta": 0.5635404
+    },
+    {
+      "name": "SmallRock_4",
+      "delta": -0.193201065
+    },
+    {
+      "name": "Understory_5",
+      "delta": 0.0257158671
+    },
+    {
+      "name": "Understory_7",
+      "delta": -0.235008717
+    },
+    {
+      "name": "Understory_11",
+      "delta": 0.0301595088
+    },
+    {
+      "name": "Understory_13",
+      "delta": 0.0417957641
+    },
+    {
+      "name": "Understory_14",
+      "delta": 0.0246033277
+    },
+    {
+      "name": "Understory_15",
+      "delta": 0.0603158027
+    },
+    {
+      "name": "SmallRock_16",
+      "delta": 0.008752821
+    },
+    {
+      "name": "Understory_19",
+      "delta": 0.0276564918
+    },
+    {
+      "name": "SmallRock_20",
+      "delta": -0.126410007
+    },
+    {
+      "name": "Understory_21",
+      "delta": -0.354727268
+    },
+    {
+      "name": "SmallRock_24",
+      "delta": 0.116184033
+    },
+    {
+      "name": "Understory_26",
+      "delta": 0.615962
+    },
+    {
+      "name": "SmallRock_28",
+      "delta": 0.0579401739
+    },
+    {
+      "name": "Understory_29",
+      "delta": 0.6710504
+    },
+    {
+      "name": "SmallRock_32",
+      "delta": 0.5154867
+    },
+    {
+      "name": "Understory_35",
+      "delta": 0.123584837
+    },
+    {
+      "name": "SmallRock_36",
+      "delta": 0.0486900769
+    },
+    {
+      "name": "Understory_37",
+      "delta": 0.2957506
+    },
+    {
+      "name": "Understory_38",
+      "delta": -0.341507673
+    },
+    {
+      "name": "Understory_41",
+      "delta": 0.08099566
+    },
+    {
+      "name": "Understory_42",
+      "delta": 0.214407831
+    },
+    {
+      "name": "Understory_43",
+      "delta": -0.291569233
+    },
+    {
+      "name": "Understory_46",
+      "delta": 0.07713997
+    },
+    {
+      "name": "Understory_47",
+      "delta": 0.676414
+    },
+    {
+      "name": "SmallRock_48",
+      "delta": 0.355728537
+    },
+    {
+      "name": "Understory_49",
+      "delta": 0.431219578
+    },
+    {
+      "name": "Understory_50",
+      "delta": -0.0355501175
+    },
+    {
+      "name": "Understory_53",
+      "delta": 0.0733803958
+    },
+    {
+      "name": "Understory_54",
+      "delta": 0.1853601
+    },
+    {
+      "name": "Understory_55",
+      "delta": -1.0197525
+    },
+    {
+      "name": "SmallRock_56",
+      "delta": -0.20548296
+    },
+    {
+      "name": "Understory_57",
+      "delta": 0.01249393
+    },
+    {
+      "name": "Understory_58",
+      "delta": -0.456442118
+    },
+    {
+      "name": "Understory_59",
+      "delta": 0.32677874
+    },
+    {
+      "name": "Understory_61",
+      "delta": 0.06595316
+    },
+    {
+      "name": "Understory_62",
+      "delta": 0.0146190161
+    },
+    {
+      "name": "Understory_63",
+      "delta": 0.3977422
+    },
+    {
+      "name": "SmallRock_64",
+      "delta": 0.0180004742
+    },
+    {
+      "name": "Understory_66",
+      "delta": 0.0578755178
+    },
+    {
+      "name": "Understory_67",
+      "delta": 0.0120909987
+    },
+    {
+      "name": "SmallRock_68",
+      "delta": 0.0415080525
+    },
+    {
+      "name": "Understory_69",
+      "delta": -0.4792061
+    },
+    {
+      "name": "Understory_71",
+      "delta": 0.004716867
+    },
+    {
+      "name": "SmallRock_72",
+      "delta": 0.316026658
+    },
+    {
+      "name": "Understory_75",
+      "delta": 0.00350399036
+    },
+    {
+      "name": "Understory_77",
+      "delta": 1.00197542
+    },
+    {
+      "name": "Understory_78",
+      "delta": 0.005023406
+    },
+    {
+      "name": "Understory_79",
+      "delta": 1.33533311
+    },
+    {
+      "name": "Understory_81",
+      "delta": 0.00276236446
+    },
+    {
+      "name": "SmallRock_84",
+      "delta": 0.026021976
+    },
+    {
+      "name": "Understory_87",
+      "delta": 0.0311433151
+    },
+    {
+      "name": "Understory_89",
+      "delta": 0.0126046482
+    },
+    {
+      "name": "SmallRock_92",
+      "delta": 0.01743015
+    },
+    {
+      "name": "Understory_94",
+      "delta": 0.307469636
+    },
+    {
+      "name": "Understory_95",
+      "delta": 0.00402917666
+    },
+    {
+      "name": "SmallRock_96",
+      "delta": 0.5519338
+    },
+    {
+      "name": "Understory_97",
+      "delta": 0.026253378
+    },
+    {
+      "name": "Understory_99",
+      "delta": 0.543962955
+    },
+    {
+      "name": "H1_Top_4.5m",
+      "delta": -0.00466346741
+    },
+    {
+      "name": "P1_Ramp_-45deg_to_Ground",
+      "delta": -0.0662786961
+    },
+    {
+      "name": "P1_Ramp_160deg_to_Ground",
+      "delta": -0.06921291
+    },
+    {
+      "name": "P2_Ramp_180deg_to_Ground",
+      "delta": -0.0700794458
+    },
+    {
+      "name": "P2_Ramp_-45deg_to_Ground",
+      "delta": -0.0723953247
+    },
+    {
+      "name": "P3_Ramp_0deg_to_Ground",
+      "delta": -0.058439672
+    },
+    {
+      "name": "P3_Ramp_90deg_to_Ground",
+      "delta": -0.0584088564
+    },
+    {
+      "name": "P4_Ramp_135deg_to_Ground",
+      "delta": -0.0759052038
+    },
+    {
+      "name": "P4_Ramp_0deg_to_Ground",
+      "delta": -0.07307637
+    },
+    {
+      "name": "H1_Ramp_-90deg_to_P1",
+      "delta": -0.194928646
+    },
+    {
+      "name": "B1_BridgeDeck",
+      "delta": 1.00025678
+    },
+    {
+      "name": "B2_BridgeDeck",
+      "delta": 1.0
+    },
+    {
+      "name": "Stream_Bed_East",
+      "delta": 1.0
+    },
+    {
+      "name": "Stream_WestExit",
+      "delta": 0.0317204222
+    },
+    {
+      "name": "AncientTree_0",
+      "delta": -0.0157241821
+    },
+    {
+      "name": "AncientTree_1",
+      "delta": -0.0276441574
+    },
+    {
+      "name": "AncientTree_2",
+      "delta": 0.195845127
+    },
+    {
+      "name": "AncientTree_3",
+      "delta": -0.0217628479
+    },
+    {
+      "name": "AncientTree_4",
+      "delta": 0.1413908
+    },
+    {
+      "name": "AncientTree_5",
+      "delta": 0.0202274323
+    },
+    {
+      "name": "AncientRoot_0",
+      "delta": -0.145483017
+    },
+    {
+      "name": "AncientRoot_1",
+      "delta": -0.023891449
+    },
+    {
+      "name": "AncientRoot_2",
+      "delta": 0.109810829
+    },
+    {
+      "name": "AncientRoot_3",
+      "delta": 0.06836891
+    },
+    {
+      "name": "RootCanopy_0",
+      "delta": -0.08302975
+    },
+    {
+      "name": "RootCanopy_1",
+      "delta": 0.09665394
+    },
+    {
+      "name": "RootCanopy_2",
+      "delta": -0.029551506
+    },
+    {
+      "name": "RootCanopy_3",
+      "delta": -0.0316476822
+    },
+    {
+      "name": "GlowShelf_0",
+      "delta": -0.2592697
+    },
+    {
+      "name": "GlowShelf_1",
+      "delta": -0.256127357
+    },
+    {
+      "name": "GlowShelf_2",
+      "delta": -0.247458935
+    },
+    {
+      "name": "GlowShelf_3",
+      "delta": -0.293370724
+    },
+    {
+      "name": "GlowShelf_4",
+      "delta": -0.5976248
+    },
+    {
+      "name": "GlowShelf_5",
+      "delta": -0.6537905
+    },
+    {
+      "name": "GlowShelf_6",
+      "delta": -0.6305499
+    },
+    {
+      "name": "GlowShelf_7",
+      "delta": -0.543205261
+    },
+    {
+      "name": "SmallFungus_0_0",
+      "delta": 0.0211379081
+    },
+    {
+      "name": "SmallFungus_0_1",
+      "delta": 0.11420697
+    },
+    {
+      "name": "SmallFungus_0_2",
+      "delta": 0.0116386618
+    },
+    {
+      "name": "SmallFungus_0_3",
+      "delta": 0.07324349
+    },
+    {
+      "name": "FungalBounce_0",
+      "delta": 0.0389287174
+    },
+    {
+      "name": "SmallFungus_1_0",
+      "delta": 0.00776311243
+    },
+    {
+      "name": "SmallFungus_1_1",
+      "delta": 0.0599541925
+    },
+    {
+      "name": "SmallFungus_1_2",
+      "delta": 0.0169088338
+    },
+    {
+      "name": "SmallFungus_1_3",
+      "delta": 0.0054443595
+    },
+    {
+      "name": "FungalBounce_1",
+      "delta": 0.018078126
+    },
+    {
+      "name": "SmallFungus_3_0",
+      "delta": 0.124726892
+    },
+    {
+      "name": "SmallFungus_3_1",
+      "delta": 0.490365982
+    },
+    {
+      "name": "SmallFungus_3_2",
+      "delta": 0.466408342
+    },
+    {
+      "name": "SmallFungus_3_3",
+      "delta": 0.238961488
+    },
+    {
+      "name": "FungalBounce_3",
+      "delta": 0.317823976
+    },
+    {
+      "name": "SmallFungus_5_0",
+      "delta": 0.08529523
+    },
+    {
+      "name": "SmallFungus_5_1",
+      "delta": 0.0516328961
+    },
+    {
+      "name": "SmallFungus_5_2",
+      "delta": 0.0259339269
+    },
+    {
+      "name": "SmallFungus_5_3",
+      "delta": 0.042988874
+    },
+    {
+      "name": "FungalBounce_5",
+      "delta": 0.04610323
+    },
+    {
+      "name": "GiantFungus_01",
+      "delta": -0.0983428955
+    },
+    {
+      "name": "GiantFungus_02",
+      "delta": 0.07846546
+    },
+    {
+      "name": "GiantFungus_03",
+      "delta": -0.120272636
+    },
+    {
+      "name": "GiantFungus_04",
+      "delta": -0.119277
+    },
+    {
+      "name": "GiantFungus_05",
+      "delta": 0.118948936
+    },
+    {
+      "name": "GiantFungus_06",
+      "delta": 0.22792244
+    },
+    {
+      "name": "GiantFungus_07",
+      "delta": 0.23675108
+    },
+    {
+      "name": "GiantFungus_08",
+      "delta": 0.00476932526
+    }
+  ],
+  "originalMesh": "Assets/05.Models/StageMap/SleepingWoods/SleepingWoods-C-Ground.asset",
+  "roundedMesh": "Assets/05.Models/StageMap/RoundedTerrain/C_RoundedGround.asset",
+  "navMesh": "Assets/11.DataTables/StageMap/SleepingWoods/NavMesh-SleepingWoods-C-Rounded.asset"
+}

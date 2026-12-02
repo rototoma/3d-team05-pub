@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbf2d7cc47ecf9f418a00f2451e42dbf, type: 3}
+  m_Name: BossSoundLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::SoundLibrarySO
+  _sounds:
+  - _key: Boss_Footstep
+    _clips:
+    - {fileID: 8300000, guid: 2d4770a3ad147a54486f5bd096bbb4f6, type: 3}
+    _volume: 0.5
+  - _key: Boss_Turn
+    _clips:
+    - {fileID: 8300000, guid: 2d4770a3ad147a54486f5bd096bbb4f6, type: 3}
+    _volume: 0.5
+  - _key: Boss_DeathImpact
+    _clips:
+    - {fileID: 8300000, guid: 5add6948664842643a9ca5d1c21303cc, type: 3}
+    _volume: 1
+  - _key: Boss_GroggyStart
+    _clips:
+    - {fileID: 8300000, guid: 378a702991fb81a4a8875acc2ce7e8f7, type: 3}
+    _volume: 1
+  - _key: Boss_PhaseCharge
+    _clips:
+    - {fileID: 8300000, guid: 5408933e73ad86342b60a1e54038714a, type: 3}
+    _volume: 1
+  - _key: Boss_PhaseRelease
+    _clips:
+    - {fileID: 8300000, guid: 6e99ba28de058b84c8aac7f3c757cff1, type: 3}
+    _volume: 1
+  - _key: Boss_SlamTelegraph
+    _clips:
+    - {fileID: 8300000, guid: a2fa11a6d8bf73d46b1c364f233d8082, type: 3}
+    _volume: 0.5
+  - _key: Boss_SlamImpact
+    _clips:
+    - {fileID: 8300000, guid: 59d20d035595bab4983f42b2768384a2, type: 3}
+    _volume: 0.667
+  - _key: Boss_SlamFinalImpact
+    _clips:
+    - {fileID: 8300000, guid: 06b12e68c3f486f42874e2676d08bee5, type: 3}
+    _volume: 0.667
+  - _key: Boss_RushReady
+    _clips:
+    - {fileID: 8300000, guid: 6fbf558b9ceb15c4db668bdb4bded2d0, type: 3}
+    _volume: 0.75
+  - _key: Boss_RushLoop
+    _clips:
+    - {fileID: 8300000, guid: c69a8c78d72dd94459acae7fd35666c9, type: 3}
+    _volume: 1
+  - _key: Boss_SpreadFire
+    _clips:
+    - {fileID: 8300000, guid: 6f0575473436bae44905c7da9a2af90a, type: 3}
+    - {fileID: 8300000, guid: 2832e85e25159c648b186bfb3631bac4, type: 3}
+    - {fileID: 8300000, guid: a6d0cebf13e3ff0479233967d33a4983, type: 3}
+    _volume: 1
+  - _key: Boss_SummonCircleStart
+    _clips:
+    - {fileID: 8300000, guid: f67f9a555a8cb5943a1b21567067bd4a, type: 3}
+    _volume: 1
+  - _key: Boss_SummonStart
+    _clips:
+    - {fileID: 8300000, guid: ca089222ac7d69743a87f59f64f12070, type: 3}
+    _volume: 1
+  - _key: Boss_SummonMonsterSpawned
+    _clips:
+    - {fileID: 8300000, guid: 7fce0c90b14126745b4d7188a2b7f59d, type: 3}
+    - {fileID: 8300000, guid: e1f0ad0834ca91d42a55fba2f3a88846, type: 3}
+    - {fileID: 8300000, guid: faa34362a612f14498cb115e4b5e0754, type: 3}
+    _volume: 0.5
+  - _key: Boss_OrbExplode
+    _clips:
+    - {fileID: 8300000, guid: c5680be3fabe57d4eab29bdf70ad6be7, type: 3}
+    _volume: 0.5
+  - _key: Boss_RushStart
+    _clips:
+    - {fileID: 8300000, guid: f772817cc8ecfc44e85f107863d8a7ac, type: 3}
+    _volume: 0.6667
+  - _key: Boss_RushEndSwing
+    _clips:
+    - {fileID: 8300000, guid: b16c77f7b64d25347a086914ae9958ab, type: 3}
+    _volume: 0.6667
+  - _key: Boss_Death
+    _clips:
+    - {fileID: 8300000, guid: 6527237d818894c40a4254ff56da6064, type: 3}
+    _volume: 1
+  - _key: Boss_LightStacked
+    _clips:
+    - {fileID: 8300000, guid: 9a5b290f6bf808b43a2d76fd420ab654, type: 3}
+    - {fileID: 8300000, guid: ea90a9e6ae10f3949b2cfe9199c48ca2, type: 3}
+    - {fileID: 8300000, guid: 25eaccd935a75aa4589de076475cb4ff, type: 3}
+    _volume: 0.5
+  - _key: Boss_LightBurst
+    _clips:
+    - {fileID: 8300000, guid: 42e2fb65ff473a041a0ae30915ba75c7, type: 3}
+    - {fileID: 8300000, guid: 762377f7798cb044eb0c13cd0c9417fe, type: 3}
+    _volume: 1
+  - _key: BossIntro_StarTwinkle
+    _clips:
+    - {fileID: 8300000, guid: 306314c61b3ae114b9a56076d4725255, type: 3}
+    _volume: 1
+  - _key: BossIntro_StarSpin1
+    _clips:
+    - {fileID: 8300000, guid: 42c939a5024fcba41a843382786d38cd, type: 3}
+    _volume: 1
+  - _key: BossIntro_StarSpin2
+    _clips:
+    - {fileID: 8300000, guid: 14add3da16fd7bf4a86ff27469eacae1, type: 3}
+    _volume: 1
+  - _key: BossIntro_StarDive
+    _clips:
+    - {fileID: 8300000, guid: ecaaf5dcc44bbf546a7ce1859c244c07, type: 3}
+    _volume: 1
+  - _key: BossIntro_StarImpact
+    _clips:
+    - {fileID: 8300000, guid: 83ff4a73380212242a84141c76b079f6, type: 3}
+    _volume: 1
+  - _key: BossIntro_NameTagAppear
+    _clips:
+    - {fileID: 8300000, guid: 2acda1f2375233f49981708b1568a418, type: 3}
+    _volume: 1
+  - _key: BossIntro_NameTagDisappear
+    _clips:
+    - {fileID: 8300000, guid: b63985f8a7f164d41948dfdab02a705b, type: 3}
+    _volume: 1
+  - _key: Boss_Hit
+    _clips:
+    - {fileID: 8300000, guid: 2e067cb6fb6f37648a7ebcb9fc42a666, type: 3}
+    - {fileID: 8300000, guid: e365bb6f76cb4d44a8de8eb038c7c197, type: 3}
+    - {fileID: 8300000, guid: 1bb4fe30a497c6b48894551090fa909e, type: 3}
+    _volume: 0.5

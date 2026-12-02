@@ -1,0 +1,158 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbf2d7cc47ecf9f418a00f2451e42dbf, type: 3}
+  m_Name: MonsterSoundLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::SoundLibrarySO
+  _sounds:
+  - _key: Beholder_WindUp
+    _clips:
+    - {fileID: 8300000, guid: 0bb264a5bc558a94990a168c16395907, type: 3}
+    _volume: 0.5
+  - _key: Beholder_Strike
+    _clips:
+    - {fileID: 8300000, guid: 0900a5e2011a5474c9d20dfb025e1d2d, type: 3}
+    _volume: 0.7
+  - _key: Beholder_Damaged
+    _clips:
+    - {fileID: 8300000, guid: 414fccc6d6c34e244855963a5f2922f3, type: 3}
+    - {fileID: 8300000, guid: 61f58270ffb5fe647b8ab908667c9585, type: 3}
+    - {fileID: 8300000, guid: a400403c8ae512a47ab7364c94ef03b4, type: 3}
+    _volume: 0.6
+  - _key: Beholder_Die
+    _clips:
+    - {fileID: 8300000, guid: 02ab087779e55c34ca974fe8377504a9, type: 3}
+    - {fileID: 8300000, guid: f50e00e928b020e4697e0e3401a46faa, type: 3}
+    _volume: 0.7
+  - _key: SandWorm_Damaged
+    _clips:
+    - {fileID: 8300000, guid: 25977fb87a623a44c8cce7a558b2a9a3, type: 3}
+    - {fileID: 8300000, guid: 4d599e5d5c051d148b46bdfbd200b243, type: 3}
+    - {fileID: 8300000, guid: 0957061bcddf850459ca65ed426bf2cb, type: 3}
+    _volume: 0.7
+  - _key: SandWorm_Burrow
+    _clips:
+    - {fileID: 8300000, guid: 582cb17ffee4d11429b2175140bd6761, type: 3}
+    _volume: 0.9
+  - _key: SandWorm_UndergroundMove
+    _clips:
+    - {fileID: 8300000, guid: ebafdf075fcdf844f867c02782474f50, type: 3}
+    _volume: 1
+  - _key: SandWorm_Expose
+    _clips:
+    - {fileID: 8300000, guid: 5cdb94d84ad48f14eb9014dbd60be250, type: 3}
+    _volume: 0.697
+  - _key: SandWorm_DeathRise
+    _clips:
+    - {fileID: 8300000, guid: 114db98fb8923ff4da83970901d29fe9, type: 3}
+    _volume: 1
+  - _key: SandWorm_DeathCollapseThud
+    _clips:
+    - {fileID: 8300000, guid: 5b6493dda9b80cd4f97c89ec2d78d5de, type: 3}
+    - {fileID: 8300000, guid: f26db93c18469c64d9038314307e9614, type: 3}
+    - {fileID: 8300000, guid: e23ebfe6c03a4764582d070930b9ebbe, type: 3}
+    - {fileID: 8300000, guid: 55b3e16f2e98b5347a8a062315702130, type: 3}
+    _volume: 1
+  - _key: SandWorm_DeathCollapseImpact
+    _clips:
+    - {fileID: 8300000, guid: 6effd4b71d1bc704491f673661ce518e, type: 3}
+    _volume: 1
+  - _key: Slime_Strike
+    _clips:
+    - {fileID: 8300000, guid: 92240d6a4bb717940a3f686308d4d77e, type: 3}
+    - {fileID: 8300000, guid: 891408e1b9992404ba68033830fbd537, type: 3}
+    _volume: 0.5
+  - _key: Slime_Damaged
+    _clips:
+    - {fileID: 8300000, guid: c3f34f7d835d6a345b3ce7c770c4493d, type: 3}
+    - {fileID: 8300000, guid: 6e06da1c616a0a140973eb8362c2e410, type: 3}
+    - {fileID: 8300000, guid: 84b4bdea07c08eb409eff6bb554bcba6, type: 3}
+    _volume: 0.6
+  - _key: Slime_Die
+    _clips:
+    - {fileID: 8300000, guid: 2d59b692448a5234787c070d1cf93b23, type: 3}
+    - {fileID: 8300000, guid: 20c79a58f6512d8479e6b84e174fbf59, type: 3}
+    _volume: 0.7
+  - _key: Spider_WindUp
+    _clips:
+    - {fileID: 8300000, guid: d8481a26b6b96ed46af80d825ec44d2d, type: 3}
+    - {fileID: 8300000, guid: 496bb981db7a8264d8e7f13fb200b5bd, type: 3}
+    _volume: 0.6
+  - _key: Spider_Damaged
+    _clips:
+    - {fileID: 8300000, guid: 05dc7b9e53d1ca346962db2b46a37d8f, type: 3}
+    - {fileID: 8300000, guid: b2b8dedb15449b54abd2c3f58912a836, type: 3}
+    - {fileID: 8300000, guid: ddfda1a6aa18a124bbc87a47306e1db8, type: 3}
+    _volume: 0.6
+  - _key: Spider_Die
+    _clips:
+    - {fileID: 8300000, guid: 13877e5f11394704b804a5e10db0beb8, type: 3}
+    - {fileID: 8300000, guid: 254c3d4cbf4cf4c4faeb8b723ceb5363, type: 3}
+    _volume: 0.7
+  - _key: Spider_Footstep
+    _clips:
+    - {fileID: 8300000, guid: 323a983f42e628d43bd82d9b7c04b345, type: 3}
+    - {fileID: 8300000, guid: 971cf1ea674ea1c40bcda7143131936b, type: 3}
+    - {fileID: 8300000, guid: d2687a4addcddb644ba6e086e46e87cf, type: 3}
+    - {fileID: 8300000, guid: 922aa34301ef09a4ca9d1e09310f9558, type: 3}
+    - {fileID: 8300000, guid: 9152a770eee119f43adaf7a0f644ff49, type: 3}
+    - {fileID: 8300000, guid: a8186faa20b3b3449b48aa0c2f5163c6, type: 3}
+    _volume: 0.2
+  - _key: Spider_JumpSlamRise
+    _clips:
+    - {fileID: 8300000, guid: 907c0e0470ab53043a2cfa7f2bc5a01a, type: 3}
+    _volume: 0.6
+  - _key: Spider_JumpSlamLeap
+    _clips:
+    - {fileID: 8300000, guid: 752f5888bd738d841b82371a036e4bef, type: 3}
+    - {fileID: 8300000, guid: 5845a69eb58085d4a9e8e7c6f2ea62fc, type: 3}
+    _volume: 0.8
+  - _key: Spider_JumpSlamLand
+    _clips:
+    - {fileID: 8300000, guid: 0dcd54ba91cf32442b248b889d4c8724, type: 3}
+    _volume: 0.8
+  - _key: Spider_Ambient
+    _clips:
+    - {fileID: 8300000, guid: d8481a26b6b96ed46af80d825ec44d2d, type: 3}
+    - {fileID: 8300000, guid: 496bb981db7a8264d8e7f13fb200b5bd, type: 3}
+    _volume: 0.3
+  - _key: SpikedBoar_Damaged
+    _clips:
+    - {fileID: 8300000, guid: c657360cb6d6a1545af4b707686e9cde, type: 3}
+    - {fileID: 8300000, guid: 5a8fa678183219142a18bf5edf05bdb7, type: 3}
+    - {fileID: 8300000, guid: 81e9481d0ae1e804580be923c35793f2, type: 3}
+    _volume: 0.6
+  - _key: SpikedBoar_Die
+    _clips:
+    - {fileID: 8300000, guid: e39f5787228795549b5cc055694fa786, type: 3}
+    - {fileID: 8300000, guid: 9de4372bd76ec0547bf966e4e423a615, type: 3}
+    _volume: 0.7
+  - _key: SpikedBoar_Paw
+    _clips:
+    - {fileID: 8300000, guid: a882f6caae3a4e84687d63ef46df4c21, type: 3}
+    _volume: 0.3
+  - _key: SpikedBoar_ChargeRun
+    _clips:
+    - {fileID: 8300000, guid: 556c1e1a90f862f439b6df64fc4a3f18, type: 3}
+    _volume: 0.5
+  - _key: Monster_LightBurst
+    _clips:
+    - {fileID: 8300000, guid: 2f9771e578b6f934f928f832f87301f5, type: 3}
+    - {fileID: 8300000, guid: 0db149483d9f19746ae7f44c979c560e, type: 3}
+    _volume: 1
+  - _key: Monster_PortalSpawn
+    _clips:
+    - {fileID: 8300000, guid: 2b87ee0983b9bbe429166799f2baeb92, type: 3}
+    _volume: 0.8
+  - _key: Monster_EliteIntroTing
+    _clips:
+    - {fileID: 8300000, guid: a1aaa53e0a54cdd4c9eb395eb685a2f0, type: 3}
+    _volume: 0.65

@@ -1,0 +1,21 @@
+{
+  "orbit": true,
+  "cameraRelativeMove": true,
+  "zoomNear": 2.5,
+  "zoomFar": 12.0,
+  "zoomClamped": true,
+  "followAngle": 0.0,
+  "followed": true,
+  "freeDistance": 12.0031633,
+  "blockedDistance": 2.44950128,
+  "wallClear": true,
+  "occlusion": true,
+  "restoredDistance": 11.9854183,
+  "recovered": true,
+  "lowerPitch": -15.0,
+  "upperPitch": 70.0,
+  "pitchClamped": true,
+  "overview": true,
+  "perspective": true,
+  "cursorReleased": true
+}

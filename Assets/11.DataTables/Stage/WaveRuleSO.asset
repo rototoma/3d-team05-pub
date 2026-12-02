@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e5f09e6fe8f4ac4f95f5ec69613f749, type: 3}
+  m_Name: WaveRuleSO
+  m_EditorClassIdentifier: Assembly-CSharp::WaveRuleSO
+  _stageBannerDuration: 1.1
+  _firstWaveDelay: 1.5
+  _nextWaveDelay: 2
+  _waveNoticeDuration: 1.1
+  _spawnMinDistance: 16
+  _spawnMaxDistance: 32
+  _maxHeightDifference: 9
+  _spawnInterval: 0.1
+  _spawnPathRetryCount: 10
+  _fallbackSpawnRadius: 16
+  _idleRespawnTime: 10
+  _respawnMinDistance: 16
+  _respawnMaxDistance: 24

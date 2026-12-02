@@ -1,0 +1,150 @@
+[
+  {
+    "index": 0,
+    "path": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_01a_PRE.prefab",
+    "size": "(1.31, 0.57, 1.19)",
+    "center": "(0.62, 0.11, 0.16)",
+    "meshes": [
+      "EA_Swamp_Fungus_01a"
+    ],
+    "materials": [
+      "EA_Colorsheet"
+    ]
+  },
+  {
+    "index": 1,
+    "path": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_02a_PRE.prefab",
+    "size": "(1.06, 1.36, 1.31)",
+    "center": "(-0.02, 0.09, 0.09)",
+    "meshes": [
+      "EA_Swamp_Fungus_02a"
+    ],
+    "materials": [
+      "EA_Colorsheet"
+    ]
+  },
+  {
+    "index": 2,
+    "path": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_03a_PRE.prefab",
+    "size": "(0.45, 0.82, 0.60)",
+    "center": "(-0.02, 0.07, 0.04)",
+    "meshes": [
+      "EA_Swamp_Fungus_03a"
+    ],
+    "materials": [
+      "EA_Colorsheet"
+    ]
+  },
+  {
+    "index": 3,
+    "path": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_04a_PRE.prefab",
+    "size": "(0.45, 0.36, 1.77)",
+    "center": "(0.00, 0.00, 0.00)",
+    "meshes": [
+      "EA_Swamp_Fungus_04a"
+    ],
+    "materials": [
+      "EA_Colorsheet"
+    ]
+  },
+  {
+    "index": 4,
+    "path": "Assets/EmaceArt/Swamp_Nature/Prefabs/SwampRoots/EA_Swamp_Root_02c_PRE.prefab",
+    "size": "(0.89, 1.33, 1.16)",
+    "center": "(0.04, 0.58, 0.02)",
+    "meshes": [
+      "EA_Swamp_Root_02c"
+    ],
+    "materials": [
+      "EA_Colorsheet"
+    ]
+  },
+  {
+    "index": 5,
+    "path": "Assets/EmaceArt/Swamp_Nature/Prefabs/SwampRoots/EA_Swamp_Root_05a_PRE.prefab",
+    "size": "(1.57, 2.89, 1.93)",
+    "center": "(-0.19, 1.50, 0.19)",
+    "meshes": [
+      "EA_Swamp_Root_05a"
+    ],
+    "materials": [
+      "EA_Colorsheet"
+    ]
+  },
+  {
+    "index": 6,
+    "path": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Root/EA_Environment_Nature_Root_1c_PRE.prefab",
+    "size": "(4.25, 5.12, 14.70)",
+    "center": "(-0.63, -1.60, 0.32)",
+    "meshes": [
+      "EA_Environment_Nature_Root_1c_LOD0",
+      "EA_Environment_Nature_Root_1c_LOD1",
+      "EA_Environment_Nature_Root_1c_LOD2"
+    ],
+    "materials": [
+      "WoodGlobal"
+    ]
+  },
+  {
+    "index": 7,
+    "path": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Nature/EA03_Environment_Nature_Tree_1a_PRE.prefab",
+    "size": "(26.52, 28.50, 29.91)",
+    "center": "(-0.24, 10.83, -0.26)",
+    "meshes": [
+      "EA03_Environment_Nature_Tree_1a_LOD0",
+      "EA03_Environment_Nature_Tree_1a_LOD1",
+      "EA03_Environment_Nature_Tree_1a_LOD2"
+    ],
+    "materials": [
+      "WoodGlobal"
+    ]
+  },
+  {
+    "index": 8,
+    "path": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_01_PRE.prefab",
+    "size": "(0.68, 0.88, 0.44)",
+    "center": "(0.02, 0.39, 0.01)",
+    "meshes": [
+      "EA01_Env_Mushroom_01"
+    ],
+    "materials": [
+      "EA_Colorsheet"
+    ]
+  },
+  {
+    "index": 9,
+    "path": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_03_PRE.prefab",
+    "size": "(0.41, 0.77, 0.43)",
+    "center": "(-0.06, 0.39, -0.02)",
+    "meshes": [
+      "EA01_Env_Mushroom_03"
+    ],
+    "materials": [
+      "EA_Colorsheet"
+    ]
+  },
+  {
+    "index": 10,
+    "path": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_06_PRE.prefab",
+    "size": "(0.49, 0.66, 0.60)",
+    "center": "(-0.16, 0.31, -0.02)",
+    "meshes": [
+      "EA01_Env_Mushroom_06"
+    ],
+    "materials": [
+      "EA_Colorsheet"
+    ]
+  },
+  {
+    "index": 11,
+    "path": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_10_PRE.prefab",
+    "size": "(0.63, 0.91, 0.69)",
+    "center": "(-0.17, 0.40, -0.01)",
+    "meshes": [
+      "EA01_Env_Mushroom_10"
+    ],
+    "materials": [
+      "EA_Colorsheet"
+    ]
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "boundaryRuins": 32,
+  "boundaryColumns": 16,
+  "distantObelisks": 8,
+  "boundaryRocks": 38,
+  "distantRocks": 18,
+  "additionalDeadTrees": 30,
+  "distantGates": 4,
+  "closedRockVariants": 5,
+  "unsealedRockVariantsExcluded": 2,
+  "lamps": [
+    {
+      "name": "Cold_Lantern_0",
+      "originalHeight": 2.5,
+      "height": 7.5,
+      "scaleFactor": 3
+    },
+    {
+      "name": "Cold_Lantern_1",
+      "originalHeight": 2.5,
+      "height": 7.499999,
+      "scaleFactor": 3
+    },
+    {
+      "name": "Cold_Lantern_2",
+      "originalHeight": 2.5,
+      "height": 7.499999,
+      "scaleFactor": 3
+    },
+    {
+      "name": "Cold_Lantern_3",
+      "originalHeight": 2.5,
+      "height": 7.499999,
+      "scaleFactor": 3
+    },
+    {
+      "name": "Cold_Lantern_4",
+      "originalHeight": 2.5,
+      "height": 7.49999952,
+      "scaleFactor": 3
+    },
+    {
+      "name": "Cold_Lantern_5",
+      "originalHeight": 2.5,
+      "height": 7.499999,
+      "scaleFactor": 3
+    },
+    {
+      "name": "Cold_Lantern_6",
+      "originalHeight": 2.5,
+      "height": 7.5,
+      "scaleFactor": 3
+    },
+    {
+      "name": "Cold_Lantern_7",
+      "originalHeight": 2.5,
+      "height": 7.49999952,
+      "scaleFactor": 3
+    }
+  ],
+  "fogEnabled": true,
+  "fogStart": 35,
+  "fogEnd": 175,
+  "glowBloom": 0.38,
+  "sceneryOutsidePlayableBounds": true,
+  "originalMapsAndSourceAssetsUnchanged": true
+}

@@ -1,0 +1,313 @@
+{
+  "savedSceneReloaded": true,
+  "terraces": 4,
+  "ramps": 8,
+  "statues": 6,
+  "ruinedWallsAndColumns": 20,
+  "graves": 44,
+  "fenceSegments": 32,
+  "connectedProbes": 73,
+  "probes": [
+    {
+      "name": "PlayerStart_R6",
+      "connected": true
+    },
+    {
+      "name": "Portal_Center_R8",
+      "connected": true
+    },
+    {
+      "name": "Guardian_Worm_Clear_R12",
+      "connected": true
+    },
+    {
+      "name": "Angel_Approach",
+      "connected": true
+    },
+    {
+      "name": "T1_SouthWest_Center",
+      "connected": true
+    },
+    {
+      "name": "T1_SouthWest_Ramp0_0",
+      "connected": true
+    },
+    {
+      "name": "T1_SouthWest_Ramp0_1",
+      "connected": true
+    },
+    {
+      "name": "T1_SouthWest_Ramp0_2",
+      "connected": true
+    },
+    {
+      "name": "T1_SouthWest_Ramp0_3",
+      "connected": true
+    },
+    {
+      "name": "T1_SouthWest_Ramp0_4",
+      "connected": true
+    },
+    {
+      "name": "T1_SouthWest_Ramp0_5",
+      "connected": true
+    },
+    {
+      "name": "T1_SouthWest_Ramp0_6",
+      "connected": true
+    },
+    {
+      "name": "T1_SouthWest_Ramp90_0",
+      "connected": true
+    },
+    {
+      "name": "T1_SouthWest_Ramp90_1",
+      "connected": true
+    },
+    {
+      "name": "T1_SouthWest_Ramp90_2",
+      "connected": true
+    },
+    {
+      "name": "T1_SouthWest_Ramp90_3",
+      "connected": true
+    },
+    {
+      "name": "T1_SouthWest_Ramp90_4",
+      "connected": true
+    },
+    {
+      "name": "T1_SouthWest_Ramp90_5",
+      "connected": true
+    },
+    {
+      "name": "T1_SouthWest_Ramp90_6",
+      "connected": true
+    },
+    {
+      "name": "T2_SouthEast_Center",
+      "connected": true
+    },
+    {
+      "name": "T2_SouthEast_Ramp180_0",
+      "connected": true
+    },
+    {
+      "name": "T2_SouthEast_Ramp180_1",
+      "connected": true
+    },
+    {
+      "name": "T2_SouthEast_Ramp180_2",
+      "connected": true
+    },
+    {
+      "name": "T2_SouthEast_Ramp180_3",
+      "connected": true
+    },
+    {
+      "name": "T2_SouthEast_Ramp180_4",
+      "connected": true
+    },
+    {
+      "name": "T2_SouthEast_Ramp180_5",
+      "connected": true
+    },
+    {
+      "name": "T2_SouthEast_Ramp180_6",
+      "connected": true
+    },
+    {
+      "name": "T2_SouthEast_Ramp90_0",
+      "connected": true
+    },
+    {
+      "name": "T2_SouthEast_Ramp90_1",
+      "connected": true
+    },
+    {
+      "name": "T2_SouthEast_Ramp90_2",
+      "connected": true
+    },
+    {
+      "name": "T2_SouthEast_Ramp90_3",
+      "connected": true
+    },
+    {
+      "name": "T2_SouthEast_Ramp90_4",
+      "connected": true
+    },
+    {
+      "name": "T2_SouthEast_Ramp90_5",
+      "connected": true
+    },
+    {
+      "name": "T2_SouthEast_Ramp90_6",
+      "connected": true
+    },
+    {
+      "name": "T3_NorthWest_Center",
+      "connected": true
+    },
+    {
+      "name": "T3_NorthWest_Ramp0_0",
+      "connected": true
+    },
+    {
+      "name": "T3_NorthWest_Ramp0_1",
+      "connected": true
+    },
+    {
+      "name": "T3_NorthWest_Ramp0_2",
+      "connected": true
+    },
+    {
+      "name": "T3_NorthWest_Ramp0_3",
+      "connected": true
+    },
+    {
+      "name": "T3_NorthWest_Ramp0_4",
+      "connected": true
+    },
+    {
+      "name": "T3_NorthWest_Ramp0_5",
+      "connected": true
+    },
+    {
+      "name": "T3_NorthWest_Ramp0_6",
+      "connected": true
+    },
+    {
+      "name": "T3_NorthWest_Ramp-90_0",
+      "connected": true
+    },
+    {
+      "name": "T3_NorthWest_Ramp-90_1",
+      "connected": true
+    },
+    {
+      "name": "T3_NorthWest_Ramp-90_2",
+      "connected": true
+    },
+    {
+      "name": "T3_NorthWest_Ramp-90_3",
+      "connected": true
+    },
+    {
+      "name": "T3_NorthWest_Ramp-90_4",
+      "connected": true
+    },
+    {
+      "name": "T3_NorthWest_Ramp-90_5",
+      "connected": true
+    },
+    {
+      "name": "T3_NorthWest_Ramp-90_6",
+      "connected": true
+    },
+    {
+      "name": "T4_NorthEast_Center",
+      "connected": true
+    },
+    {
+      "name": "T4_NorthEast_Ramp180_0",
+      "connected": true
+    },
+    {
+      "name": "T4_NorthEast_Ramp180_1",
+      "connected": true
+    },
+    {
+      "name": "T4_NorthEast_Ramp180_2",
+      "connected": true
+    },
+    {
+      "name": "T4_NorthEast_Ramp180_3",
+      "connected": true
+    },
+    {
+      "name": "T4_NorthEast_Ramp180_4",
+      "connected": true
+    },
+    {
+      "name": "T4_NorthEast_Ramp180_5",
+      "connected": true
+    },
+    {
+      "name": "T4_NorthEast_Ramp180_6",
+      "connected": true
+    },
+    {
+      "name": "T4_NorthEast_Ramp-90_0",
+      "connected": true
+    },
+    {
+      "name": "T4_NorthEast_Ramp-90_1",
+      "connected": true
+    },
+    {
+      "name": "T4_NorthEast_Ramp-90_2",
+      "connected": true
+    },
+    {
+      "name": "T4_NorthEast_Ramp-90_3",
+      "connected": true
+    },
+    {
+      "name": "T4_NorthEast_Ramp-90_4",
+      "connected": true
+    },
+    {
+      "name": "T4_NorthEast_Ramp-90_5",
+      "connected": true
+    },
+    {
+      "name": "T4_NorthEast_Ramp-90_6",
+      "connected": true
+    },
+    {
+      "name": "OuterLoop_64",
+      "connected": true
+    },
+    {
+      "name": "OuterLoop_65",
+      "connected": true
+    },
+    {
+      "name": "OuterLoop_66",
+      "connected": true
+    },
+    {
+      "name": "OuterLoop_67",
+      "connected": true
+    },
+    {
+      "name": "OuterLoop_68",
+      "connected": true
+    },
+    {
+      "name": "OuterLoop_69",
+      "connected": true
+    },
+    {
+      "name": "OuterLoop_70",
+      "connected": true
+    },
+    {
+      "name": "OuterLoop_71",
+      "connected": true
+    },
+    {
+      "name": "OuterLoop_72",
+      "connected": true
+    }
+  ],
+  "flatAreaSamples": 310,
+  "navMeshTriangles": 865,
+  "disconnectedNavMeshTriangles": 0,
+  "outsideNavMeshVertices": 0,
+  "solidObstacles": 226,
+  "terrainColliderMatchesMesh": true,
+  "missingScripts": 0,
+  "shaderErrors": 0,
+  "originalMapsAndSourceAssetsUnchanged": true
+}

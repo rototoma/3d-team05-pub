@@ -1,0 +1,26 @@
+{
+  "player": "Player",
+  "position": "(-16.0699387, 1.53791785, 0.2990228)",
+  "isGrounded": true,
+  "enabled": true,
+  "moveSpeed": 7.5,
+  "attackPower": 10.0,
+  "moveInput": "(0.00, 0.00)",
+  "animationSpeed": 0.0,
+  "isHuman": true,
+  "isInitialized": true,
+  "rightHand": true,
+  "leftHand": true,
+  "managerReady": true,
+  "aimUsesMainCamera": true,
+  "activeCameraControllers": 1,
+  "cameraDistance": 7.67784,
+  "activeMovingPreviewRigs": 0,
+  "rendererMaterials": [
+    {
+      "name": "Paladin_MAT",
+      "shader": "Universal Render Pipeline/Lit",
+      "path": "Assets/05.Models/Player/Paladin WProp J Nordstrom.fbx"
+    }
+  ]
+}

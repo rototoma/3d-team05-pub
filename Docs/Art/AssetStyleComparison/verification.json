@@ -1,0 +1,252 @@
+{
+  "scene": "Assets/01.Scenes/LookDevelopment/AssetStyleComparison.unity",
+  "samples": [
+    {
+      "Name": "Player",
+      "Path": "Assets/05.Models/Player/Paladin WProp J Nordstrom.fbx",
+      "previewHeight": 2.2
+    },
+    {
+      "Name": "Beholder",
+      "Path": "Assets/05.Models/Monster/RPGMonsterPartnersPBRPolyart/Prefabs/Character/BeholderPolyartDefault.prefab",
+      "previewHeight": 2.0
+    },
+    {
+      "Name": "Slime",
+      "Path": "Assets/05.Models/Monster/RPG Monster DUO PBR Polyart/Prefabs/PolyartDefault/SlimePolyart.prefab",
+      "previewHeight": 1.4
+    },
+    {
+      "Name": "Forest tree",
+      "Path": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Tree/EA01_Env_Tree_01c_PRE.prefab",
+      "previewHeight": 5.3
+    },
+    {
+      "Name": "Swamp tree",
+      "Path": "Assets/EmaceArt/Swamp_Nature/Prefabs/Trees/EA_Swamp_tree9_PRE.prefab",
+      "previewHeight": 5.3
+    },
+    {
+      "Name": "Forest rock",
+      "Path": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Rock/EA01_Env_Rock_01a_PRE.prefab",
+      "previewHeight": 1.5
+    },
+    {
+      "Name": "Necropoly rock",
+      "Path": "Assets/EmaceArt/Necropoly/Prefabs/Environment/Stone/EA_Environment_Stone_01b_PRE.prefab",
+      "previewHeight": 1.5
+    }
+  ],
+  "materialCount": 7,
+  "materials": [
+    {
+      "source": "Assets/06.Materials/LookDevelopment/AssetStyleComparison/NeutralGround_Source.mat",
+      "target": "Assets/06.Materials/LookDevelopment/AssetStyleComparison/Generated/Ground/062e28b2afb4db944ae83e34e73904b3_2100000_0.mat",
+      "role": "Ground",
+      "identityPreserved": true,
+      "cutout": false,
+      "emissionMapPreserved": false,
+      "omittedMaps": [],
+      "sourceMetallic": 0.0
+    },
+    {
+      "source": "Assets/05.Models/Player/Paladin WProp J Nordstrom.fbx",
+      "target": "Assets/06.Materials/LookDevelopment/AssetStyleComparison/Generated/Character/78b95c7616460bd4cabe8f6460f5b497_1106563633393636324_2.mat",
+      "role": "Character",
+      "identityPreserved": true,
+      "cutout": false,
+      "emissionMapPreserved": false,
+      "omittedMaps": [],
+      "sourceMetallic": 0.0
+    },
+    {
+      "source": "Assets/05.Models/Monster/RPGMonsterPartnersPBRPolyart/Materials/PolyartDefault.mat",
+      "target": "Assets/06.Materials/LookDevelopment/AssetStyleComparison/Generated/Character/f1724eecaf9d4e7e93cc07cfcb6b4b97_2100000_2.mat",
+      "role": "Character",
+      "identityPreserved": true,
+      "cutout": false,
+      "emissionMapPreserved": false,
+      "omittedMaps": [],
+      "sourceMetallic": 0.0
+    },
+    {
+      "source": "Assets/05.Models/Monster/RPG Monster DUO PBR Polyart/Materials/PolyartDefault.mat",
+      "target": "Assets/06.Materials/LookDevelopment/AssetStyleComparison/Generated/Character/f5f7d4d2b3764ec4aa59441ec6c2697b_2100000_2.mat",
+      "role": "Character",
+      "identityPreserved": true,
+      "cutout": false,
+      "emissionMapPreserved": false,
+      "omittedMaps": [],
+      "sourceMetallic": 0.0
+    },
+    {
+      "source": "Assets/EmaceArt/Swamp_Nature/Materials/EA_Colorsheet.mat",
+      "target": "Assets/06.Materials/LookDevelopment/AssetStyleComparison/Generated/Foliage/02eb900d31cf96241b49053a4faf08b8_2100000_4.mat",
+      "role": "Foliage",
+      "identityPreserved": true,
+      "cutout": false,
+      "emissionMapPreserved": false,
+      "omittedMaps": [],
+      "sourceMetallic": 0.0
+    },
+    {
+      "source": "Assets/EmaceArt/Swamp_Nature/Materials/EA_Colorsheet.mat",
+      "target": "Assets/06.Materials/LookDevelopment/AssetStyleComparison/Generated/Environment/02eb900d31cf96241b49053a4faf08b8_2100000_1.mat",
+      "role": "Environment",
+      "identityPreserved": true,
+      "cutout": false,
+      "emissionMapPreserved": false,
+      "omittedMaps": [],
+      "sourceMetallic": 0.0
+    },
+    {
+      "source": "Assets/EmaceArt/Necropoly/Materials/ConcreteGlobal.mat",
+      "target": "Assets/06.Materials/LookDevelopment/AssetStyleComparison/Generated/Environment/19ee4e8a30f97c042bfbdba9e8c909e6_2100000_1.mat",
+      "role": "Environment",
+      "identityPreserved": true,
+      "cutout": false,
+      "emissionMapPreserved": false,
+      "omittedMaps": [],
+      "sourceMetallic": 0.0
+    }
+  ],
+  "sourceFilesChecked": 74,
+  "changedSources": [],
+  "previousScenePreserved": true,
+  "shaderErrors": [],
+  "passed": true,
+  "note": "Preview-only uniform scale; source meshes/normals unchanged. PBR normal/metallic/AO detail is intentionally omitted in cloned toon materials. Base maps/colors/UV and active emission maps are preserved. No color theme, outline, fog or bloom.",
+  "initialVerification": {
+    "changedSources": [
+      "Assets/05.Models/Monster/RPGMonsterPartnersPBRPolyart/Materials/PolyartDefault.mat"
+    ],
+    "passed": false
+  },
+  "finalSourceRestoration": {
+    "path": "Assets/05.Models/Monster/RPGMonsterPartnersPBRPolyart/Materials/PolyartDefault.mat",
+    "restoredProperty": "_MainTex",
+    "gitDiffExitCode": 0,
+    "explanation": "Unity auto-normalized the legacy texture alias during scene saving. Restored the original serialized value after final capture; initial failure retained above."
+  },
+  "precommitExitCode": 0,
+  "capturesReviewed": [
+    "comparison.png",
+    "shoulder-original.png",
+    "shoulder-unified.png",
+    "unified.png"
+  ],
+  "strongerToon": {
+    "date": "2026-11-11",
+    "materials": [
+      {
+        "file": "78b95c7616460bd4cabe8f6460f5b497_1106563633393636324_2.mat",
+        "role": "Character",
+        "settings": {
+          "shadow": "0.2",
+          "ambient": "0.08",
+          "threshold": "0.3",
+          "softness": "0.018",
+          "mid": "0"
+        }
+      },
+      {
+        "file": "f1724eecaf9d4e7e93cc07cfcb6b4b97_2100000_2.mat",
+        "role": "Character",
+        "settings": {
+          "shadow": "0.2",
+          "ambient": "0.08",
+          "threshold": "0.3",
+          "softness": "0.018",
+          "mid": "0"
+        }
+      },
+      {
+        "file": "f5f7d4d2b3764ec4aa59441ec6c2697b_2100000_2.mat",
+        "role": "Character",
+        "settings": {
+          "shadow": "0.2",
+          "ambient": "0.08",
+          "threshold": "0.3",
+          "softness": "0.018",
+          "mid": "0"
+        }
+      },
+      {
+        "file": "02eb900d31cf96241b49053a4faf08b8_2100000_1.mat",
+        "role": "Environment",
+        "settings": {
+          "shadow": "0.25",
+          "ambient": "0.1",
+          "threshold": "0.35",
+          "softness": "0.02",
+          "mid": "0"
+        }
+      },
+      {
+        "file": "19ee4e8a30f97c042bfbdba9e8c909e6_2100000_1.mat",
+        "role": "Environment",
+        "settings": {
+          "shadow": "0.25",
+          "ambient": "0.1",
+          "threshold": "0.35",
+          "softness": "0.02",
+          "mid": "0"
+        }
+      },
+      {
+        "file": "02eb900d31cf96241b49053a4faf08b8_2100000_4.mat",
+        "role": "Foliage",
+        "settings": {
+          "shadow": "0.28",
+          "ambient": "0.1",
+          "threshold": "0.3",
+          "softness": "0.03",
+          "mid": "0"
+        }
+      },
+      {
+        "file": "062e28b2afb4db944ae83e34e73904b3_2100000_0.mat",
+        "role": "Ground",
+        "settings": {
+          "shadow": "0.38",
+          "ambient": "0.16",
+          "threshold": "0.45",
+          "softness": "0.06",
+          "mid": "0.2"
+        }
+      }
+    ],
+    "checks": [
+      {
+        "file": "78b95c7616460bd4cabe8f6460f5b497_1106563633393636324_2.mat",
+        "onlyStyleParametersChanged": true
+      },
+      {
+        "file": "f1724eecaf9d4e7e93cc07cfcb6b4b97_2100000_2.mat",
+        "onlyStyleParametersChanged": true
+      },
+      {
+        "file": "f5f7d4d2b3764ec4aa59441ec6c2697b_2100000_2.mat",
+        "onlyStyleParametersChanged": true
+      },
+      {
+        "file": "02eb900d31cf96241b49053a4faf08b8_2100000_1.mat",
+        "onlyStyleParametersChanged": true
+      },
+      {
+        "file": "19ee4e8a30f97c042bfbdba9e8c909e6_2100000_1.mat",
+        "onlyStyleParametersChanged": true
+      },
+      {
+        "file": "02eb900d31cf96241b49053a4faf08b8_2100000_4.mat",
+        "onlyStyleParametersChanged": true
+      },
+      {
+        "file": "062e28b2afb4db944ae83e34e73904b3_2100000_0.mat",
+        "onlyStyleParametersChanged": true
+      }
+    ],
+    "renderReviewed": true,
+    "csharpModified": false
+  }
+}

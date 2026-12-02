@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_QuakeDust_Puff
+  m_Shader: {fileID: 4800000, guid: 63e19e0b933963c49822e01e54340a21, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _SOFTPARTICLES_ON
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _Density: 1
+    - _Dissolve: 0.2
+    - _NoiseScale: 3.2
+    - _RingRadius: 0.36
+    - _RingWidth: 0.14
+    - _Shape: 0
+    - _SoftFade: 2
+    - _SoftParticles: 1
+    - _WarpSpeed: 1.3
+    - _WarpStrength: 0.12
+    m_Colors:
+    - _Color: {r: 0.66, g: 0.56, b: 0.42, a: 1}
+    - _ShadowColor: {r: 0.42, g: 0.34, b: 0.25, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

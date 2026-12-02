@@ -1,0 +1,113 @@
+{
+  "sourceAtlas": "Assets/04.Images/UI/LumenHUD/Source/LumenHUD_Icons.png",
+  "sprites": [
+    {
+      "name": "Augment_Sun",
+      "file": "Assets/04.Images/UI/LumenHUD/Icons/Augment_Sun.png",
+      "width": 299,
+      "height": 299,
+      "sourceRect": {
+        "x": 75,
+        "y": 85,
+        "width": 299,
+        "height": 299
+      }
+    },
+    {
+      "name": "Augment_Crystal",
+      "file": "Assets/04.Images/UI/LumenHUD/Icons/Augment_Crystal.png",
+      "width": 244,
+      "height": 274,
+      "sourceRect": {
+        "x": 505,
+        "y": 93,
+        "width": 244,
+        "height": 274
+      }
+    },
+    {
+      "name": "Augment_Feather",
+      "file": "Assets/04.Images/UI/LumenHUD/Icons/Augment_Feather.png",
+      "width": 261,
+      "height": 298,
+      "sourceRect": {
+        "x": 907,
+        "y": 89,
+        "width": 261,
+        "height": 298
+      }
+    },
+    {
+      "name": "Augment_Spiral",
+      "file": "Assets/04.Images/UI/LumenHUD/Icons/Augment_Spiral.png",
+      "width": 285,
+      "height": 270,
+      "sourceRect": {
+        "x": 81,
+        "y": 495,
+        "width": 285,
+        "height": 270
+      }
+    },
+    {
+      "name": "Action_Primary",
+      "file": "Assets/04.Images/UI/LumenHUD/Icons/Action_Primary.png",
+      "width": 301,
+      "height": 236,
+      "sourceRect": {
+        "x": 476,
+        "y": 509,
+        "width": 301,
+        "height": 236
+      }
+    },
+    {
+      "name": "Action_Secondary",
+      "file": "Assets/04.Images/UI/LumenHUD/Icons/Action_Secondary.png",
+      "width": 270,
+      "height": 245,
+      "sourceRect": {
+        "x": 900,
+        "y": 507,
+        "width": 270,
+        "height": 245
+      }
+    },
+    {
+      "name": "Action_Dodge",
+      "file": "Assets/04.Images/UI/LumenHUD/Icons/Action_Dodge.png",
+      "width": 277,
+      "height": 259,
+      "sourceRect": {
+        "x": 83,
+        "y": 906,
+        "width": 277,
+        "height": 259
+      }
+    },
+    {
+      "name": "Action_Switch",
+      "file": "Assets/04.Images/UI/LumenHUD/Icons/Action_Switch.png",
+      "width": 297,
+      "height": 295,
+      "sourceRect": {
+        "x": 470,
+        "y": 880,
+        "width": 297,
+        "height": 295
+      }
+    },
+    {
+      "name": "EnemyCounter",
+      "file": "Assets/04.Images/UI/LumenHUD/Icons/EnemyCounter.png",
+      "width": 262,
+      "height": 242,
+      "sourceRect": {
+        "x": 897,
+        "y": 902,
+        "width": 262,
+        "height": 242
+      }
+    }
+  ]
+}

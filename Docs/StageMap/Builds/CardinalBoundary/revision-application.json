@@ -1,0 +1,12 @@
+{
+  "backup": "Temp/StageMap/CardinalBoundary/before-cleanup-20261116-073405-394.unity",
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "hiddenSouthernFungi": [
+    "GiantFungus_08"
+  ],
+  "protectedComponents": 1189,
+  "protectedTransforms": 1072,
+  "protectedSourceFiles": 44,
+  "nav": "Assets/11.DataTables/StageMap/SleepingWoods/NavMesh-SleepingWoods-C-NatureCollision.asset",
+  "navHash": "62-99-53-2A-39-41-B3-47-B3-A6-F7-B5-37-F2-8A-23-73-8A-39-55-83-62-F6-4E-31-35-12-EC-AA-81-E0-E2"
+}

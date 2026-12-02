@@ -1,0 +1,13 @@
+{
+  "stairs": 8,
+  "treadCount": 98,
+  "maximumRiser": 0.2,
+  "stairWidth": 8.0,
+  "stairRun": 10.0,
+  "actualSteppedCollider": true,
+  "smoothRampUnderStairs": false,
+  "verticalTerraceEdges": true,
+  "previousSceneDirtyBefore": false,
+  "previousSceneDirtyAfter": false,
+  "originalMapsAndSourceAssetsUnchanged": true
+}

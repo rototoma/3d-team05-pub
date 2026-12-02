@@ -1,0 +1,12 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_2_Stage.unity",
+  "backup": "Temp/Stage2Art/before-decoration.unity",
+  "houses": 7,
+  "towers": 2,
+  "houseVariants": 3,
+  "originalTerrainMeshUnchanged": true,
+  "originalBridgeCollidersUnchanged": true,
+  "sharedSourceAssetsUnchanged": true,
+  "previousSceneDirtyBefore": false,
+  "previousSceneDirtyAfter": false
+}

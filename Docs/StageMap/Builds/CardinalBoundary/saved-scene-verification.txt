@@ -1,0 +1,1 @@
+PASS: saved scene independently reloaded; four directional boundary zones / 24 props; no added collision; excluded from navigation; NavMesh hash unchanged; no missing scripts.

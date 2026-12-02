@@ -1,0 +1,1943 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "dirty": false,
+  "groups": [
+    {
+      "name": "01_Terrain_and_Ramps",
+      "children": 1
+    },
+    {
+      "name": "02_Boundary_Cliffs",
+      "children": 25
+    },
+    {
+      "name": "03_Forest",
+      "children": 84
+    },
+    {
+      "name": "04_Rocks_and_Ground_Dressing",
+      "children": 51
+    },
+    {
+      "name": "05_Bridges",
+      "children": 2
+    },
+    {
+      "name": "06_Landmark_and_Gimmick_Visuals",
+      "children": 0
+    },
+    {
+      "name": "07_Layout_Anchors",
+      "children": 21
+    },
+    {
+      "name": "08_Atmosphere",
+      "children": 4
+    },
+    {
+      "name": "10_BioluminescentForest",
+      "children": 62
+    },
+    {
+      "name": "11_PlayableNavMeshBounds",
+      "children": 8
+    },
+    {
+      "name": "12_CanopyDressing",
+      "children": 25
+    }
+  ],
+  "nav": "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"Unity.AI.Navigation::Unity.AI.Navigation.NavMeshSurface\",\"m_SerializedVersion\":0,\"m_AgentTypeID\":0,\"m_CollectObjects\":2,\"m_Size\":{\"x\":10.0,\"y\":10.0,\"z\":10.0},\"m_Center\":{\"x\":0.0,\"y\":2.0,\"z\":0.0},\"m_LayerMask\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_UseGeometry\":1,\"m_DefaultArea\":0,\"m_GenerateLinks\":false,\"m_IgnoreNavMeshAgent\":true,\"m_IgnoreNavMeshObstacle\":true,\"m_OverrideTileSize\":false,\"m_TileSize\":256,\"m_OverrideVoxelSize\":true,\"m_VoxelSize\":0.18000000715255738,\"m_MinRegionArea\":2.0,\"m_NavMeshData\":{\"fileID\":23800000,\"guid\":\"8aa3d15a14f9e0f429682105153f49a6\",\"type\":2},\"m_BuildHeightMesh\":false}}",
+  "targets": [
+    {
+      "name": "OuterCanopy_0_0",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-31.908, 8.515, -59.806)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_02a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_02a.fbx",
+          "vertices": 2260,
+          "submeshes": 1,
+          "localBounds": "Center: (1.44, 4.86, 0.12), Extents: (3.43, 5.62, 3.72)",
+          "worldBounds": "Center: (-31.94, 15.50, -59.83), Extents: (4.80, 6.99, 4.47)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_0_1",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-26.677, 8.806, -58.581)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_04a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_04a.fbx",
+          "vertices": 8805,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.55, 4.92, 0.34), Extents: (2.95, 4.94, 3.15)",
+          "worldBounds": "Center: (-26.68, 14.22, -58.58), Extents: (4.73, 5.41, 4.73)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_0_2",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-21.446, 8.993, -57.548)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_06d_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_06d.fbx",
+          "vertices": 21652,
+          "submeshes": 1,
+          "localBounds": "Center: (-1.92, 5.71, -1.95), Extents: (2.94, 5.53, 3.20)",
+          "worldBounds": "Center: (-21.45, 15.58, -57.54), Extents: (4.44, 6.58, 4.65)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_0_3",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-16.215, 8.082, -59.458)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_11a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_11a.fbx",
+          "vertices": 5870,
+          "submeshes": 1,
+          "localBounds": "Center: (2.73, 5.25, -0.62), Extents: (3.98, 5.22, 3.15)",
+          "worldBounds": "Center: (-16.18, 13.75, -59.43), Extents: (3.98, 5.66, 4.74)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_0_4",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-10.985, 6.858, -61.273)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_03a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_03a.fbx",
+          "vertices": 9507,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.33, 4.56, -1.16), Extents: (3.94, 4.73, 4.29)",
+          "worldBounds": "Center: (-11.00, 12.26, -61.28), Extents: (5.37, 5.39, 5.69)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_0_5",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-5.754, 6.969, -58.981)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_02a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_02a.fbx",
+          "vertices": 2260,
+          "submeshes": 1,
+          "localBounds": "Center: (1.44, 4.86, 0.12), Extents: (3.43, 5.62, 3.72)",
+          "worldBounds": "Center: (-5.75, 12.26, -58.95), Extents: (4.64, 5.29, 4.71)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_0_6",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-0.523, 8.140, -58.586)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_04a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_04a.fbx",
+          "vertices": 8805,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.55, 4.92, 0.34), Extents: (2.95, 4.94, 3.15)",
+          "worldBounds": "Center: (-0.52, 14.85, -58.59), Extents: (5.61, 6.71, 5.71)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_0_7",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(4.708, 8.259, -60.959)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_06d_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_06d.fbx",
+          "vertices": 21652,
+          "submeshes": 1,
+          "localBounds": "Center: (-1.92, 5.71, -1.95), Extents: (2.94, 5.53, 3.20)",
+          "worldBounds": "Center: (4.71, 13.94, -60.95), Extents: (3.86, 5.67, 4.03)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_0_8",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(9.938, 8.042, -57.657)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_11a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_11a.fbx",
+          "vertices": 5870,
+          "submeshes": 1,
+          "localBounds": "Center: (2.73, 5.25, -0.62), Extents: (3.98, 5.22, 3.15)",
+          "worldBounds": "Center: (9.93, 13.69, -57.70), Extents: (5.49, 5.65, 5.41)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_0_9",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(15.169, 7.699, -60.038)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_03a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_03a.fbx",
+          "vertices": 9507,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.33, 4.56, -1.16), Extents: (3.94, 4.73, 4.29)",
+          "worldBounds": "Center: (15.17, 12.78, -60.02), Extents: (5.45, 5.06, 5.17)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_0_10",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(20.400, 8.517, -60.231)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_02a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_02a.fbx",
+          "vertices": 2260,
+          "submeshes": 1,
+          "localBounds": "Center: (1.44, 4.86, 0.12), Extents: (3.43, 5.62, 3.72)",
+          "worldBounds": "Center: (20.43, 14.46, -60.24), Extents: (5.35, 5.95, 5.34)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_0_11",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(25.631, 8.544, -60.395)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_04a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_04a.fbx",
+          "vertices": 8805,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.55, 4.92, 0.34), Extents: (2.95, 4.94, 3.15)",
+          "worldBounds": "Center: (25.63, 15.50, -60.40), Extents: (6.04, 6.96, 5.98)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_0_12",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(30.862, 7.914, -58.581)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_06d_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_06d.fbx",
+          "vertices": 21652,
+          "submeshes": 1,
+          "localBounds": "Center: (-1.92, 5.71, -1.95), Extents: (2.94, 5.53, 3.20)",
+          "worldBounds": "Center: (30.87, 13.99, -58.59), Extents: (4.61, 6.07, 4.48)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_1_0",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(45.586, 8.473, -55.186)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_04a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_04a.fbx",
+          "vertices": 8805,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.55, 4.92, 0.34), Extents: (2.95, 4.94, 3.15)",
+          "worldBounds": "Center: (45.59, 13.86, -55.19), Extents: (3.56, 5.38, 3.76)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_1_1",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(45.850, 8.880, -49.450)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_06d_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_06d.fbx",
+          "vertices": 21652,
+          "submeshes": 1,
+          "localBounds": "Center: (-1.92, 5.71, -1.95), Extents: (2.94, 5.53, 3.20)",
+          "worldBounds": "Center: (45.84, 14.72, -49.45), Extents: (4.52, 5.84, 4.43)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_1_2",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(50.822, 8.655, -48.422)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_11a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_11a.fbx",
+          "vertices": 5870,
+          "submeshes": 1,
+          "localBounds": "Center: (2.73, 5.25, -0.62), Extents: (3.98, 5.22, 3.15)",
+          "worldBounds": "Center: (50.78, 13.94, -48.41), Extents: (5.07, 5.28, 5.12)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_1_3",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(53.670, 8.511, -45.270)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_03a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_03a.fbx",
+          "vertices": 9507,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.33, 4.56, -1.16), Extents: (3.94, 4.73, 4.29)",
+          "worldBounds": "Center: (53.69, 15.46, -45.28), Extents: (8.09, 6.92, 8.29)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_2_0",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(58.435, 8.861, -31.908)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_06d_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_06d.fbx",
+          "vertices": 21652,
+          "submeshes": 1,
+          "localBounds": "Center: (-1.92, 5.71, -1.95), Extents: (2.94, 5.53, 3.20)",
+          "worldBounds": "Center: (58.43, 15.13, -31.90), Extents: (4.93, 6.26, 4.91)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_2_1",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(58.365, 8.154, -26.677)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_11a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_11a.fbx",
+          "vertices": 5870,
+          "submeshes": 1,
+          "localBounds": "Center: (2.73, 5.25, -0.62), Extents: (3.98, 5.22, 3.15)",
+          "worldBounds": "Center: (58.39, 14.75, -26.63), Extents: (6.13, 6.59, 6.40)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_2_2",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(58.328, 7.744, -21.446)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_03a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_03a.fbx",
+          "vertices": 9507,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.33, 4.56, -1.16), Extents: (3.94, 4.73, 4.29)",
+          "worldBounds": "Center: (58.34, 13.06, -21.43), Extents: (6.52, 5.30, 6.51)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_2_3",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(61.072, 8.455, -16.215)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_02a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_02a.fbx",
+          "vertices": 2260,
+          "submeshes": 1,
+          "localBounds": "Center: (1.44, 4.86, 0.12), Extents: (3.43, 5.62, 3.72)",
+          "worldBounds": "Center: (61.04, 14.62, -16.23), Extents: (4.27, 6.17, 3.98)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_2_4",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(60.501, 8.398, -10.985)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_04a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_04a.fbx",
+          "vertices": 8805,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.55, 4.92, 0.34), Extents: (2.95, 4.94, 3.15)",
+          "worldBounds": "Center: (60.50, 15.14, -10.98), Extents: (5.89, 6.74, 5.87)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_2_5",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(58.650, 7.738, -5.754)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_06d_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_06d.fbx",
+          "vertices": 21652,
+          "submeshes": 1,
+          "localBounds": "Center: (-1.92, 5.71, -1.95), Extents: (2.94, 5.53, 3.20)",
+          "worldBounds": "Center: (58.64, 13.03, -5.75), Extents: (3.53, 5.29, 3.33)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_2_6",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(61.416, 8.215, -0.523)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_11a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_11a.fbx",
+          "vertices": 5870,
+          "submeshes": 1,
+          "localBounds": "Center: (2.73, 5.25, -0.62), Extents: (3.98, 5.22, 3.15)",
+          "worldBounds": "Center: (61.42, 13.33, -0.48), Extents: (4.98, 5.12, 4.84)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_2_7",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(58.118, 8.826, 4.708)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_03a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_03a.fbx",
+          "vertices": 9507,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.33, 4.56, -1.16), Extents: (3.94, 4.73, 4.29)",
+          "worldBounds": "Center: (58.11, 15.14, 4.73), Extents: (7.61, 6.29, 7.46)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_2_8",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(61.897, 8.032, 9.938)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_02a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_02a.fbx",
+          "vertices": 2260,
+          "submeshes": 1,
+          "localBounds": "Center: (1.44, 4.86, 0.12), Extents: (3.43, 5.62, 3.72)",
+          "worldBounds": "Center: (61.87, 14.41, 9.95), Extents: (5.47, 6.38, 5.59)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_2_9",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(58.246, 7.811, 15.169)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_04a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_04a.fbx",
+          "vertices": 8805,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.55, 4.92, 0.34), Extents: (2.95, 4.94, 3.15)",
+          "worldBounds": "Center: (58.25, 14.16, 15.17), Extents: (5.23, 6.35, 5.09)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_2_10",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(60.981, 7.119, 20.400)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_06d_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_06d.fbx",
+          "vertices": 21652,
+          "submeshes": 1,
+          "localBounds": "Center: (-1.92, 5.71, -1.95), Extents: (2.94, 5.53, 3.20)",
+          "worldBounds": "Center: (60.98, 12.33, 20.39), Extents: (3.77, 5.21, 3.89)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_2_11",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(60.742, 7.943, 25.631)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_11a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_11a.fbx",
+          "vertices": 5870,
+          "submeshes": 1,
+          "localBounds": "Center: (2.73, 5.25, -0.62), Extents: (3.98, 5.22, 3.15)",
+          "worldBounds": "Center: (60.79, 13.52, 25.63), Extents: (5.14, 5.58, 5.40)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_2_12",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(62.498, 8.144, 30.862)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_03a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_03a.fbx",
+          "vertices": 9507,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.33, 4.56, -1.16), Extents: (3.94, 4.73, 4.29)",
+          "worldBounds": "Center: (62.51, 13.83, 30.84), Extents: (6.78, 5.67, 6.61)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_3_0",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(56.443, 6.551, 46.843)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_11a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_11a.fbx",
+          "vertices": 5870,
+          "submeshes": 1,
+          "localBounds": "Center: (2.73, 5.25, -0.62), Extents: (3.98, 5.22, 3.15)",
+          "worldBounds": "Center: (56.40, 11.62, 46.85), Extents: (4.92, 5.07, 4.86)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_3_1",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(53.267, 7.540, 49.667)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_03a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_03a.fbx",
+          "vertices": 9507,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.33, 4.56, -1.16), Extents: (3.94, 4.73, 4.29)",
+          "worldBounds": "Center: (53.25, 14.42, 49.68), Extents: (8.34, 6.86, 8.42)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_3_2",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(47.322, 8.201, 49.722)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_02a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_02a.fbx",
+          "vertices": 2260,
+          "submeshes": 1,
+          "localBounds": "Center: (1.44, 4.86, 0.12), Extents: (3.43, 5.62, 3.72)",
+          "worldBounds": "Center: (47.33, 13.97, 49.69), Extents: (4.54, 5.77, 4.72)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_3_3",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(44.473, 8.334, 52.873)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_04a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_04a.fbx",
+          "vertices": 8805,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.55, 4.92, 0.34), Extents: (2.95, 4.94, 3.15)",
+          "worldBounds": "Center: (44.47, 13.65, 52.87), Extents: (3.23, 5.32, 3.45)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_4_0",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(31.908, 9.402, 57.388)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_03a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_03a.fbx",
+          "vertices": 9507,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.33, 4.56, -1.16), Extents: (3.94, 4.73, 4.29)",
+          "worldBounds": "Center: (31.92, 15.74, 57.40), Extents: (7.62, 6.32, 7.72)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_4_1",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(26.677, 9.248, 59.349)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_02a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_02a.fbx",
+          "vertices": 2260,
+          "submeshes": 1,
+          "localBounds": "Center: (1.44, 4.86, 0.12), Extents: (3.43, 5.62, 3.72)",
+          "worldBounds": "Center: (26.66, 14.35, 59.37), Extents: (3.47, 5.11, 3.70)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_4_2",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(21.446, 8.433, 60.752)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_04a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_04a.fbx",
+          "vertices": 8805,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.55, 4.92, 0.34), Extents: (2.95, 4.94, 3.15)",
+          "worldBounds": "Center: (21.45, 14.26, 60.75), Extents: (5.08, 5.82, 5.09)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_4_3",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(16.215, 8.249, 60.917)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_06d_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_06d.fbx",
+          "vertices": 21652,
+          "submeshes": 1,
+          "localBounds": "Center: (-1.92, 5.71, -1.95), Extents: (2.94, 5.53, 3.20)",
+          "worldBounds": "Center: (16.22, 13.28, 60.92), Extents: (3.03, 5.02, 3.24)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_4_4",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(10.985, 8.363, 60.627)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_11a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_11a.fbx",
+          "vertices": 5870,
+          "submeshes": 1,
+          "localBounds": "Center: (2.73, 5.25, -0.62), Extents: (3.98, 5.22, 3.15)",
+          "worldBounds": "Center: (10.96, 13.38, 60.66), Extents: (4.21, 5.01, 3.54)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_4_5",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(5.754, 8.418, 60.645)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_03a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_03a.fbx",
+          "vertices": 9507,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.33, 4.56, -1.16), Extents: (3.94, 4.73, 4.29)",
+          "worldBounds": "Center: (5.73, 15.35, 60.66), Extents: (7.91, 6.91, 8.14)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_4_6",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(0.523, 8.174, 56.654)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_02a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_02a.fbx",
+          "vertices": 2260,
+          "submeshes": 1,
+          "localBounds": "Center: (1.44, 4.86, 0.12), Extents: (3.43, 5.62, 3.72)",
+          "worldBounds": "Center: (0.49, 13.89, 56.65), Extents: (4.78, 5.72, 4.61)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_4_7",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-4.708, 8.588, 56.803)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_04a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_04a.fbx",
+          "vertices": 8805,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.55, 4.92, 0.34), Extents: (2.95, 4.94, 3.15)",
+          "worldBounds": "Center: (-4.71, 15.24, 56.80), Extents: (4.58, 6.65, 4.80)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_4_8",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-9.938, 9.546, 57.831)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_06d_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_06d.fbx",
+          "vertices": 21652,
+          "submeshes": 1,
+          "localBounds": "Center: (-1.92, 5.71, -1.95), Extents: (2.94, 5.53, 3.20)",
+          "worldBounds": "Center: (-9.93, 15.18, 57.83), Extents: (3.86, 5.63, 3.66)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_4_9",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-15.169, 9.378, 56.829)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_11a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_11a.fbx",
+          "vertices": 5870,
+          "submeshes": 1,
+          "localBounds": "Center: (2.73, 5.25, -0.62), Extents: (3.98, 5.22, 3.15)",
+          "worldBounds": "Center: (-15.22, 15.64, 56.82), Extents: (5.15, 6.26, 5.76)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_4_10",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-20.400, 8.713, 58.708)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_03a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_03a.fbx",
+          "vertices": 9507,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.33, 4.56, -1.16), Extents: (3.94, 4.73, 4.29)",
+          "worldBounds": "Center: (-20.42, 15.72, 58.71), Extents: (6.39, 6.98, 6.86)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_4_11",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-25.631, 8.644, 57.592)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_02a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_02a.fbx",
+          "vertices": 2260,
+          "submeshes": 1,
+          "localBounds": "Center: (1.44, 4.86, 0.12), Extents: (3.43, 5.62, 3.72)",
+          "worldBounds": "Center: (-25.60, 14.84, 57.57), Extents: (4.96, 6.20, 5.14)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_4_12",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-30.862, 9.212, 57.504)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_04a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_04a.fbx",
+          "vertices": 8805,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.55, 4.92, 0.34), Extents: (2.95, 4.94, 3.15)",
+          "worldBounds": "Center: (-30.86, 14.68, 57.50), Extents: (3.56, 5.46, 3.34)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_5_0",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-46.268, 8.684, 55.868)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_02a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_02a.fbx",
+          "vertices": 2260,
+          "submeshes": 1,
+          "localBounds": "Center: (1.44, 4.86, 0.12), Extents: (3.43, 5.62, 3.72)",
+          "worldBounds": "Center: (-46.30, 14.27, 55.88), Extents: (4.69, 5.58, 4.82)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_5_1",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-45.845, 8.368, 49.445)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_04a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_04a.fbx",
+          "vertices": 8805,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.55, 4.92, 0.34), Extents: (2.95, 4.94, 3.15)",
+          "worldBounds": "Center: (-45.85, 13.88, 49.45), Extents: (3.87, 5.52, 4.05)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_5_2",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-52.463, 8.895, 50.063)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_06d_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_06d.fbx",
+          "vertices": 21652,
+          "submeshes": 1,
+          "localBounds": "Center: (-1.92, 5.71, -1.95), Extents: (2.94, 5.53, 3.20)",
+          "worldBounds": "Center: (-52.46, 14.42, 50.06), Extents: (4.11, 5.53, 4.22)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_5_3",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-52.172, 8.839, 43.772)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_11a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_11a.fbx",
+          "vertices": 5870,
+          "submeshes": 1,
+          "localBounds": "Center: (2.73, 5.25, -0.62), Extents: (3.98, 5.22, 3.15)",
+          "worldBounds": "Center: (-52.22, 14.95, 43.80), Extents: (5.82, 6.12, 5.38)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_6_0",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-62.371, 8.342, 31.908)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_04a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_04a.fbx",
+          "vertices": 8805,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.55, 4.92, 0.34), Extents: (2.95, 4.94, 3.15)",
+          "worldBounds": "Center: (-62.37, 13.88, 31.91), Extents: (4.40, 5.54, 4.25)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_6_1",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-57.669, 8.761, 26.677)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_06d_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_06d.fbx",
+          "vertices": 21652,
+          "submeshes": 1,
+          "localBounds": "Center: (-1.92, 5.71, -1.95), Extents: (2.94, 5.53, 3.20)",
+          "worldBounds": "Center: (-57.66, 13.96, 26.67), Extents: (4.01, 5.19, 3.93)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_6_2",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-61.754, 10.103, 21.446)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_11a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_11a.fbx",
+          "vertices": 5870,
+          "submeshes": 1,
+          "localBounds": "Center: (2.73, 5.25, -0.62), Extents: (3.98, 5.22, 3.15)",
+          "worldBounds": "Center: (-61.72, 15.59, 21.47), Extents: (3.67, 5.49, 4.46)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_6_3",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-58.114, 9.484, 16.215)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_03a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_03a.fbx",
+          "vertices": 9507,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.33, 4.56, -1.16), Extents: (3.94, 4.73, 4.29)",
+          "worldBounds": "Center: (-58.11, 15.80, 16.24), Extents: (6.34, 6.30, 5.93)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_6_4",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-61.385, 9.830, 10.985)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_02a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_02a.fbx",
+          "vertices": 2260,
+          "submeshes": 1,
+          "localBounds": "Center: (1.44, 4.86, 0.12), Extents: (3.43, 5.62, 3.72)",
+          "worldBounds": "Center: (-61.40, 15.57, 11.01), Extents: (3.88, 5.74, 4.14)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_6_5",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-62.283, 9.403, 5.754)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_04a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_04a.fbx",
+          "vertices": 8805,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.55, 4.92, 0.34), Extents: (2.95, 4.94, 3.15)",
+          "worldBounds": "Center: (-62.28, 15.41, 5.75), Extents: (5.03, 6.01, 5.12)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_6_6",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-56.697, 8.909, 0.523)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_06d_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_06d.fbx",
+          "vertices": 21652,
+          "submeshes": 1,
+          "localBounds": "Center: (-1.92, 5.71, -1.95), Extents: (2.94, 5.53, 3.20)",
+          "worldBounds": "Center: (-56.69, 14.96, 0.52), Extents: (3.92, 6.04, 3.68)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_6_7",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-58.450, 9.038, -4.708)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_11a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_11a.fbx",
+          "vertices": 5870,
+          "submeshes": 1,
+          "localBounds": "Center: (2.73, 5.25, -0.62), Extents: (3.98, 5.22, 3.15)",
+          "worldBounds": "Center: (-58.44, 14.36, -4.75), Extents: (5.01, 5.32, 4.59)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_6_8",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-61.786, 9.385, -9.938)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_03a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_03a.fbx",
+          "vertices": 9507,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.33, 4.56, -1.16), Extents: (3.94, 4.73, 4.29)",
+          "worldBounds": "Center: (-61.81, 16.39, -9.93), Extents: (7.89, 6.99, 8.15)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_6_9",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-62.476, 9.362, -15.169)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_02a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_02a.fbx",
+          "vertices": 2260,
+          "submeshes": 1,
+          "localBounds": "Center: (1.44, 4.86, 0.12), Extents: (3.43, 5.62, 3.72)",
+          "worldBounds": "Center: (-62.48, 15.00, -15.14), Extents: (4.46, 5.63, 4.63)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_6_10",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-61.256, 9.524, -20.400)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_04a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_04a.fbx",
+          "vertices": 8805,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.55, 4.92, 0.34), Extents: (2.95, 4.94, 3.15)",
+          "worldBounds": "Center: (-61.26, 16.38, -20.40), Extents: (5.61, 6.85, 5.74)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_6_11",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-61.764, 10.067, -25.631)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_06d_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_06d.fbx",
+          "vertices": 21652,
+          "submeshes": 1,
+          "localBounds": "Center: (-1.92, 5.71, -1.95), Extents: (2.94, 5.53, 3.20)",
+          "worldBounds": "Center: (-61.76, 15.85, -25.63), Extents: (3.73, 5.78, 3.50)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_6_12",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-60.786, 9.567, -30.862)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_11a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_11a.fbx",
+          "vertices": 5870,
+          "submeshes": 1,
+          "localBounds": "Center: (2.73, 5.25, -0.62), Extents: (3.98, 5.22, 3.15)",
+          "worldBounds": "Center: (-60.82, 16.52, -30.81), Extents: (5.34, 6.95, 4.25)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_7_0",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-54.799, 8.543, -45.199)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_06d_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_06d.fbx",
+          "vertices": 21652,
+          "submeshes": 1,
+          "localBounds": "Center: (-1.92, 5.71, -1.95), Extents: (2.94, 5.53, 3.20)",
+          "worldBounds": "Center: (-54.80, 14.13, -45.21), Extents: (3.37, 5.58, 3.59)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_7_1",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-51.392, 9.708, -47.792)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_11a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_11a.fbx",
+          "vertices": 5870,
+          "submeshes": 1,
+          "localBounds": "Center: (2.73, 5.25, -0.62), Extents: (3.98, 5.22, 3.15)",
+          "worldBounds": "Center: (-51.38, 15.87, -47.74), Extents: (5.88, 6.16, 5.99)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_7_2",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-46.889, 10.629, -49.289)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_03a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_03a.fbx",
+          "vertices": 9507,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.33, 4.56, -1.16), Extents: (3.94, 4.73, 4.29)",
+          "worldBounds": "Center: (-46.87, 16.11, -49.28), Extents: (6.67, 5.47, 6.72)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OuterCanopy_7_3",
+      "group": "03_Forest",
+      "inside": false,
+      "position": "(-43.274, 10.313, -51.674)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_02a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_02a.fbx",
+          "vertices": 2260,
+          "submeshes": 1,
+          "localBounds": "Center: (1.44, 4.86, 0.12), Extents: (3.43, 5.62, 3.72)",
+          "worldBounds": "Center: (-43.31, 17.20, -51.69), Extents: (4.78, 6.88, 4.46)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "InnerEdgeTree_0",
+      "group": "03_Forest",
+      "inside": true,
+      "position": "(-41.000, 0.006, 20.000)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_02a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_02a.fbx",
+          "vertices": 2260,
+          "submeshes": 1,
+          "localBounds": "Center: (1.44, 4.86, 0.12), Extents: (3.43, 5.62, 3.72)",
+          "worldBounds": "Center: (-41.01, 3.76, 20.02), Extents: (2.29, 3.75, 2.48)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "InnerEdgeTree_1",
+      "group": "03_Forest",
+      "inside": true,
+      "position": "(41.000, 0.000, 20.000)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_04a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_04a.fbx",
+          "vertices": 8805,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.55, 4.92, 0.34), Extents: (2.95, 4.94, 3.15)",
+          "worldBounds": "Center: (41.00, 3.75, 20.00), Extents: (3.08, 3.75, 3.00)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "InnerEdgeTree_2",
+      "group": "03_Forest",
+      "inside": true,
+      "position": "(-41.000, 0.000, -22.000)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_06d_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_06d.fbx",
+          "vertices": 21652,
+          "submeshes": 1,
+          "localBounds": "Center: (-1.92, 5.71, -1.95), Extents: (2.94, 5.53, 3.20)",
+          "worldBounds": "Center: (-41.00, 3.75, -22.00), Extents: (2.95, 3.75, 2.94)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "InnerEdgeTree_3",
+      "group": "03_Forest",
+      "inside": true,
+      "position": "(43.000, 0.036, -19.000)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_11a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_11a.fbx",
+          "vertices": 5870,
+          "submeshes": 1,
+          "localBounds": "Center: (2.73, 5.25, -0.62), Extents: (3.98, 5.22, 3.15)",
+          "worldBounds": "Center: (42.99, 3.77, -18.97), Extents: (3.47, 3.74, 3.13)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "InnerEdgeTree_4",
+      "group": "03_Forest",
+      "inside": true,
+      "position": "(-17.000, 0.005, 42.000)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_03a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_03a.fbx",
+          "vertices": 9507,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.33, 4.56, -1.16), Extents: (3.94, 4.73, 4.29)",
+          "worldBounds": "Center: (-17.00, 3.76, 42.01), Extents: (3.50, 3.74, 3.23)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "InnerEdgeTree_5",
+      "group": "03_Forest",
+      "inside": true,
+      "position": "(25.000, 0.000, 40.000)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA01_Env_Tree_02a_LOD0",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Tree_02a.fbx",
+          "vertices": 2260,
+          "submeshes": 1,
+          "localBounds": "Center: (1.44, 4.86, 0.12), Extents: (3.43, 5.62, 3.72)",
+          "worldBounds": "Center: (24.98, 3.75, 40.01), Extents: (3.12, 3.75, 3.22)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0668_c5ce60ff"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CoverRock_1",
+      "group": "04_Rocks_and_Ground_Dressing",
+      "inside": true,
+      "position": "(-14.000, 0.142, 6.000)",
+      "colliders": [
+        {
+          "type": "CapsuleCollider",
+          "name": "CoverRock_1",
+          "enabled": true,
+          "isTrigger": false,
+          "active": true,
+          "bounds": "Center: (-14.00, 1.64, 6.00), Extents: (1.80, 1.80, 1.80)"
+        }
+      ],
+      "meshes": [
+        {
+          "name": "EA01_Env_Rock_01a",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Rock_01a.fbx",
+          "vertices": 1066,
+          "submeshes": 1,
+          "localBounds": "Center: (0.56, 1.13, 0.25), Extents: (5.44, 2.56, 3.81)",
+          "worldBounds": "Center: (-14.00, 1.54, 6.00), Extents: (2.26, 1.40, 2.17)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0792_0b2d7aea"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CoverRock_2",
+      "group": "04_Rocks_and_Ground_Dressing",
+      "inside": true,
+      "position": "(14.000, -0.150, -2.000)",
+      "colliders": [
+        {
+          "type": "CapsuleCollider",
+          "name": "CoverRock_2",
+          "enabled": true,
+          "isTrigger": false,
+          "active": true,
+          "bounds": "Center: (14.00, 1.35, -2.00), Extents: (1.80, 1.80, 1.80)"
+        }
+      ],
+      "meshes": [
+        {
+          "name": "EA01_Env_Rock_01c",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Rock_01c.fbx",
+          "vertices": 417,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.07, 3.34, 0.14), Extents: (6.85, 3.34, 5.51)",
+          "worldBounds": "Center: (14.00, 1.25, -2.00), Extents: (2.01, 1.40, 2.13)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0792_0b2d7aea"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CoverRock_3",
+      "group": "04_Rocks_and_Ground_Dressing",
+      "inside": true,
+      "position": "(-14.000, -0.144, -12.000)",
+      "colliders": [
+        {
+          "type": "CapsuleCollider",
+          "name": "CoverRock_3",
+          "enabled": true,
+          "isTrigger": false,
+          "active": true,
+          "bounds": "Center: (-14.00, 1.36, -12.00), Extents: (1.80, 1.80, 1.80)"
+        }
+      ],
+      "meshes": [
+        {
+          "name": "EA01_Env_Rock_01a",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Rock_01a.fbx",
+          "vertices": 1066,
+          "submeshes": 1,
+          "localBounds": "Center: (0.56, 1.13, 0.25), Extents: (5.44, 2.56, 3.81)",
+          "worldBounds": "Center: (-14.00, 1.26, -12.00), Extents: (1.96, 1.40, 1.83)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0792_0b2d7aea"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CoverRock_4",
+      "group": "04_Rocks_and_Ground_Dressing",
+      "inside": true,
+      "position": "(-3.000, -0.150, 13.000)",
+      "colliders": [
+        {
+          "type": "CapsuleCollider",
+          "name": "CoverRock_4",
+          "enabled": true,
+          "isTrigger": false,
+          "active": true,
+          "bounds": "Center: (-3.00, 1.35, 13.00), Extents: (1.80, 1.80, 1.80)"
+        }
+      ],
+      "meshes": [
+        {
+          "name": "EA01_Env_Rock_01c",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Rock_01c.fbx",
+          "vertices": 417,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.07, 3.34, 0.14), Extents: (6.85, 3.34, 5.51)",
+          "worldBounds": "Center: (-3.00, 1.25, 13.00), Extents: (1.68, 1.40, 1.83)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0792_0b2d7aea"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RockObstacle_01",
+      "group": "04_Rocks_and_Ground_Dressing",
+      "inside": true,
+      "position": "(-40.000, -0.150, 24.000)",
+      "colliders": [
+        {
+          "type": "CapsuleCollider",
+          "name": "RockObstacle_01",
+          "enabled": true,
+          "isTrigger": false,
+          "active": true,
+          "bounds": "Center: (-40.00, 1.15, 24.00), Extents: (1.65, 1.65, 1.65)"
+        }
+      ],
+      "meshes": [
+        {
+          "name": "EA01_Env_Rock_01b",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Rock_01b.fbx",
+          "vertices": 538,
+          "submeshes": 1,
+          "localBounds": "Center: (1.77, 2.47, 1.82), Extents: (5.49, 2.59, 4.74)",
+          "worldBounds": "Center: (-40.00, 0.90, 24.00), Extents: (1.75, 1.05, 1.60)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0792_0b2d7aea"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RockObstacle_02",
+      "group": "04_Rocks_and_Ground_Dressing",
+      "inside": true,
+      "position": "(40.000, -0.150, 26.000)",
+      "colliders": [
+        {
+          "type": "CapsuleCollider",
+          "name": "RockObstacle_02",
+          "enabled": true,
+          "isTrigger": false,
+          "active": true,
+          "bounds": "Center: (40.00, 1.15, 26.00), Extents: (1.65, 1.65, 1.65)"
+        }
+      ],
+      "meshes": [
+        {
+          "name": "EA01_Env_Rock_01c",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Rock_01c.fbx",
+          "vertices": 417,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.07, 3.34, 0.14), Extents: (6.85, 3.34, 5.51)",
+          "worldBounds": "Center: (40.00, 1.13, 26.00), Extents: (2.36, 1.28, 2.37)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0792_0b2d7aea"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RockObstacle_03",
+      "group": "04_Rocks_and_Ground_Dressing",
+      "inside": true,
+      "position": "(38.000, -0.150, -34.000)",
+      "colliders": [
+        {
+          "type": "CapsuleCollider",
+          "name": "RockObstacle_03",
+          "enabled": true,
+          "isTrigger": false,
+          "active": true,
+          "bounds": "Center: (38.00, 1.15, -34.00), Extents: (1.65, 1.65, 1.65)"
+        }
+      ],
+      "meshes": [
+        {
+          "name": "EA01_Env_Rock_01d",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Rock_01d.fbx",
+          "vertices": 186,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.06, 2.31, 0.23), Extents: (3.29, 2.47, 1.46)",
+          "worldBounds": "Center: (38.00, 1.35, -34.00), Extents: (1.72, 1.50, 1.86)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0792_0b2d7aea"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RockObstacle_04",
+      "group": "04_Rocks_and_Ground_Dressing",
+      "inside": true,
+      "position": "(-38.000, -0.150, -32.000)",
+      "colliders": [
+        {
+          "type": "CapsuleCollider",
+          "name": "RockObstacle_04",
+          "enabled": true,
+          "isTrigger": false,
+          "active": true,
+          "bounds": "Center: (-38.00, 1.15, -32.00), Extents: (1.65, 1.65, 1.65)"
+        }
+      ],
+      "meshes": [
+        {
+          "name": "EA01_Env_Rock_01a",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Rock_01a.fbx",
+          "vertices": 1066,
+          "submeshes": 1,
+          "localBounds": "Center: (0.56, 1.13, 0.25), Extents: (5.44, 2.56, 3.81)",
+          "worldBounds": "Center: (-38.00, 0.90, -32.00), Extents: (2.37, 1.05, 2.34)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0792_0b2d7aea"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RockObstacle_05",
+      "group": "04_Rocks_and_Ground_Dressing",
+      "inside": true,
+      "position": "(-14.000, -0.150, -41.000)",
+      "colliders": [
+        {
+          "type": "CapsuleCollider",
+          "name": "RockObstacle_05",
+          "enabled": true,
+          "isTrigger": false,
+          "active": true,
+          "bounds": "Center: (-14.00, 1.15, -41.00), Extents: (1.65, 1.65, 1.65)"
+        }
+      ],
+      "meshes": [
+        {
+          "name": "EA01_Env_Rock_01b",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Rock_01b.fbx",
+          "vertices": 538,
+          "submeshes": 1,
+          "localBounds": "Center: (1.77, 2.47, 1.82), Extents: (5.49, 2.59, 4.74)",
+          "worldBounds": "Center: (-14.00, 1.13, -41.00), Extents: (1.96, 1.28, 1.83)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0792_0b2d7aea"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RockObstacle_06",
+      "group": "04_Rocks_and_Ground_Dressing",
+      "inside": true,
+      "position": "(14.000, -0.150, -41.000)",
+      "colliders": [
+        {
+          "type": "CapsuleCollider",
+          "name": "RockObstacle_06",
+          "enabled": true,
+          "isTrigger": false,
+          "active": true,
+          "bounds": "Center: (14.00, 1.15, -41.00), Extents: (1.65, 1.65, 1.65)"
+        }
+      ],
+      "meshes": [
+        {
+          "name": "EA01_Env_Rock_01c",
+          "source": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Meshes/EA01_Env_Rock_01c.fbx",
+          "vertices": 417,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.07, 3.34, 0.14), Extents: (6.85, 3.34, 5.51)",
+          "worldBounds": "Center: (14.00, 1.35, -41.00), Extents: (2.31, 1.50, 2.35)",
+          "materials": [
+            "C_Readable_C_C_Stage_EA_Colorsheet_0792_0b2d7aea"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AncientTree_0",
+      "group": "10_BioluminescentForest",
+      "inside": false,
+      "position": "(-79.644, 13.160, 20.044)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA03_Environment_Nature_Tree_1a_LOD0",
+          "source": "Assets/EmaceArt/Necropoly/Meshes/EA03_Environment_Nature_Tree_1a.fbx",
+          "vertices": 4237,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.24, 10.83, -0.26), Extents: (13.26, 14.25, 14.95)",
+          "worldBounds": "Center: (-80.00, 31.40, 20.00), Extents: (19.79, 24.00, 20.00)",
+          "materials": [
+            "C_Readable_C_DeepBark_2fe7639a"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AncientTree_1",
+      "group": "10_BioluminescentForest",
+      "inside": false,
+      "position": "(-47.987, 13.826, 75.614)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA03_Environment_Nature_Tree_1a_LOD0",
+          "source": "Assets/EmaceArt/Necropoly/Meshes/EA03_Environment_Nature_Tree_1a.fbx",
+          "vertices": 4237,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.24, 10.83, -0.26), Extents: (13.26, 14.25, 14.95)",
+          "worldBounds": "Center: (-48.00, 33.97, 76.00), Extents: (21.50, 26.50, 21.50)",
+          "materials": [
+            "C_Readable_C_DeepBark_2fe7639a"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AncientTree_2",
+      "group": "10_BioluminescentForest",
+      "inside": false,
+      "position": "(18.610, 13.188, 82.166)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA03_Environment_Nature_Tree_1a_LOD0",
+          "source": "Assets/EmaceArt/Necropoly/Meshes/EA03_Environment_Nature_Tree_1a.fbx",
+          "vertices": 4237,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.24, 10.83, -0.26), Extents: (13.26, 14.25, 14.95)",
+          "worldBounds": "Center: (19.00, 36.37, 82.00), Extents: (22.00, 30.50, 20.80)",
+          "materials": [
+            "C_Readable_C_DeepBark_2fe7639a"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AncientTree_3",
+      "group": "10_BioluminescentForest",
+      "inside": false,
+      "position": "(76.018, 13.221, 44.332)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA03_Environment_Nature_Tree_1a_LOD0",
+          "source": "Assets/EmaceArt/Necropoly/Meshes/EA03_Environment_Nature_Tree_1a.fbx",
+          "vertices": 4237,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.24, 10.83, -0.26), Extents: (13.26, 14.25, 14.95)",
+          "worldBounds": "Center: (76.00, 31.85, 44.00), Extents: (18.31, 24.50, 18.50)",
+          "materials": [
+            "C_Readable_C_DeepBark_2fe7639a"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AncientTree_4",
+      "group": "10_BioluminescentForest",
+      "inside": false,
+      "position": "(83.347, 12.661, -28.113)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA03_Environment_Nature_Tree_1a_LOD0",
+          "source": "Assets/EmaceArt/Necropoly/Meshes/EA03_Environment_Nature_Tree_1a.fbx",
+          "vertices": 4237,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.24, 10.83, -0.26), Extents: (13.26, 14.25, 14.95)",
+          "worldBounds": "Center: (83.00, 33.57, -28.00), Extents: (19.50, 27.50, 18.67)",
+          "materials": [
+            "C_Readable_C_DeepBark_2fe7639a"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AncientTree_5",
+      "group": "10_BioluminescentForest",
+      "inside": false,
+      "position": "(-74.295, 13.277, -46.315)",
+      "colliders": [],
+      "meshes": [
+        {
+          "name": "EA03_Environment_Nature_Tree_1a_LOD0",
+          "source": "Assets/EmaceArt/Necropoly/Meshes/EA03_Environment_Nature_Tree_1a.fbx",
+          "vertices": 4237,
+          "submeshes": 1,
+          "localBounds": "Center: (-0.24, 10.83, -0.26), Extents: (13.26, 14.25, 14.95)",
+          "worldBounds": "Center: (-74.00, 31.14, -46.00), Extents: (15.96, 23.50, 18.00)",
+          "materials": [
+            "C_Readable_C_DeepBark_2fe7639a"
+          ]
+        }
+      ]
+    }
+  ]
+}

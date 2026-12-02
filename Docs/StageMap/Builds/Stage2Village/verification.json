@@ -1,0 +1,355 @@
+{
+  "savedSceneReloaded": true,
+  "houses": 7,
+  "towers": 2,
+  "variants": 3,
+  "connectedProbes": 83,
+  "probes": [
+    {
+      "name": "B1_DeckCenter",
+      "connected": true
+    },
+    {
+      "name": "B2_DeckCenter",
+      "connected": true
+    },
+    {
+      "name": "B3_DeckCenter",
+      "connected": true
+    },
+    {
+      "name": "PlayerStart_R6",
+      "connected": true
+    },
+    {
+      "name": "PortalCenter_Clear_R8",
+      "connected": true
+    },
+    {
+      "name": "Guardian_Combat_Clear_R14",
+      "connected": true
+    },
+    {
+      "name": "I1_West_Top",
+      "connected": true
+    },
+    {
+      "name": "I1_West_Ramp0_0",
+      "connected": true
+    },
+    {
+      "name": "I1_West_Ramp0_1",
+      "connected": true
+    },
+    {
+      "name": "I1_West_Ramp0_2",
+      "connected": true
+    },
+    {
+      "name": "I1_West_Ramp0_3",
+      "connected": true
+    },
+    {
+      "name": "I1_West_Ramp0_4",
+      "connected": true
+    },
+    {
+      "name": "I1_West_Ramp0_5",
+      "connected": true
+    },
+    {
+      "name": "I1_West_Ramp0_6",
+      "connected": true
+    },
+    {
+      "name": "I1_West_Ramp90_0",
+      "connected": true
+    },
+    {
+      "name": "I1_West_Ramp90_1",
+      "connected": true
+    },
+    {
+      "name": "I1_West_Ramp90_2",
+      "connected": true
+    },
+    {
+      "name": "I1_West_Ramp90_3",
+      "connected": true
+    },
+    {
+      "name": "I1_West_Ramp90_4",
+      "connected": true
+    },
+    {
+      "name": "I1_West_Ramp90_5",
+      "connected": true
+    },
+    {
+      "name": "I1_West_Ramp90_6",
+      "connected": true
+    },
+    {
+      "name": "I2_East_Top",
+      "connected": true
+    },
+    {
+      "name": "I2_East_Ramp180_0",
+      "connected": true
+    },
+    {
+      "name": "I2_East_Ramp180_1",
+      "connected": true
+    },
+    {
+      "name": "I2_East_Ramp180_2",
+      "connected": true
+    },
+    {
+      "name": "I2_East_Ramp180_3",
+      "connected": true
+    },
+    {
+      "name": "I2_East_Ramp180_4",
+      "connected": true
+    },
+    {
+      "name": "I2_East_Ramp180_5",
+      "connected": true
+    },
+    {
+      "name": "I2_East_Ramp180_6",
+      "connected": true
+    },
+    {
+      "name": "I2_East_Ramp90_0",
+      "connected": true
+    },
+    {
+      "name": "I2_East_Ramp90_1",
+      "connected": true
+    },
+    {
+      "name": "I2_East_Ramp90_2",
+      "connected": true
+    },
+    {
+      "name": "I2_East_Ramp90_3",
+      "connected": true
+    },
+    {
+      "name": "I2_East_Ramp90_4",
+      "connected": true
+    },
+    {
+      "name": "I2_East_Ramp90_5",
+      "connected": true
+    },
+    {
+      "name": "I2_East_Ramp90_6",
+      "connected": true
+    },
+    {
+      "name": "I3_SouthWest_Top",
+      "connected": true
+    },
+    {
+      "name": "I3_SouthWest_Ramp0_0",
+      "connected": true
+    },
+    {
+      "name": "I3_SouthWest_Ramp0_1",
+      "connected": true
+    },
+    {
+      "name": "I3_SouthWest_Ramp0_2",
+      "connected": true
+    },
+    {
+      "name": "I3_SouthWest_Ramp0_3",
+      "connected": true
+    },
+    {
+      "name": "I3_SouthWest_Ramp0_4",
+      "connected": true
+    },
+    {
+      "name": "I3_SouthWest_Ramp0_5",
+      "connected": true
+    },
+    {
+      "name": "I3_SouthWest_Ramp0_6",
+      "connected": true
+    },
+    {
+      "name": "I3_SouthWest_Ramp90_0",
+      "connected": true
+    },
+    {
+      "name": "I3_SouthWest_Ramp90_1",
+      "connected": true
+    },
+    {
+      "name": "I3_SouthWest_Ramp90_2",
+      "connected": true
+    },
+    {
+      "name": "I3_SouthWest_Ramp90_3",
+      "connected": true
+    },
+    {
+      "name": "I3_SouthWest_Ramp90_4",
+      "connected": true
+    },
+    {
+      "name": "I3_SouthWest_Ramp90_5",
+      "connected": true
+    },
+    {
+      "name": "I3_SouthWest_Ramp90_6",
+      "connected": true
+    },
+    {
+      "name": "I4_SouthEast_Top",
+      "connected": true
+    },
+    {
+      "name": "I4_SouthEast_Ramp180_0",
+      "connected": true
+    },
+    {
+      "name": "I4_SouthEast_Ramp180_1",
+      "connected": true
+    },
+    {
+      "name": "I4_SouthEast_Ramp180_2",
+      "connected": true
+    },
+    {
+      "name": "I4_SouthEast_Ramp180_3",
+      "connected": true
+    },
+    {
+      "name": "I4_SouthEast_Ramp180_4",
+      "connected": true
+    },
+    {
+      "name": "I4_SouthEast_Ramp180_5",
+      "connected": true
+    },
+    {
+      "name": "I4_SouthEast_Ramp180_6",
+      "connected": true
+    },
+    {
+      "name": "I4_SouthEast_Ramp90_0",
+      "connected": true
+    },
+    {
+      "name": "I4_SouthEast_Ramp90_1",
+      "connected": true
+    },
+    {
+      "name": "I4_SouthEast_Ramp90_2",
+      "connected": true
+    },
+    {
+      "name": "I4_SouthEast_Ramp90_3",
+      "connected": true
+    },
+    {
+      "name": "I4_SouthEast_Ramp90_4",
+      "connected": true
+    },
+    {
+      "name": "I4_SouthEast_Ramp90_5",
+      "connected": true
+    },
+    {
+      "name": "I4_SouthEast_Ramp90_6",
+      "connected": true
+    },
+    {
+      "name": "I5_NorthHigh_Top",
+      "connected": true
+    },
+    {
+      "name": "I5_NorthHigh_Ramp-45_0",
+      "connected": true
+    },
+    {
+      "name": "I5_NorthHigh_Ramp-45_1",
+      "connected": true
+    },
+    {
+      "name": "I5_NorthHigh_Ramp-45_2",
+      "connected": true
+    },
+    {
+      "name": "I5_NorthHigh_Ramp-45_3",
+      "connected": true
+    },
+    {
+      "name": "I5_NorthHigh_Ramp-45_4",
+      "connected": true
+    },
+    {
+      "name": "I5_NorthHigh_Ramp-45_5",
+      "connected": true
+    },
+    {
+      "name": "I5_NorthHigh_Ramp-45_6",
+      "connected": true
+    },
+    {
+      "name": "OuterLoop_74",
+      "connected": true
+    },
+    {
+      "name": "OuterLoop_75",
+      "connected": true
+    },
+    {
+      "name": "OuterLoop_76",
+      "connected": true
+    },
+    {
+      "name": "OuterLoop_77",
+      "connected": true
+    },
+    {
+      "name": "OuterLoop_78",
+      "connected": true
+    },
+    {
+      "name": "OuterLoop_79",
+      "connected": true
+    },
+    {
+      "name": "OuterLoop_80",
+      "connected": true
+    },
+    {
+      "name": "OuterLoop_81",
+      "connected": true
+    },
+    {
+      "name": "OuterLoop_82",
+      "connected": true
+    }
+  ],
+  "navMeshTriangles": 548,
+  "disconnectedNavMeshTriangles": 0,
+  "outsideNavMeshVertices": 0,
+  "solidBuildingColliders": 9,
+  "waterColliderCount": 0,
+  "missingScripts": 0,
+  "shaderErrors": 0,
+  "sourceAssetsUnchanged": true,
+  "terrainAndStructuralMeshesUnchanged": true,
+  "renderers": 889,
+  "treeInstances": 38,
+  "vegetationInstances": 128,
+  "lanterns": 13,
+  "pointLights": 13
+}

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bdb54316be322e4ebc19f82ce2d9b96, type: 3}
+  m_Name: Augmentation_ShadowAfterimage
+  m_EditorClassIdentifier: Assembly-CSharp::AugmentationDataSO
+  _type: 1
+  _image: {fileID: 21300000, guid: 895b7680e8ca40e598e638c95882891f, type: 3}
+  _nameText: "\uADF8\uB9BC\uC790 \uC794\uC0C1"
+  _descriptionText: "\uAD00\uD1B5 \uB3CC\uC9C4(M2) {AfterimageDashDelay:0.#}\uCD08 \uB4A4 \uC794\uC0C1\uC774 \uAC19\uC740 \uACBD\uB85C \uC7AC\uB3CC\uC9C4 (\uD53C\uD574 {AfterimageDashDamageMultiplier:%})"
+  _id: 203
+  _maxStack: 1
+  _targets: 32
+  _effectKinds: 4
+  _stats:
+  - _type: 223
+    _value: 0.5
+    _isPerStack: 0
+  - _type: 224
+    _value: 0.8
+    _isPerStack: 0

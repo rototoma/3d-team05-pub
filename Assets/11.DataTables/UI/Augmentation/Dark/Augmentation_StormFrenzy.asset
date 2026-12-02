@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bdb54316be322e4ebc19f82ce2d9b96, type: 3}
+  m_Name: Augmentation_StormFrenzy
+  m_EditorClassIdentifier: Assembly-CSharp::AugmentationDataSO
+  _type: 1
+  _image: {fileID: 21300000, guid: 7f16180b4d05412d92acc62e62c51b70, type: 3}
+  _nameText: "\uD3ED\uD48D \uB09C\uBB34"
+  _descriptionText: "\uADF8\uB9BC\uC790 \uB09C\uBB34(Q)\uB85C \uCC98\uCE58 \uC2DC \uCFE8\uD0C0\uC784 -{FrenzyCooldownReductionPerKill:0.#}\uCD08"
+  _id: 209
+  _maxStack: 1
+  _targets: 64
+  _effectKinds: 4
+  _stats:
+  - _type: 234
+    _value: 2
+    _isPerStack: 0

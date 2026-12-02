@@ -1,0 +1,60 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "dirty": false,
+  "camera": "(0.00, 102.00, -76.00)",
+  "fog": {
+    "fog": true,
+    "fogStartDistance": 18.0,
+    "fogEndDistance": 150.0
+  },
+  "groups": [
+    {
+      "name": "01_Terrain_and_Ramps",
+      "children": 1
+    },
+    {
+      "name": "02_Boundary_Cliffs",
+      "children": 25
+    },
+    {
+      "name": "03_Forest",
+      "children": 84
+    },
+    {
+      "name": "04_Rocks_and_Ground_Dressing",
+      "children": 51
+    },
+    {
+      "name": "05_Bridges",
+      "children": 2
+    },
+    {
+      "name": "06_Landmark_and_Gimmick_Visuals",
+      "children": 0
+    },
+    {
+      "name": "07_Layout_Anchors",
+      "children": 21
+    },
+    {
+      "name": "08_Atmosphere",
+      "children": 4
+    },
+    {
+      "name": "10_BioluminescentForest",
+      "children": 62
+    },
+    {
+      "name": "11_PlayableNavMeshBounds",
+      "children": 8
+    },
+    {
+      "name": "12_CanopyDressing",
+      "children": 25
+    }
+  ],
+  "boundaryMaterial": [
+    "Team05/StageMap/ReadabilityStylized"
+  ],
+  "nav": "Assets/11.DataTables/StageMap/SleepingWoods/NavMesh-SleepingWoods-C-NatureCollision.asset"
+}

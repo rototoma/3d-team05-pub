@@ -1,0 +1,124 @@
+{
+  "date": "2026-11-17",
+  "status": "audition draft; assets only",
+  "design_sources": [
+    "https://app.notion.com/p/410bb7fd237c81cfb062c078bdcedb43",
+    "https://app.notion.com/p/410bb7fd237c81b28497e552ffa1d69d"
+  ],
+  "model": "Stable Audio 3 Medium",
+  "backend": "tflite",
+  "agent_audio_commit": "6b7aa5fe0d1b9b88e0b0bcfe338a10efcc6a9507",
+  "runtime_revision": "779434a908193105335fd8d833418603625b2859",
+  "model_revision": "da6edc54ddba10bfd79a077102ded687f80e882b",
+  "generation_transport": "standalone stdio MCP client / generate_audio",
+  "source_sha256": {
+    "start": "9988fb3a987d64d1922f6972f8a1eb889acf8273e1a2fb392dc970009344fd81",
+    "sustain": "40a27dadef34a56cda5117535cc3c9c2d7ad2d299fc860f3f4c10c085314d982"
+  },
+  "processing": {
+    "start_crop_seconds": [
+      1.72,
+      2.17
+    ],
+    "start_fade_in_seconds": 0.004,
+    "start_fade_out_seconds": 0.1,
+    "start_peak_target_dbfs": -5.5,
+    "sustain_crop_seconds": [
+      1.1,
+      2.8
+    ],
+    "stereo_linked_rms_leveler_window_seconds": 0.08,
+    "rms_leveler_target_linear": 0.06,
+    "maximum_leveler_boost_db": 18,
+    "loop_crossfade_seconds": 0.2,
+    "loop_crossfade_shape": "equal power cosine/sine",
+    "loop_duration_seconds": 1.5,
+    "loop_peak_target_dbfs": -11,
+    "end_from_loop_seconds": [
+      0.35,
+      0.7
+    ],
+    "end_envelope": "cosine squared release and 3ms fade-in"
+  },
+  "generation": [
+    {
+      "name": "start",
+      "prompt": "A single short magical light beam ignition from a radiant crystal orb, brilliant clear high glass resonance opening immediately into a thin luminous energy whirr. Crisp soft-edged crystalline attack, bright clean shimmering harmonics, a compact rising flare then a smooth short resonant tail. Close dry isolated game sound effect, elegant and controlled, not harsh. One activation only. No melody, no rhythm, no repeated chimes, no voice, no music, no explosion, no low dark rumble, no ambience.",
+      "requested_seconds": 3,
+      "elapsed_seconds_including_runtime_startup": 23.891880900002434
+    },
+    {
+      "name": "sustain",
+      "prompt": "A continuous sustained magical light beam from a glowing white gold crystal orb. A thin clear high pitched glass-like energy resonance with a smooth airy luminous shimmer underneath. Steady narrow radiant beam whirr, constant pitch and stable level through the whole clip, gentle fine harmonic texture, bright and clean but soft on the ears. Close dry continuous game sound effect for a held channelled beam. No ignition transient, no pulses, no wobble, no rhythmic movement, no pitch sweep, no melody, no repeated chimes, no voice, no music, no explosion, no bass rumble, no ambience.",
+      "requested_seconds": 5,
+      "elapsed_seconds_including_runtime_startup": 26.77685500000007
+    }
+  ],
+  "listening_assessment": "not_performed",
+  "unity_import_or_play_mode_test": "not_performed",
+  "license_status": "No model terms accepted on user's behalf. Review Stability AI Community License and Gemma terms; commercial-use and attribution eligibility not asserted.",
+  "assets": [
+    {
+      "role": "Start",
+      "path": "Assets/10.Sounds/SFX/Player/LightBeam/SFX_Player_Light_Beam_Start.wav",
+      "duration_seconds": 0.45,
+      "bytes": 79424,
+      "sample_rate": 44100,
+      "channels": 2,
+      "format": "PCM_16",
+      "peak_dbfs": -5.500010719328392,
+      "rms_dbfs": -23.915704368717,
+      "silent": false,
+      "non_finite_samples": 0,
+      "full_scale_samples": 0,
+      "sha256": "426581f6911226d3ca9d41385102a2271bfe1bbfa1c792151f959b6cb5dc9c75",
+      "first_and_last_frames_zero": true
+    },
+    {
+      "role": "Loop",
+      "path": "Assets/10.Sounds/SFX/Player/LightBeam/SFX_Player_Light_Beam_Loop.wav",
+      "duration_seconds": 1.5,
+      "bytes": 264644,
+      "sample_rate": 44100,
+      "channels": 2,
+      "format": "PCM_16",
+      "peak_dbfs": -10.999320214291583,
+      "rms_dbfs": -20.264978081523314,
+      "silent": false,
+      "non_finite_samples": 0,
+      "full_scale_samples": 0,
+      "sha256": "e4803bd8b121ccb91b1472277e986c306c157d094feb97968dc1d17a62e404d9",
+      "loop_boundary": {
+        "sample_jump_per_channel": [
+          0.0089111328125,
+          0.025482177734375
+        ],
+        "internal_sample_difference_p99_per_channel": [
+          0.075775146484375,
+          0.085052490234375
+        ],
+        "seam_jump_below_internal_p99": true,
+        "first_last_20ms_rms_difference_db": -1.4965336014238546,
+        "five_repeats_numeric_check": "passed",
+        "perceptual_seamlessness": "not_assessed"
+      }
+    },
+    {
+      "role": "End",
+      "path": "Assets/10.Sounds/SFX/Player/LightBeam/SFX_Player_Light_Beam_End.wav",
+      "duration_seconds": 0.35,
+      "bytes": 61784,
+      "sample_rate": 44100,
+      "channels": 2,
+      "format": "PCM_16",
+      "peak_dbfs": -13.793987072233802,
+      "rms_dbfs": -25.035122231024904,
+      "silent": false,
+      "non_finite_samples": 0,
+      "full_scale_samples": 0,
+      "sha256": "eeee7b1f96c3b353cacdd32d17cf94f5f968ce7186269e52780e52fe3d9989dd",
+      "first_and_last_frames_zero": true
+    }
+  ],
+  "existing_sound_files_preserved": 10
+}

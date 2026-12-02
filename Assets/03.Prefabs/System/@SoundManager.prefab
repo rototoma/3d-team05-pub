@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7822066874539834933
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 201613776994616522}
+  - component: {fileID: 8617739871817547345}
+  m_Layer: 0
+  m_Name: '@SoundManager'
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &201613776994616522
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7822066874539834933}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8617739871817547345
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7822066874539834933}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef60bc140b3bbac458782a5f8b5a4350, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoundManager
+  _isPersistent: 0
+  _libraries:
+  - {fileID: 11400000, guid: 27c6ab16cbc38294484b49ac6b4bc03e, type: 2}
+  - {fileID: 11400000, guid: e7e291c3c627b3d44b10d388c985dfd8, type: 2}
+  - {fileID: 11400000, guid: 4a461cf49f8d66a4aa1191afa11c7596, type: 2}
+  - {fileID: 11400000, guid: 3bff01e6bc4f8e64aa50ac326cebafdd, type: 2}
+  - {fileID: 11400000, guid: e10cc2f30e5e3794ead1daf215a208cd, type: 2}
+  - {fileID: 11400000, guid: a19d188228aacc441b916f71a3430327, type: 2}
+  - {fileID: 11400000, guid: 6afae93db67ff50428db49d7e6786473, type: 2}
+  - {fileID: 11400000, guid: 932afe54345161f41b5d79b5d8c157dc, type: 2}
+  - {fileID: 11400000, guid: aa22f1c3f0b66f143b7ba3e509417f65, type: 2}
+  - {fileID: 11400000, guid: 71b8c7cb1786aca488ea0971b11bad38, type: 2}
+  - {fileID: 11400000, guid: 365d9ee0acdc5214baf3e8bcf139c0c4, type: 2}
+  _sceneChangeSfxKey: 
+  _bgmGroup: {fileID: 0}
+  _sfxGroup: {fileID: 0}
+  _uiGroup: {fileID: 0}
+  _monsterSfxMinDistance: 5
+  _monsterSfxMaxDistance: 40

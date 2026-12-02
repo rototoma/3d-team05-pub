@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d99efee3e5f52b45aee38749dd34be1, type: 3}
+  m_Name: PlayerMetaUpgradeSO
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerMetaUpgradeSO
+  _maxHp:
+    _key: meta_hp
+    _valuePerLevel: 10
+    _maxLevel: 10
+  _attackPower:
+    _key: meta_atk
+    _valuePerLevel: 1
+    _maxLevel: 10
+  _moveSpeed:
+    _key: meta_spd
+    _valuePerLevel: 0.3
+    _maxLevel: 10

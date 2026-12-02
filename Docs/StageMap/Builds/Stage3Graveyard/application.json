@@ -1,0 +1,13 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_3_Stage.unity",
+  "terraces": 4,
+  "ramps": 8,
+  "statues": 6,
+  "ruinedWallsAndColumns": 20,
+  "graves": 44,
+  "fenceSegments": 32,
+  "originalMapsUnchanged": true,
+  "sourceAssetsUnchanged": true,
+  "previousSceneDirtyBefore": true,
+  "previousSceneDirtyAfter": true
+}

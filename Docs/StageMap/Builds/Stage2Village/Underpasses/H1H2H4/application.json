@@ -1,0 +1,63 @@
+{
+  "targets": [
+    "H1_West_MossRoof",
+    "H2_SouthWest_WarmWood",
+    "H4_East_MossRoof"
+  ],
+  "removedSolidHouseBoxes": 3,
+  "exactGeometryColliders": 6,
+  "terrainUnchanged": false,
+  "unchangedHouseCount": 4,
+  "preservedH6": true,
+  "existingSourceAssetsUnchanged": true,
+  "houses": [
+    {
+      "Name": "H1_West_MossRoof",
+      "Raise": 3.10000038,
+      "DeckY": 5.45000029,
+      "MaxGround": 2.20000029,
+      "MinimumClearance": 2.8,
+      "Center": [
+        -35.0,
+        10.000001
+      ],
+      "Size": [
+        11.2000046,
+        7.59999847
+      ]
+    },
+    {
+      "Name": "H2_SouthWest_WarmWood",
+      "Raise": 2.237804,
+      "DeckY": 4.687804,
+      "MaxGround": 1.437804,
+      "MinimumClearance": 2.8,
+      "Center": [
+        -40.1632,
+        -29.5317726
+      ],
+      "Size": [
+        11.5828323,
+        9.836472
+      ]
+    },
+    {
+      "Name": "H4_East_MossRoof",
+      "Raise": 2.65000033,
+      "DeckY": 5.65000057,
+      "MaxGround": 2.40000033,
+      "MinimumClearance": 2.8,
+      "Center": [
+        36.0,
+        9.000002
+      ],
+      "Size": [
+        11.7197418,
+        8.447201
+      ]
+    }
+  ],
+  "terrainSourceAssetUnchanged": true,
+  "raisedTerrainVertices": 4111,
+  "terrainBlendDistance": 7
+}

@@ -1,0 +1,284 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "mesh": "Assets/05.Models/StageMap/RoundedTerrain/C_RoundedGround.asset",
+  "colliderMatchesMesh": true,
+  "minimumGroundHeight": 0.0,
+  "shaderErrors": [],
+  "gameplayComponentsPreserved": true,
+  "pathChecks": [
+    {
+      "x": 0.0,
+      "z": 0.0,
+      "height": 0.0,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 0.0,
+      "z": -34.0,
+      "height": 0.0,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": -25.0,
+      "z": 8.0,
+      "height": 2.19999552,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 25.0,
+      "z": 14.0,
+      "height": 2.39944673,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": -23.0,
+      "z": -22.0,
+      "height": 1.99946725,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 22.0,
+      "z": -24.0,
+      "height": 2.499991,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": -25.0,
+      "z": 31.0,
+      "height": 4.49533653,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 21.0,
+      "z": -8.0,
+      "height": 0.000256746978,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 31.0,
+      "z": -9.5,
+      "height": 0.0,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 17.0,
+      "z": -7.0,
+      "height": 0.00625008624,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 26.0,
+      "z": -9.0,
+      "height": 0.0,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 40.0,
+      "z": -10.6,
+      "height": 0.0,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": -18.5653286,
+      "z": 1.56532812,
+      "height": 1.80813158,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": -15.4540586,
+      "z": -1.54594135,
+      "height": 1.03372061,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": -12.3427887,
+      "z": -4.6572113,
+      "height": 0.275583565,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": -33.363266,
+      "z": 11.04398,
+      "height": 1.78326869,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": -36.74616,
+      "z": 12.2752533,
+      "height": 1.03078663,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": -40.12905,
+      "z": 13.506525,
+      "height": 0.304645479,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 17.0,
+      "z": 13.999999,
+      "height": 1.96717334,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 13.0,
+      "z": 13.999999,
+      "height": 1.1299206,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 9.0,
+      "z": 13.999999,
+      "height": 0.3135318,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 30.6568546,
+      "z": 8.343145,
+      "height": 1.95698535,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 33.4852829,
+      "z": 5.514719,
+      "height": 1.12760448,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 36.31371,
+      "z": 2.68629169,
+      "height": 0.314609319,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": -15.0,
+      "z": -22.0,
+      "height": 1.63685477,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": -11.0,
+      "z": -22.0,
+      "height": 0.9415603,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": -7.0,
+      "z": -22.0,
+      "height": 0.261276484,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": -23.0,
+      "z": -13.9,
+      "height": 1.648655,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": -23.0,
+      "z": -9.5,
+      "height": 0.941591144,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": -23.0,
+      "z": -5.10000038,
+      "height": 0.288295716,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 15.5653286,
+      "z": -17.5653286,
+      "height": 2.05643964,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 12.4540586,
+      "z": -14.4540586,
+      "height": 1.1740942,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 9.342789,
+      "z": -11.3427887,
+      "height": 0.31315586,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 31.1,
+      "z": -24.0,
+      "height": 2.066433,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 35.5,
+      "z": -24.0,
+      "height": 1.17692363,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": 39.9,
+      "z": -24.0,
+      "height": 0.3126314,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": -25.0,
+      "z": 23.65,
+      "height": 3.948481,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": -25.0,
+      "z": 20.25,
+      "height": 3.15507126,
+      "collision": true,
+      "connected": true
+    },
+    {
+      "x": -25.0,
+      "z": 16.85,
+      "height": 2.41855264,
+      "collision": true,
+      "connected": true
+    }
+  ],
+  "passed": true
+}

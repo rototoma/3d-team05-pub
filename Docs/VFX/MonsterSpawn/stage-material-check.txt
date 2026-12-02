@@ -1,0 +1,1 @@
+PASS Stage material: Team05/StageMap/RoR2InspiredGround; decal pixels=1508; perspective=False

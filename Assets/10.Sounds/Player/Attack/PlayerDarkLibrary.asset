@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbf2d7cc47ecf9f418a00f2451e42dbf, type: 3}
+  m_Name: PlayerDarkLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::SoundLibrarySO
+  _sounds:
+  - _key: PlayerDarkBasicFirst
+    _clips:
+    - {fileID: 8300000, guid: 947ef6f933d4bd54fb69484dfa7c4fb7, type: 3}
+    - {fileID: 8300000, guid: 7af8fdc6d2069094d8dbc0331791141c, type: 3}
+    - {fileID: 8300000, guid: 57126d644f39eec409314874e107fa94, type: 3}
+    _volume: 0.3
+  - _key: PlayerDarkBasicSecond
+    _clips:
+    - {fileID: 8300000, guid: c00329ef78da413448299b770a112898, type: 3}
+    - {fileID: 8300000, guid: f40b8189990b09e49b400b84379c090d, type: 3}
+    - {fileID: 8300000, guid: 947ef6f933d4bd54fb69484dfa7c4fb7, type: 3}
+    _volume: 0.3
+  - _key: PlayerDarkBasicThird
+    _clips:
+    - {fileID: 8300000, guid: 7af8fdc6d2069094d8dbc0331791141c, type: 3}
+    - {fileID: 8300000, guid: 57126d644f39eec409314874e107fa94, type: 3}
+    - {fileID: 8300000, guid: c00329ef78da413448299b770a112898, type: 3}
+    _volume: 0.3
+  - _key: PlayerDarkStrong
+    _clips:
+    - {fileID: 8300000, guid: 65e7df86f94c1854d9c084b78a8e3b48, type: 3}
+    - {fileID: 8300000, guid: ae102ff1ad5817a4d83b2cd263ddc642, type: 3}
+    - {fileID: 8300000, guid: 7d8aef17baff45b4d81763f36b7778bc, type: 3}
+    _volume: 0.4
+  - _key: PlayerDarkUlti
+    _clips:
+    - {fileID: 8300000, guid: 65e7df86f94c1854d9c084b78a8e3b48, type: 3}
+    - {fileID: 8300000, guid: ae102ff1ad5817a4d83b2cd263ddc642, type: 3}
+    - {fileID: 8300000, guid: 7d8aef17baff45b4d81763f36b7778bc, type: 3}
+    _volume: 0.4
+  - _key: PlayerDarkUltiTick
+    _clips:
+    - {fileID: 8300000, guid: 947ef6f933d4bd54fb69484dfa7c4fb7, type: 3}
+    - {fileID: 8300000, guid: 7af8fdc6d2069094d8dbc0331791141c, type: 3}
+    - {fileID: 8300000, guid: 57126d644f39eec409314874e107fa94, type: 3}
+    _volume: 0.3

@@ -1,0 +1,51 @@
+{
+  "hiddenVisuals": [
+    "GlowShelf_4",
+    "GlowShelf_5",
+    "GlowShelf_6",
+    "GlowShelf_7",
+    "GiantFungus_05",
+    "GiantFungus_06",
+    "GiantFungus_08"
+  ],
+  "removedDetachedStrands": 59,
+  "retainedStrands": 95,
+  "originalMesh": "Assets/05.Models/StageMap/BioluminescentForest/C_HangingFungalVines.asset",
+  "filteredMesh": "Assets/06.Materials/StageMap/CardinalBoundary/BoundaryRetainedFungalVines.asset",
+  "navHash": "62-99-53-2A-39-41-B3-47-B3-A6-F7-B5-37-F2-8A-23-73-8A-39-55-83-62-F6-4E-31-35-12-EC-AA-81-E0-E2",
+  "verification": {
+    "standard": {
+      "scenery": [
+        {
+          "zone": "North_RootArches",
+          "props": 3
+        },
+        {
+          "zone": "East_StoneRidge",
+          "props": 5
+        },
+        {
+          "zone": "South_LeafyGrove",
+          "props": 8
+        },
+        {
+          "zone": "West_FallenTimber",
+          "props": 8
+        }
+      ],
+      "minimumOutsideClearance": 2.73868585,
+      "addedColliders": 0,
+      "navigationExcluded": true,
+      "connectedAnchorPaths": 21,
+      "shaderErrors": [],
+      "rendererCount": 30,
+      "innerTreeColliders": 6,
+      "existingBoundaryColliders": 8,
+      "blockedBoundaryFaces": 8
+    },
+    "oldRockIntersections": 0,
+    "newPropIntersections": 0,
+    "southernMushroomDressing": 0,
+    "subtleEmissionOnEastSpires": true
+  }
+}

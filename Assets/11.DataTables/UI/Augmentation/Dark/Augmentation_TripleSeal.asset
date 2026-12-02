@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bdb54316be322e4ebc19f82ce2d9b96, type: 3}
+  m_Name: Augmentation_TripleSeal
+  m_EditorClassIdentifier: Assembly-CSharp::AugmentationDataSO
+  _type: 1
+  _image: {fileID: 21300000, guid: 89d59be1082c46509ecf46ed5c73752e, type: 3}
+  _nameText: "\uC0BC\uACA9\uBD09\uC778"
+  _descriptionText: "\uC5B4\uB460 \uBAA8\uB4DC\uC758 \uAE30\uBCF8 \uACF5\uACA9(M1)\uC774 {BasicComboCount:0}\uD0C0\uB85C \uBCC0\uACBD\uB429\uB2C8\uB2E4. \uB300\uC2E0, \uACF5\uACA9\uC18D\uB3C4\uAC00 {BasicAttackSpeedRate:%}, \uBC94\uC704\uAC00 {BasicAttackRangeMultiplier:+%} \uC99D\uAC00\uD558\uBA70 \uD68C\uB2F9 \uC5B4\uB460 \uB9C8\uB098 -{DarkBasicAttackManaCost:0}\uC744 \uC18C\uBAA8\uD569\uB2C8\uB2E4."
+  _id: 207
+  _maxStack: 1
+  _targets: 16
+  _effectKinds: 8
+  _stats:
+  - _type: 240
+    _value: 2
+    _isPerStack: 0
+  - _type: 241
+    _value: 0.5
+    _isPerStack: 0
+  - _type: 242
+    _value: 2
+    _isPerStack: 0
+  - _type: 243
+    _value: 7
+    _isPerStack: 0

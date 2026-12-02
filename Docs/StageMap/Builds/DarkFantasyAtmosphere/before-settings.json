@@ -1,0 +1,25 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "sky": "Assets/06.Materials/StageMap/RoR2Study/C_Atmosphere.mat",
+  "sun": {
+    "intensity": 1.25,
+    "color": "RGBA(0.965, 0.957, 0.824, 1.000)",
+    "rotation": "(43.00, 322.00, 0.00)",
+    "shadowStrength": 1.0
+  },
+  "ambient": {
+    "sky": "RGBA(0.388, 0.549, 0.616, 1.000)",
+    "equator": "RGBA(0.208, 0.369, 0.439, 1.000)",
+    "ground": "RGBA(0.098, 0.165, 0.255, 1.000)"
+  },
+  "fog": {
+    "fog": true,
+    "mode": "Linear",
+    "color": "RGBA(0.400, 0.553, 0.569, 1.000)",
+    "start": 30.0,
+    "end": 155.0
+  },
+  "profiles": [
+    "Assets/06.Materials/StageMap/RoR2Study/C_Atmosphere_Profile.asset"
+  ]
+}

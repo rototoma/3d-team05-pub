@@ -1,0 +1,13 @@
+{
+  "protectedScenePhysicsNavigationStyleAndSourceAssetsUnchanged": true,
+  "rocks": 16,
+  "roots": 12,
+  "minimumDecorBoundsOutsideMeters": 1.5,
+  "rootColliders": 0,
+  "blockedBoundaryFaces": 8,
+  "fogDensity": 0.146666661,
+  "densityIsTwoThirds": true,
+  "fogStartsOutsidePlayBoundary": true,
+  "shaderErrors": [],
+  "saved": true
+}

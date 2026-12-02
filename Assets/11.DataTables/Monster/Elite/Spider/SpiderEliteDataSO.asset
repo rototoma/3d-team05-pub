@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3162c818f16eb749b3831b1997a9509, type: 3}
+  m_Name: SpiderEliteDataSO
+  m_EditorClassIdentifier: Assembly-CSharp::SpiderEliteDataSO
+  _baseHealth: 750
+  _baseMoveSpeed: 15
+  _baseDamage: 20
+  _attackCoolTime: 1.2
+  _attackRange: 15
+  _baseExp: 7
+  _attackWindUpTime: 0.3
+  _attackRecoveryTime: 0.5
+  _attackAngle: 90
+  _damagedTime: 0.1
+  _damagedColor: {r: 1, g: 0, b: 0, a: 1}
+  _deathFadeDelay: 2
+  _deathFadeDuration: 2
+  _baseLightStack: 6
+  _lightStackDeclineTime: 8
+  _lightStackDeclineInterval: 2
+  _jumpSlam: {fileID: 11400000, guid: da1b9a30707ba604faa649a5dfbb9ae5, type: 2}
+  _webShot: {fileID: 11400000, guid: 85216f78b84c5a1418b9ad220f96aef2, type: 2}

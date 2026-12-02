@@ -1,0 +1,30 @@
+{
+  "scene": "Assets/01.Scenes/LumenHUD_Reference.unity",
+  "prefab": "Assets/03.Prefabs/UI/LumenHUD/LumenHUD_Canvas.prefab",
+  "sourceCanvas": "Assets/01.Scenes/UI_Scene.unity",
+  "sourceSceneSha256": "78fe5dba6abdf061f7ac0cbcb48c1cc54936d8cb762a27a919847c9747ea6be3",
+  "renderMode": "ScreenSpaceOverlay",
+  "referenceResolution": [
+    1920,
+    1080
+  ],
+  "matchWidthOrHeight": 0.5,
+  "iconCount": 9,
+  "actionCount": 4,
+  "bindings": [
+    "M1",
+    "M2",
+    "SPACE",
+    "SHIFT"
+  ],
+  "checks": [
+    "YAML local references resolve",
+    "No duplicate file IDs",
+    "All displayed font glyphs present",
+    "Source UI_Scene unchanged",
+    "No monster UI objects authored"
+  ],
+  "unityImportVerified": false,
+  "pipelineExecutionVerified": false,
+  "note": "Pipeline server unavailable; scene authored on disk. Run Pipeline Validate after opening the new scene."
+}

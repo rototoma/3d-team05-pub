@@ -1,0 +1,72 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "backup": "Temp/StageMap/CardinalBoundary/before-20261116-062821-297.unity",
+  "protectedComponents": 1174,
+  "protectedTransforms": 1073,
+  "protectedSourceFiles": 34,
+  "nav": "Assets/11.DataTables/StageMap/SleepingWoods/NavMesh-SleepingWoods-C-NatureCollision.asset",
+  "navHash": "62-99-53-2A-39-41-B3-47-B3-A6-F7-B5-37-F2-8A-23-73-8A-39-55-83-62-F6-4E-31-35-12-EC-AA-81-E0-E2",
+  "materialCount": 15,
+  "outsideGlowChanges": [
+    {
+      "renderer": "GlowShelf_0",
+      "direction": "West"
+    },
+    {
+      "renderer": "GlowShelf_1",
+      "direction": "West"
+    },
+    {
+      "renderer": "GlowShelf_2",
+      "direction": "West"
+    },
+    {
+      "renderer": "GlowShelf_3",
+      "direction": "West"
+    },
+    {
+      "renderer": "GlowShelf_4",
+      "direction": "East"
+    },
+    {
+      "renderer": "GlowShelf_5",
+      "direction": "East"
+    },
+    {
+      "renderer": "GlowShelf_6",
+      "direction": "East"
+    },
+    {
+      "renderer": "GlowShelf_7",
+      "direction": "East"
+    },
+    {
+      "renderer": "GiantFungus_01",
+      "direction": "West"
+    },
+    {
+      "renderer": "GiantFungus_02",
+      "direction": "West"
+    },
+    {
+      "renderer": "GiantFungus_03",
+      "direction": "North"
+    },
+    {
+      "renderer": "GiantFungus_04",
+      "direction": "North"
+    },
+    {
+      "renderer": "GiantFungus_05",
+      "direction": "East"
+    },
+    {
+      "renderer": "GiantFungus_06",
+      "direction": "East"
+    },
+    {
+      "renderer": "GiantFungus_07",
+      "direction": "West"
+    }
+  ]
+}

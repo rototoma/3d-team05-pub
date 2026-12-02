@@ -1,0 +1,40 @@
+{
+  "bridges": [
+    {
+      "name": "B1_Reclaimed_Wooden_Bridge",
+      "width": 8.0,
+      "length": 18.0000038,
+      "center": {
+        "x": -18.0,
+        "y": -0.548169851,
+        "z": -6.0
+      },
+      "alignedToStructuralCollider": true
+    },
+    {
+      "name": "B2_Reclaimed_Wooden_Bridge",
+      "width": 8.000002,
+      "length": 18.0000076,
+      "center": {
+        "x": 18.0,
+        "y": -0.5570034,
+        "z": -10.0
+      },
+      "alignedToStructuralCollider": true
+    },
+    {
+      "name": "B3_Reclaimed_Wooden_Bridge",
+      "width": 8.0,
+      "length": 18.0000076,
+      "center": {
+        "x": 22.0,
+        "y": -0.548169851,
+        "z": 22.0
+      },
+      "alignedToStructuralCollider": true
+    }
+  ],
+  "removedBridgePlantOverlaps": 13,
+  "bridgePlantOverlapsAfter": 0,
+  "originalCollidersUnchanged": true
+}

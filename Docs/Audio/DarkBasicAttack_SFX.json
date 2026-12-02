@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-17",
+  "status": "audition draft; not connected to combat events",
+  "design_sources": [
+    "https://app.notion.com/p/410bb7fd237c81cfb062c078bdcedb43",
+    "https://app.notion.com/p/410bb7fd237c81b28497e552ffa1d69d"
+  ],
+  "model": "Stable Audio 3 Medium",
+  "backend": "tflite",
+  "runtime_revision": "779434a908193105335fd8d833418603625b2859",
+  "model_revision": "da6edc54ddba10bfd79a077102ded687f80e882b",
+  "agent_audio_commit": "6b7aa5fe0d1b9b88e0b0bcfe338a10efcc6a9507",
+  "generation_transport": "standalone stdio MCP client / generate_audio",
+  "processing": "Crop a distinct swing; remove per-channel DC; linear edge fades; peak gain; PCM16 export. No procedural substitute or additional editing software.",
+  "listening_assessment": "not_performed",
+  "unity_import_or_play_mode_test": "not_performed",
+  "license_status": "Model terms were not accepted on the user's behalf. Stability AI Community License and Gemma terms require user review; commercial-use/attribution eligibility not asserted.",
+  "assets": [
+    {
+      "path": "Assets/10.Sounds/SFX/Player/DarkBasicAttack/SFX_Player_Dark_Slash_01.wav",
+      "bytes": 52964,
+      "duration_seconds": 0.3,
+      "sample_rate": 44100,
+      "channels": 2,
+      "format": "PCM_16",
+      "peak_dbfs": -7.0005506829029605,
+      "rms_dbfs": -26.77457851752706,
+      "silent": false,
+      "non_finite_samples": 0,
+      "full_scale_samples": 0,
+      "first_and_last_frames_zero": true,
+      "sha256": "f094f219a1461aca36c33fcc301535dc6754ab4e2ada14ae1f820aac894f54aa",
+      "source_sha256": "93973d08b33118d45e2cbad852e5573375f1792a74662d9b3338a1b1c171bad4",
+      "source_crop_seconds": [
+        0.065,
+        0.365
+      ],
+      "peak_target_dbfs": -7.0,
+      "fade_in_seconds": 0.003,
+      "fade_out_seconds": 0.03,
+      "direction": "짧은 첫 대각 베기",
+      "generation_prompt": "A single quick diagonal sword slash through the air, dark fantasy melee weapon swing. A sharp close dry blade whoosh with a tight low pitched shadow resonance underneath. Swift light first combo strike, short attack and rapid decay, only one isolated swipe starting immediately then fading into silence. No contact hit, no metallic clang, no footsteps, no voice, no music, no ambience, no repeated swings.",
+      "generation_seconds_requested": 3,
+      "generation_call_seconds_including_runtime_startup": 24.984112599999207
+    },
+    {
+      "path": "Assets/10.Sounds/SFX/Player/DarkBasicAttack/SFX_Player_Dark_Slash_02.wav",
+      "bytes": 52964,
+      "duration_seconds": 0.3,
+      "sample_rate": 44100,
+      "channels": 2,
+      "format": "PCM_16",
+      "peak_dbfs": -6.9999572425557846,
+      "rms_dbfs": -25.4182438618649,
+      "silent": false,
+      "non_finite_samples": 0,
+      "full_scale_samples": 0,
+      "first_and_last_frames_zero": true,
+      "sha256": "4d4298b501798a270f49fb315fe1ce1d9db2dc65bad62ef83112ee645dc86ae8",
+      "source_sha256": "89678521ec9e947cabd1fa5436c95be5534fe2354247cf005037a7792c8ed6c7",
+      "source_crop_seconds": [
+        0.035,
+        0.335
+      ],
+      "peak_target_dbfs": -7.0,
+      "fade_in_seconds": 0.003,
+      "fade_out_seconds": 0.04,
+      "direction": "반대 방향으로 되돌리는 짧은 베기",
+      "generation_prompt": "A single fast backhand sword slash returning in the opposite diagonal direction, dark fantasy melee weapon swing. A close dry cutting air whoosh, slightly rougher and lower than a light first slash, with a tight dark low resonance. Crisp second combo strike with a short attack and rapid decay, only one isolated swipe starting immediately then fading into silence. No contact hit, no metallic clang, no footsteps, no voice, no music, no ambience, no repeated swings.",
+      "generation_seconds_requested": 3,
+      "generation_call_seconds_including_runtime_startup": 26.14709109999967
+    },
+    {
+      "path": "Assets/10.Sounds/SFX/Player/DarkBasicAttack/SFX_Player_Dark_Slash_03.wav",
+      "bytes": 123524,
+      "duration_seconds": 0.7,
+      "sample_rate": 44100,
+      "channels": 2,
+      "format": "PCM_16",
+      "peak_dbfs": -3.0003622493859567,
+      "rms_dbfs": -13.674984929914089,
+      "silent": false,
+      "non_finite_samples": 0,
+      "full_scale_samples": 0,
+      "first_and_last_frames_zero": true,
+      "sha256": "69bb35acb48d5b2233a799d1ab37ea3adf73d2560921918d5d4ad01735c3fbfb",
+      "source_sha256": "f988101e64a45af6bd6abb868c72523635a9987445835beb13c7e232fa9d4369",
+      "source_crop_seconds": [
+        0.125,
+        0.825
+      ],
+      "peak_target_dbfs": -3.0,
+      "fade_in_seconds": 0.005,
+      "fade_out_seconds": 0.18,
+      "direction": "넓은 수평 베기 마무리, 더 큰 저음 본체와 여운",
+      "generation_prompt": "A single heavy wide horizontal sword finishing slash, dark fantasy melee weapon swing through a broad semicircle. A forceful close dry rushing blade whoosh layered with a deep dark bass thrum, fuller and heavier than a quick sword swipe, a dense short low ending and a controlled decay. One powerful isolated finishing sweep starting immediately then fading into silence. No ground slam, no explosion, no metallic clang, no contact hit, no footsteps, no voice, no music, no ambience, no repeated swings.",
+      "generation_seconds_requested": 3,
+      "generation_call_seconds_including_runtime_startup": 22.579298599997855
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "testedRealQueuedKeyboardEvents": true,
+  "passed": true,
+  "checks": [
+    {
+      "key": "LeftShift",
+      "before": "Light",
+      "after": "Dark",
+      "switched": true,
+      "lookMatches": true,
+      "timeRestored": true,
+      "keySeen": true,
+      "shiftSeen": true,
+      "framesElapsed": 95
+    },
+    {
+      "key": "RightShift",
+      "before": "Dark",
+      "after": "Light",
+      "switched": true,
+      "lookMatches": true,
+      "timeRestored": true,
+      "keySeen": true,
+      "shiftSeen": true,
+      "framesElapsed": 104
+    }
+  ],
+  "temporaryKeyboardRemoved": true
+}

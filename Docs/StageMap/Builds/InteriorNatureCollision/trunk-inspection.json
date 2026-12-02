@@ -1,0 +1,38 @@
+[
+  {
+    "name": "InnerEdgeTree_0",
+    "originalTriangles": 846,
+    "trunkTriangles": 490,
+    "trunkBounds": "Center: (-41.651, 2.752, 20.512), Extents: (1.651, 2.746, 1.767)"
+  },
+  {
+    "name": "InnerEdgeTree_1",
+    "originalTriangles": 4304,
+    "trunkTriangles": 934,
+    "trunkBounds": "Center: (41.136, 2.389, 19.508), Extents: (1.679, 2.352, 0.886)"
+  },
+  {
+    "name": "InnerEdgeTree_2",
+    "originalTriangles": 11347,
+    "trunkTriangles": 7785,
+    "trunkBounds": "Center: (-41.085, 3.749, -22.262), Extents: (2.006, 3.747, 1.629)"
+  },
+  {
+    "name": "InnerEdgeTree_3",
+    "originalTriangles": 2834,
+    "trunkTriangles": 2194,
+    "trunkBounds": "Center: (43.347, 2.894, -18.974), Extents: (2.356, 2.858, 2.146)"
+  },
+  {
+    "name": "InnerEdgeTree_4",
+    "originalTriangles": 4003,
+    "trunkTriangles": 3031,
+    "trunkBounds": "Center: (-16.978, 3.596, 42.296), Extents: (3.401, 3.579, 2.798)"
+  },
+  {
+    "name": "InnerEdgeTree_5",
+    "originalTriangles": 846,
+    "trunkTriangles": 490,
+    "trunkBounds": "Center: (24.342, 2.746, 40.205), Extents: (1.709, 2.746, 1.833)"
+  }
+]

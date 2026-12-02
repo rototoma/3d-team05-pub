@@ -1,0 +1,42 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "existingGeometryCharacterMaterialsOtherLightsFogAndSkyUnchanged": true,
+  "componentFailures": [],
+  "allowedEnvironmentMaterialBindingChanges": 536,
+  "changedExistingAssetFiles": [],
+  "addedLights": [
+    {
+      "name": "Canopy_Rim",
+      "type": "Directional",
+      "intensity": 0.3,
+      "range": 10.0,
+      "shadows": "None"
+    },
+    {
+      "name": "Rock_WestFill",
+      "type": "Spot",
+      "intensity": 20.0,
+      "range": 24.0,
+      "shadows": "None"
+    },
+    {
+      "name": "Rock_EastFill",
+      "type": "Spot",
+      "intensity": 18.0,
+      "range": 23.0,
+      "shadows": "None"
+    },
+    {
+      "name": "Tree_LandmarkFill",
+      "type": "Spot",
+      "intensity": 26.0,
+      "range": 32.0,
+      "shadows": "None"
+    }
+  ],
+  "fillIntensity": 0.7,
+  "groundMaterial": "Assets/06.Materials/StageMap/ReadabilityLighting/C_TerrainReadability.mat",
+  "newColliders": 0,
+  "shaderErrors": [],
+  "saved": true
+}

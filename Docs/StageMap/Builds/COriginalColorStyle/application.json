@@ -1,0 +1,54 @@
+{
+  "results": [
+    {
+      "role": "Ground",
+      "ChangedSlots": 1,
+      "CreatedMaterials": 1,
+      "ReusedMaterials": 0,
+      "SkippedSlots": 0,
+      "errors": []
+    },
+    {
+      "role": "Environment",
+      "ChangedSlots": 254,
+      "CreatedMaterials": 5,
+      "ReusedMaterials": 0,
+      "SkippedSlots": 0,
+      "errors": []
+    },
+    {
+      "role": "Foliage",
+      "ChangedSlots": 236,
+      "CreatedMaterials": 1,
+      "ReusedMaterials": 0,
+      "SkippedSlots": 0,
+      "errors": []
+    },
+    {
+      "role": "Interactable",
+      "ChangedSlots": 11,
+      "CreatedMaterials": 1,
+      "ReusedMaterials": 0,
+      "SkippedSlots": 0,
+      "errors": []
+    },
+    {
+      "role": "Character",
+      "ChangedSlots": 2,
+      "CreatedMaterials": 2,
+      "ReusedMaterials": 0,
+      "SkippedSlots": 0,
+      "errors": []
+    }
+  ],
+  "untouchedSpecialSlots": [
+    {
+      "path": "StageMap_SleepingWoods_C/08_Atmosphere/BoundaryFogVolume",
+      "Message": "커스텀·바람·물·특수 셰이더: 원본 유지"
+    },
+    {
+      "path": "StageMap_SleepingWoods_C/06_Landmark_and_Gimmick_Visuals/DarkMist_VisualOnly",
+      "Message": "파티클·트레일·스프라이트 등은 별도 검토"
+    }
+  ]
+}

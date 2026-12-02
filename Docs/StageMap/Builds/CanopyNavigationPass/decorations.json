@@ -1,0 +1,181 @@
+{
+  "objects": [
+    {
+      "name": "Hanging_Tree0_0",
+      "tree": "InnerEdgeTree_0",
+      "source": "EA_Swamp_Vine_03a_PRE",
+      "attachedAt": "(-39.664505, 7.05369854, 20)",
+      "clearance": 5.259165
+    },
+    {
+      "name": "Hanging_Tree0_1",
+      "tree": "InnerEdgeTree_0",
+      "source": "EA_Swamp_Vine_04a_PRE",
+      "attachedAt": "(-40.59935, 6.33140755, 20.693943)",
+      "clearance": 5.04999971
+    },
+    {
+      "name": "Hanging_Tree0_2",
+      "tree": "InnerEdgeTree_0",
+      "source": "EA_Swamp_Vine_05d_PRE",
+      "attachedAt": "(-41.6677475, 6.534674, 21.1565723)",
+      "clearance": 5.05
+    },
+    {
+      "name": "BranchTwine_Tree0_3",
+      "tree": "InnerEdgeTree_0",
+      "source": "EA_Swamp_Vine_01a_PRE",
+      "attachedAt": "(-42.0683975, 6.290788, 20)",
+      "clearance": 5.05
+    },
+    {
+      "name": "Epiphyte_Tree0_4",
+      "tree": "InnerEdgeTree_0",
+      "source": "EA_Swamp_Vine_05a_PRE",
+      "attachedAt": "(-41.6677475, 6.550975, 18.8434277)",
+      "clearance": 5.10549259
+    },
+    {
+      "name": "Epiphyte_Tree0_5",
+      "tree": "InnerEdgeTree_0",
+      "source": "EA_Swamp_Vine_05d_PRE",
+      "attachedAt": "(-40.3322525, 7.357392, 18.8434277)",
+      "clearance": 5.897304
+    },
+    {
+      "name": "Hanging_Tree1_2",
+      "tree": "InnerEdgeTree_1",
+      "source": "EA_Swamp_Vine_05d_PRE",
+      "attachedAt": "(40.36418, 6.429157, 20.2818031)",
+      "clearance": 5.05
+    },
+    {
+      "name": "BranchTwine_Tree1_3",
+      "tree": "InnerEdgeTree_1",
+      "source": "EA_Swamp_Vine_01c_PRE",
+      "attachedAt": "(39.595108, 6.12413168, 18.9756756)",
+      "clearance": 5.05
+    },
+    {
+      "name": "Epiphyte_Tree1_4",
+      "tree": "InnerEdgeTree_1",
+      "source": "EA_Swamp_Vine_05a_PRE",
+      "attachedAt": "(41.1846428, 6.609387, 18.2711716)",
+      "clearance": 5.1775527
+    },
+    {
+      "name": "Epiphyte_Tree1_5",
+      "tree": "InnerEdgeTree_1",
+      "source": "EA_Swamp_Vine_05d_PRE",
+      "attachedAt": "(42.58953, 6.83883333, 19.295496)",
+      "clearance": 5.390831
+    },
+    {
+      "name": "Hanging_Tree2_2",
+      "tree": "InnerEdgeTree_2",
+      "source": "EA_Swamp_Vine_05d_PRE",
+      "attachedAt": "(-42.67105, 6.762829, -22.3594322)",
+      "clearance": 5.05
+    },
+    {
+      "name": "Hanging_Tree3_0",
+      "tree": "InnerEdgeTree_3",
+      "source": "EA_Swamp_Vine_03a_PRE",
+      "attachedAt": "(42.7675743, 6.50903368, -18.296772)",
+      "clearance": 5.05
+    },
+    {
+      "name": "Hanging_Tree3_1",
+      "tree": "InnerEdgeTree_3",
+      "source": "EA_Swamp_Vine_04a_PRE",
+      "attachedAt": "(41.91216, 6.2480216, -18.7745018)",
+      "clearance": 5.05
+    },
+    {
+      "name": "Hanging_Tree3_2",
+      "tree": "InnerEdgeTree_3",
+      "source": "EA_Swamp_Vine_05d_PRE",
+      "attachedAt": "(42.01439, 6.654173, -20.1057949)",
+      "clearance": 5.05
+    },
+    {
+      "name": "BranchTwine_Tree3_3",
+      "tree": "InnerEdgeTree_3",
+      "source": "EA_Swamp_Vine_01c_PRE",
+      "attachedAt": "(43.58105, 7.02937555, -20.7580738)",
+      "clearance": 5.453441
+    },
+    {
+      "name": "Epiphyte_Tree3_4",
+      "tree": "InnerEdgeTree_3",
+      "source": "EA_Swamp_Vine_05a_PRE",
+      "attachedAt": "(44.8130569, 6.93112659, -19.37583)",
+      "clearance": 5.261063
+    },
+    {
+      "name": "Epiphyte_Tree3_5",
+      "tree": "InnerEdgeTree_3",
+      "source": "EA_Swamp_Vine_05d_PRE",
+      "attachedAt": "(43.9856033, 6.265213, -17.894207)",
+      "clearance": 5.05
+    },
+    {
+      "name": "BranchTwine_Tree4_3",
+      "tree": "InnerEdgeTree_4",
+      "source": "EA_Swamp_Vine_01a_PRE",
+      "attachedAt": "(-15.4686584, 7.33022642, 40.90339)",
+      "clearance": 5.89286375
+    },
+    {
+      "name": "Epiphyte_Tree4_4",
+      "tree": "InnerEdgeTree_4",
+      "source": "EA_Swamp_Vine_05a_PRE",
+      "attachedAt": "(-16.3140144, 6.799018, 42.3118553)",
+      "clearance": 5.36003876
+    },
+    {
+      "name": "Hanging_Tree5_0",
+      "tree": "InnerEdgeTree_5",
+      "source": "EA_Swamp_Vine_03a_PRE",
+      "attachedAt": "(23.90596, 6.463165, 39.9858437)",
+      "clearance": 5.05
+    },
+    {
+      "name": "Hanging_Tree5_1",
+      "tree": "InnerEdgeTree_5",
+      "source": "EA_Swamp_Vine_04a_PRE",
+      "attachedAt": "(24.64063, 6.503524, 39.3603325)",
+      "clearance": 5.05
+    },
+    {
+      "name": "Hanging_Tree5_2",
+      "tree": "InnerEdgeTree_5",
+      "source": "EA_Swamp_Vine_05d_PRE",
+      "attachedAt": "(25.9249763, 6.972884, 38.4235954)",
+      "clearance": 5.192884
+    },
+    {
+      "name": "BranchTwine_Tree5_3",
+      "tree": "InnerEdgeTree_5",
+      "source": "EA_Swamp_Vine_01c_PRE",
+      "attachedAt": "(26.8233986, 7.306901, 40.0103722)",
+      "clearance": 5.876363
+    },
+    {
+      "name": "Epiphyte_Tree5_4",
+      "tree": "InnerEdgeTree_5",
+      "source": "EA_Swamp_Vine_05a_PRE",
+      "attachedAt": "(25.35937, 6.73239851, 40.62975)",
+      "clearance": 5.301979
+    },
+    {
+      "name": "Epiphyte_Tree5_5",
+      "tree": "InnerEdgeTree_5",
+      "source": "EA_Swamp_Vine_05d_PRE",
+      "attachedAt": "(24.445015, 6.23523235, 40.93791)",
+      "clearance": 5.05
+    }
+  ],
+  "materials": 1,
+  "navDataUnchangedByDecorations": true
+}

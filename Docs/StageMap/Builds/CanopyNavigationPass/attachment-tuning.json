@@ -1,0 +1,127 @@
+[
+  {
+    "name": "Hanging_Tree0_0",
+    "attachmentY": 5.921803,
+    "clearance": 4.307268
+  },
+  {
+    "name": "Hanging_Tree0_1",
+    "attachmentY": 5.92786741,
+    "clearance": 4.745889
+  },
+  {
+    "name": "Hanging_Tree0_2",
+    "attachmentY": 5.58281469,
+    "clearance": 4.21906
+  },
+  {
+    "name": "BranchTwine_Tree0_3",
+    "attachmentY": 5.880746,
+    "clearance": 4.7345
+  },
+  {
+    "name": "Epiphyte_Tree0_4",
+    "attachmentY": 5.40003252,
+    "clearance": 4.21741962
+  },
+  {
+    "name": "Epiphyte_Tree0_5",
+    "attachmentY": 7.427392,
+    "clearance": 6.147304
+  },
+  {
+    "name": "Hanging_Tree1_2",
+    "attachmentY": 6.49915648,
+    "clearance": 5.219977
+  },
+  {
+    "name": "BranchTwine_Tree1_3",
+    "attachmentY": 6.194126,
+    "clearance": 5.219911
+  },
+  {
+    "name": "Epiphyte_Tree1_4",
+    "attachmentY": 6.61088467,
+    "clearance": 5.35905075
+  },
+  {
+    "name": "Epiphyte_Tree1_5",
+    "attachmentY": 5.82790136,
+    "clearance": 4.559899
+  },
+  {
+    "name": "Hanging_Tree2_2",
+    "attachmentY": 6.49620676,
+    "clearance": 4.87809134
+  },
+  {
+    "name": "Hanging_Tree3_0",
+    "attachmentY": 6.57903147,
+    "clearance": 5.21426439
+  },
+  {
+    "name": "Hanging_Tree3_1",
+    "attachmentY": 6.31801653,
+    "clearance": 5.21762466
+  },
+  {
+    "name": "Hanging_Tree3_2",
+    "attachmentY": 6.7241683,
+    "clearance": 5.21228027
+  },
+  {
+    "name": "BranchTwine_Tree3_3",
+    "attachmentY": 7.099376,
+    "clearance": 5.70344162
+  },
+  {
+    "name": "Epiphyte_Tree3_4",
+    "attachmentY": 7.00112772,
+    "clearance": 5.51106453
+  },
+  {
+    "name": "Epiphyte_Tree3_5",
+    "attachmentY": 6.335213,
+    "clearance": 5.2066803
+  },
+  {
+    "name": "BranchTwine_Tree4_3",
+    "attachmentY": 6.40329266,
+    "clearance": 5.14593
+  },
+  {
+    "name": "Epiphyte_Tree4_4",
+    "attachmentY": 5.57815361,
+    "clearance": 4.319175
+  },
+  {
+    "name": "Hanging_Tree5_0",
+    "attachmentY": 5.616318,
+    "clearance": 4.30312347
+  },
+  {
+    "name": "Hanging_Tree5_1",
+    "attachmentY": 5.5748167,
+    "clearance": 4.22129345
+  },
+  {
+    "name": "Hanging_Tree5_2",
+    "attachmentY": 5.63278866,
+    "clearance": 4.22000027
+  },
+  {
+    "name": "BranchTwine_Tree5_3",
+    "attachmentY": 5.2600975,
+    "clearance": 4.219616
+  },
+  {
+    "name": "Epiphyte_Tree5_4",
+    "attachmentY": 5.66139269,
+    "clearance": 4.41097355
+  },
+  {
+    "name": "Epiphyte_Tree5_5",
+    "attachmentY": 6.002363,
+    "clearance": 4.916906
+  }
+]

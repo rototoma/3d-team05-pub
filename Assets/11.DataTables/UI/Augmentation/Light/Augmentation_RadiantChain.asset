@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bdb54316be322e4ebc19f82ce2d9b96, type: 3}
+  m_Name: Augmentation_RadiantChain
+  m_EditorClassIdentifier: Assembly-CSharp::AugmentationDataSO
+  _type: 0
+  _image: {fileID: 21300000, guid: e0e6603c46dc4f1c80fad2dae0938256, type: 3}
+  _nameText: "\uAD11\uD718 \uC5F0\uC1C4"
+  _descriptionText: "\uC720\uB3C4 \uAD11\uD0C4(M1) \uC801\uC911 \uC2DC \uC8FC\uBCC0 \uC801\uC5D0\uAC8C {MissileBounceCount:0}\uD68C \uD295\uAE40 (\uAE30\uC874 \uD53C\uD574\uB7C9\uC758 {MissileBounceDamageMultiplier:%})"
+  _id: 108
+  _maxStack: 1
+  _targets: 2
+  _effectKinds: 8
+  _stats:
+  - _type: 111
+    _value: 1
+    _isPerStack: 0
+  - _type: 112
+    _value: 0.8
+    _isPerStack: 0

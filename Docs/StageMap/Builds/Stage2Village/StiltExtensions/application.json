@@ -1,0 +1,1219 @@
+{
+  "housesInspected": 7,
+  "foundationsInspected": 7,
+  "ownersCorrected": 11,
+  "supportsExtended": 86,
+  "meshes": 228,
+  "maximumOriginalGap": 3.13285971,
+  "maximumRemainingGap": -0.190874308,
+  "maximumUpperChange": 0.0,
+  "maximumXZChange": 3.81469727E-06,
+  "terrainAndNavigationUnchanged": true,
+  "originalPrefabsAndMaterialsUnchanged": true,
+  "checks": [
+    {
+      "Owner": "H1_West_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.381231546,
+      "After": -0.199999213,
+      "Bottom": 1.93179035,
+      "Anchor": 3.21302056,
+      "LodMeshes": 3,
+      "Point": [
+        -34.7399673,
+        4.03969955,
+        7.46277237
+      ]
+    },
+    {
+      "Owner": "H1_West_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_01b_LOD0",
+      "Before": 0.3168478,
+      "After": -0.193367243,
+      "Bottom": 2.000001,
+      "Anchor": 3.21302056,
+      "LodMeshes": 3,
+      "Point": [
+        -30.4169769,
+        4.112339,
+        7.37896538
+      ]
+    },
+    {
+      "Owner": "H1_West_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 0.313020945,
+      "After": -0.199999332,
+      "Bottom": 2.000001,
+      "Anchor": 3.21302056,
+      "LodMeshes": 3,
+      "Point": [
+        -30.4254761,
+        4.112339,
+        12.619442
+      ]
+    },
+    {
+      "Owner": "H1_West_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 2.50253463,
+      "After": -0.200008765,
+      "Bottom": -0.1895225,
+      "Anchor": 3.21302056,
+      "LodMeshes": 3,
+      "Point": [
+        -39.5495453,
+        4.112339,
+        12.5608425
+      ]
+    },
+    {
+      "Owner": "H1_West_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 2.423719,
+      "After": -0.1999975,
+      "Bottom": -0.110695839,
+      "Anchor": 3.21302056,
+      "LodMeshes": 3,
+      "Point": [
+        -35.0104065,
+        4.112339,
+        12.7319565
+      ]
+    },
+    {
+      "Owner": "H1_West_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 0.380428553,
+      "After": -0.199999213,
+      "Bottom": 1.93259335,
+      "Anchor": 3.21302056,
+      "LodMeshes": 3,
+      "Point": [
+        -34.7399673,
+        4.112339,
+        7.323324
+      ]
+    },
+    {
+      "Owner": "H1_West_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 2.49696517,
+      "After": -0.199997947,
+      "Bottom": -0.18394208,
+      "Anchor": 3.21302056,
+      "LodMeshes": 3,
+      "Point": [
+        -39.53294,
+        4.112339,
+        7.39946747
+      ]
+    },
+    {
+      "Owner": "H1_West_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 2.3138876,
+      "After": -0.199998125,
+      "Bottom": -0.0008647442,
+      "Anchor": 3.21302056,
+      "LodMeshes": 3,
+      "Point": [
+        -34.9308929,
+        4.03969955,
+        12.5082626
+      ]
+    },
+    {
+      "Owner": "H1_West_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 2.49596381,
+      "After": -0.199997813,
+      "Bottom": -0.182940722,
+      "Anchor": 3.21302056,
+      "LodMeshes": 3,
+      "Point": [
+        -39.415863,
+        4.112339,
+        7.47928047
+      ]
+    },
+    {
+      "Owner": "H1_West_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 2.50163627,
+      "After": -0.199997753,
+      "Bottom": -0.188612938,
+      "Anchor": 3.21302056,
+      "LodMeshes": 3,
+      "Point": [
+        -39.415863,
+        4.112339,
+        12.4479828
+      ]
+    },
+    {
+      "Owner": "H1_West_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.313020945,
+      "After": -0.199999571,
+      "Bottom": 2.00000048,
+      "Anchor": 3.21302056,
+      "LodMeshes": 3,
+      "Point": [
+        -30.5286522,
+        4.112339,
+        12.4732409
+      ]
+    },
+    {
+      "Owner": "H1_West_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.313020945,
+      "After": -0.199999571,
+      "Bottom": 2.00000048,
+      "Anchor": 3.21302056,
+      "LodMeshes": 3,
+      "Point": [
+        -30.5376568,
+        4.112339,
+        7.528784
+      ]
+    },
+    {
+      "Owner": "H2_SouthWest_WarmWood",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 2.63749146,
+      "After": -0.199996382,
+      "Bottom": -0.2117927,
+      "Anchor": 3.32569528,
+      "LodMeshes": 3,
+      "Point": [
+        -40.52045,
+        4.13117027,
+        -26.3291473
+      ]
+    },
+    {
+      "Owner": "H2_SouthWest_WarmWood",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 2.63101172,
+      "After": -0.200181991,
+      "Bottom": -0.205498457,
+      "Anchor": 3.32569528,
+      "LodMeshes": 3,
+      "Point": [
+        -44.7351227,
+        4.20280027,
+        -26.96516
+      ]
+    },
+    {
+      "Owner": "H2_SouthWest_WarmWood",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 2.65017319,
+      "After": -0.2000168,
+      "Bottom": -0.2244947,
+      "Anchor": 3.32569528,
+      "LodMeshes": 3,
+      "Point": [
+        -39.8525467,
+        4.13117027,
+        -29.7782364
+      ]
+    },
+    {
+      "Owner": "H2_SouthWest_WarmWood",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 2.635589,
+      "After": -0.200112492,
+      "Bottom": -0.210006237,
+      "Anchor": 3.32569528,
+      "LodMeshes": 3,
+      "Point": [
+        -35.90685,
+        4.20280027,
+        -29.1787
+      ]
+    },
+    {
+      "Owner": "H2_SouthWest_WarmWood",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 2.62631655,
+      "After": -0.200077429,
+      "Bottom": -0.200698853,
+      "Anchor": 3.32569528,
+      "LodMeshes": 3,
+      "Point": [
+        -36.3768845,
+        4.20280027,
+        -25.7727489
+      ]
+    },
+    {
+      "Owner": "H2_SouthWest_WarmWood",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 2.64020252,
+      "After": -0.200011224,
+      "Bottom": -0.214518547,
+      "Anchor": 3.32569528,
+      "LodMeshes": 3,
+      "Point": [
+        -44.25427,
+        4.20280027,
+        -30.3866158
+      ]
+    },
+    {
+      "Owner": "H2_SouthWest_WarmWood",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 2.62573266,
+      "After": -0.200069219,
+      "Bottom": -0.200106621,
+      "Anchor": 3.32569528,
+      "LodMeshes": 3,
+      "Point": [
+        -36.2914619,
+        4.20280027,
+        -25.658432
+      ]
+    },
+    {
+      "Owner": "H2_SouthWest_WarmWood",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 2.63545775,
+      "After": -0.200098142,
+      "Bottom": -0.209860563,
+      "Anchor": 3.32569528,
+      "LodMeshes": 3,
+      "Point": [
+        -35.7995567,
+        4.20280027,
+        -29.2691765
+      ]
+    },
+    {
+      "Owner": "H2_SouthWest_WarmWood",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 2.65045571,
+      "After": -0.200040057,
+      "Bottom": -0.224800587,
+      "Anchor": 3.32569528,
+      "LodMeshes": 3,
+      "Point": [
+        -39.8390541,
+        4.20280027,
+        -29.87426
+      ]
+    },
+    {
+      "Owner": "H2_SouthWest_WarmWood",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 2.63971543,
+      "After": -0.200005308,
+      "Bottom": -0.2140255,
+      "Anchor": 3.32569528,
+      "LodMeshes": 3,
+      "Point": [
+        -44.3566856,
+        4.20280027,
+        -30.4570541
+      ]
+    },
+    {
+      "Owner": "H2_SouthWest_WarmWood",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 2.630244,
+      "After": -0.200119644,
+      "Bottom": -0.204668522,
+      "Anchor": 3.32569528,
+      "LodMeshes": 3,
+      "Point": [
+        -44.8693047,
+        4.20280027,
+        -26.9051189
+      ]
+    },
+    {
+      "Owner": "H2_SouthWest_WarmWood",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 2.636979,
+      "After": -0.2000251,
+      "Bottom": -0.211308956,
+      "Anchor": 3.32569528,
+      "LodMeshes": 3,
+      "Point": [
+        -40.6169052,
+        4.20280027,
+        -26.1886749
+      ]
+    },
+    {
+      "Owner": "H3_SouthEast_Weathered",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 2.67838979,
+      "After": -0.20000574,
+      "Bottom": -0.182873487,
+      "Anchor": 3.39552188,
+      "LodMeshes": 3,
+      "Point": [
+        40.8287659,
+        4.154766,
+        -30.7791824
+      ]
+    },
+    {
+      "Owner": "H3_SouthEast_Weathered",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 2.68641567,
+      "After": -0.200014219,
+      "Bottom": -0.190907717,
+      "Anchor": 3.39552188,
+      "LodMeshes": 3,
+      "Point": [
+        40.9940834,
+        4.154766,
+        -26.045084
+      ]
+    },
+    {
+      "Owner": "H3_SouthEast_Weathered",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 2.686439,
+      "After": -0.200111926,
+      "Bottom": -0.191028833,
+      "Anchor": 3.39552188,
+      "LodMeshes": 3,
+      "Point": [
+        36.6931839,
+        4.154766,
+        -30.6347656
+      ]
+    },
+    {
+      "Owner": "H3_SouthEast_Weathered",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 2.65056825,
+      "After": -0.201485768,
+      "Bottom": -0.156532049,
+      "Anchor": 3.39552188,
+      "LodMeshes": 3,
+      "Point": [
+        32.6376381,
+        4.154766,
+        -30.4931412
+      ]
+    },
+    {
+      "Owner": "H3_SouthEast_Weathered",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 0.0955221653,
+      "After": -0.200000048,
+      "Bottom": 2.39999914,
+      "Anchor": 3.39552188,
+      "LodMeshes": 3,
+      "Point": [
+        32.71534,
+        4.154766,
+        -25.7559853
+      ]
+    },
+    {
+      "Owner": "H4_East_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 1.25362992,
+      "After": -0.2134726,
+      "Bottom": 1.69227457,
+      "Anchor": 3.85937715,
+      "LodMeshes": 3,
+      "Point": [
+        35.51982,
+        4.686056,
+        11.5039043
+      ]
+    },
+    {
+      "Owner": "H4_East_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_01b_LOD0",
+      "Before": 0.7632041,
+      "After": -0.190927744,
+      "Bottom": 2.19999981,
+      "Anchor": 3.85937715,
+      "LodMeshes": 3,
+      "Point": [
+        31.2059784,
+        4.758695,
+        11.2126293
+      ]
+    },
+    {
+      "Owner": "H4_East_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 0.759377,
+      "After": -0.200000048,
+      "Bottom": 2.20000029,
+      "Anchor": 3.85937715,
+      "LodMeshes": 3,
+      "Point": [
+        31.6700573,
+        4.758695,
+        5.99183035
+      ]
+    },
+    {
+      "Owner": "H4_East_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 3.11635685,
+      "After": -0.200057,
+      "Bottom": -0.157036781,
+      "Anchor": 3.85937715,
+      "LodMeshes": 3,
+      "Point": [
+        40.7542953,
+        4.758695,
+        6.84542274
+      ]
+    },
+    {
+      "Owner": "H4_East_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 1.45717669,
+      "After": -0.2047447,
+      "Bottom": 1.4974556,
+      "Anchor": 3.85937715,
+      "LodMeshes": 3,
+      "Point": [
+        36.2484741,
+        4.758695,
+        6.280354
+      ]
+    },
+    {
+      "Owner": "H4_East_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 1.33446848,
+      "After": -0.233924389,
+      "Bottom": 1.59098434,
+      "Anchor": 3.85937715,
+      "LodMeshes": 3,
+      "Point": [
+        35.5076675,
+        4.758695,
+        11.6428213
+      ]
+    },
+    {
+      "Owner": "H4_East_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 3.13285971,
+      "After": -0.200041249,
+      "Bottom": -0.1735239,
+      "Anchor": 3.85937715,
+      "LodMeshes": 3,
+      "Point": [
+        40.29017,
+        4.758695,
+        11.98571
+      ]
+    },
+    {
+      "Owner": "H4_East_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 1.26105535,
+      "After": -0.205301046,
+      "Bottom": 1.69302082,
+      "Anchor": 3.85937715,
+      "LodMeshes": 3,
+      "Point": [
+        36.149765,
+        4.686056,
+        6.49425459
+      ]
+    },
+    {
+      "Owner": "H4_East_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 3.13224173,
+      "After": -0.200046062,
+      "Bottom": -0.17291069,
+      "Anchor": 3.85937715,
+      "LodMeshes": 3,
+      "Point": [
+        40.18049,
+        4.758695,
+        11.8959961
+      ]
+    },
+    {
+      "Owner": "H4_East_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 3.11601,
+      "After": -0.200064331,
+      "Bottom": -0.156697273,
+      "Anchor": 3.85937715,
+      "LodMeshes": 3,
+      "Point": [
+        40.61354,
+        4.758695,
+        6.94620132
+      ]
+    },
+    {
+      "Owner": "H4_East_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.759377,
+      "After": -0.199999809,
+      "Bottom": 2.20000029,
+      "Anchor": 3.85937715,
+      "LodMeshes": 3,
+      "Point": [
+        31.762352,
+        4.758695,
+        6.14646769
+      ]
+    },
+    {
+      "Owner": "H4_East_MossRoof",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.759377,
+      "After": -0.200000048,
+      "Bottom": 2.20000029,
+      "Anchor": 3.85937715,
+      "LodMeshes": 3,
+      "Point": [
+        31.3403854,
+        4.758695,
+        11.0728941
+      ]
+    },
+    {
+      "Owner": "H5_NorthWest_Dock",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.8431906,
+      "After": -0.200181171,
+      "Bottom": -0.190626621,
+      "Anchor": 1.5527451,
+      "LodMeshes": 3,
+      "Point": [
+        -31.3633347,
+        2.30630684,
+        36.04801
+      ]
+    },
+    {
+      "Owner": "H5_NorthWest_Dock",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.835788369,
+      "After": -0.200116858,
+      "Bottom": -0.183160067,
+      "Anchor": 1.5527451,
+      "LodMeshes": 3,
+      "Point": [
+        -34.137043,
+        2.3754673,
+        39.29075
+      ]
+    },
+    {
+      "Owner": "H5_NorthWest_Dock",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.8426461,
+      "After": -0.200088143,
+      "Bottom": -0.18998909,
+      "Anchor": 1.5527451,
+      "LodMeshes": 3,
+      "Point": [
+        -33.9343948,
+        2.30630684,
+        33.6538544
+      ]
+    },
+    {
+      "Owner": "H5_NorthWest_Dock",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.8546672,
+      "After": -0.200001732,
+      "Bottom": -0.201923847,
+      "Anchor": 1.5527451,
+      "LodMeshes": 3,
+      "Point": [
+        -31.3359566,
+        2.3754673,
+        30.630949
+      ]
+    },
+    {
+      "Owner": "H5_NorthWest_Dock",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.866442561,
+      "After": -0.200197965,
+      "Bottom": -0.213895321,
+      "Anchor": 1.5527451,
+      "LodMeshes": 3,
+      "Point": [
+        -28.6966286,
+        2.3754673,
+        32.8344421
+      ]
+    },
+    {
+      "Owner": "H5_NorthWest_Dock",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.844806731,
+      "After": -0.200165331,
+      "Bottom": -0.192226887,
+      "Anchor": 1.5527451,
+      "LodMeshes": 3,
+      "Point": [
+        -36.78379,
+        2.3754673,
+        37.0698624
+      ]
+    },
+    {
+      "Owner": "H5_NorthWest_Dock",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.867077947,
+      "After": -0.2002213,
+      "Bottom": -0.214554071,
+      "Anchor": 1.5527451,
+      "LodMeshes": 3,
+      "Point": [
+        -28.5557461,
+        2.3754673,
+        32.8131371
+      ]
+    },
+    {
+      "Owner": "H5_NorthWest_Dock",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.854567051,
+      "After": -0.20001851,
+      "Bottom": -0.2018404,
+      "Anchor": 1.5527451,
+      "LodMeshes": 3,
+      "Point": [
+        -31.35716,
+        2.3754673,
+        30.4825745
+      ]
+    },
+    {
+      "Owner": "H5_NorthWest_Dock",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.842646658,
+      "After": -0.200206921,
+      "Bottom": -0.190108538,
+      "Anchor": 1.5527451,
+      "LodMeshes": 3,
+      "Point": [
+        -34.00464,
+        2.3754673,
+        33.59153
+      ]
+    },
+    {
+      "Owner": "H5_NorthWest_Dock",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.8454427,
+      "After": -0.2001656,
+      "Bottom": -0.192863226,
+      "Anchor": 1.5527451,
+      "LodMeshes": 3,
+      "Point": [
+        -36.8977966,
+        2.3754673,
+        37.1193924
+      ]
+    },
+    {
+      "Owner": "H5_NorthWest_Dock",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.8360205,
+      "After": -0.200159445,
+      "Bottom": -0.183434844,
+      "Anchor": 1.5527451,
+      "LodMeshes": 3,
+      "Point": [
+        -34.15856,
+        2.3754673,
+        39.42691
+      ]
+    },
+    {
+      "Owner": "H5_NorthWest_Dock",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.8429123,
+      "After": -0.200359613,
+      "Bottom": -0.190526843,
+      "Anchor": 1.5527451,
+      "LodMeshes": 3,
+      "Point": [
+        -31.3024864,
+        2.3754673,
+        36.2058563
+      ]
+    },
+    {
+      "Owner": "H6_NorthEast_Weathered",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 0.7728401,
+      "After": -0.200166836,
+      "Bottom": -0.166219234,
+      "Anchor": 1.50678754,
+      "LodMeshes": 3,
+      "Point": [
+        34.3413925,
+        2.26603174,
+        36.91651
+      ]
+    },
+    {
+      "Owner": "H6_NorthEast_Weathered",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 0.7739829,
+      "After": -0.200370789,
+      "Bottom": -0.167565942,
+      "Anchor": 1.50678754,
+      "LodMeshes": 3,
+      "Point": [
+        30.4610825,
+        2.26603174,
+        39.6335373
+      ]
+    },
+    {
+      "Owner": "H6_NorthEast_Weathered",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 0.7951256,
+      "After": -0.2000244,
+      "Bottom": -0.188362241,
+      "Anchor": 1.50678754,
+      "LodMeshes": 3,
+      "Point": [
+        31.9678726,
+        2.26603174,
+        33.5267868
+      ]
+    },
+    {
+      "Owner": "H6_NorthEast_Weathered",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 0.81480515,
+      "After": -0.199999541,
+      "Bottom": -0.208016992,
+      "Anchor": 1.50678754,
+      "LodMeshes": 3,
+      "Point": [
+        29.64029,
+        2.26603174,
+        30.2026482
+      ]
+    },
+    {
+      "Owner": "H6_NorthEast_Weathered",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 0.8211952,
+      "After": -0.2039775,
+      "Bottom": -0.218384981,
+      "Anchor": 1.50678754,
+      "LodMeshes": 3,
+      "Point": [
+        25.7096939,
+        2.26603174,
+        32.8478546
+      ]
+    },
+    {
+      "Owner": "H7_South_Entry_Hut",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.8747601,
+      "After": -0.200024486,
+      "Bottom": -0.1656115,
+      "Anchor": 1.609173,
+      "LodMeshes": 3,
+      "Point": [
+        -15.531601,
+        2.38320756,
+        -39.0967255
+      ]
+    },
+    {
+      "Owner": "H7_South_Entry_Hut",
+      "Filter": "EA_Bld_Prop_Pin_01b_LOD0",
+      "Before": 0.9181072,
+      "After": -0.190874308,
+      "Bottom": -0.1756705,
+      "Anchor": 1.60917282,
+      "LodMeshes": 3,
+      "Point": [
+        -14.8796425,
+        2.453342,
+        -35.04362
+      ]
+    },
+    {
+      "Owner": "H7_South_Entry_Hut",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 0.919862,
+      "After": -0.200152978,
+      "Bottom": -0.2108419,
+      "Anchor": 1.609173,
+      "LodMeshes": 3,
+      "Point": [
+        -19.9065456,
+        2.4533422,
+        -34.34333
+      ]
+    },
+    {
+      "Owner": "H7_South_Entry_Hut",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 0.9398519,
+      "After": -0.20021981,
+      "Bottom": -0.230898619,
+      "Anchor": 1.609173,
+      "LodMeshes": 3,
+      "Point": [
+        -21.0566635,
+        2.4533422,
+        -42.934742
+      ]
+    },
+    {
+      "Owner": "H7_South_Entry_Hut",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 0.92005676,
+      "After": -0.200062633,
+      "Bottom": -0.210946321,
+      "Anchor": 1.609173,
+      "LodMeshes": 3,
+      "Point": [
+        -20.6222,
+        2.4533422,
+        -38.6432037
+      ]
+    },
+    {
+      "Owner": "H7_South_Entry_Hut",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 0.8744292,
+      "After": -0.200059265,
+      "Bottom": -0.16531539,
+      "Anchor": 1.609173,
+      "LodMeshes": 3,
+      "Point": [
+        -15.3978252,
+        2.4533422,
+        -39.11451
+      ]
+    },
+    {
+      "Owner": "H7_South_Entry_Hut",
+      "Filter": "EA_Bld_Prop_Pin_01a_LOD0",
+      "Before": 0.9033698,
+      "After": -0.200226739,
+      "Bottom": -0.194423437,
+      "Anchor": 1.609173,
+      "LodMeshes": 3,
+      "Point": [
+        -16.1060944,
+        2.4533422,
+        -43.6149979
+      ]
+    },
+    {
+      "Owner": "H7_South_Entry_Hut",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.9166378,
+      "After": -0.200022191,
+      "Bottom": -0.207486868,
+      "Anchor": 1.609173,
+      "LodMeshes": 3,
+      "Point": [
+        -20.3970947,
+        2.38320756,
+        -38.5960922
+      ]
+    },
+    {
+      "Owner": "H7_South_Entry_Hut",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.902899861,
+      "After": -0.200226724,
+      "Bottom": -0.193953514,
+      "Anchor": 1.609173,
+      "LodMeshes": 3,
+      "Point": [
+        -16.1671829,
+        2.4533422,
+        -43.4940948
+      ]
+    },
+    {
+      "Owner": "H7_South_Entry_Hut",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.9384993,
+      "After": -0.200132862,
+      "Bottom": -0.229459047,
+      "Anchor": 1.609173,
+      "LodMeshes": 3,
+      "Point": [
+        -20.93377,
+        2.4533422,
+        -42.8241959
+      ]
+    },
+    {
+      "Owner": "H7_South_Entry_Hut",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.918516934,
+      "After": -0.200198635,
+      "Bottom": -0.209542513,
+      "Anchor": 1.609173,
+      "LodMeshes": 3,
+      "Point": [
+        -19.7829819,
+        2.4533422,
+        -34.4601059
+      ]
+    },
+    {
+      "Owner": "H7_South_Entry_Hut",
+      "Filter": "EA_Bld_Prop_Pin_02a_LOD0",
+      "Before": 0.8849225,
+      "After": -0.2001532,
+      "Bottom": -0.1759026,
+      "Anchor": 1.609173,
+      "LodMeshes": 3,
+      "Point": [
+        -15.0408468,
+        2.4533422,
+        -35.1352119
+      ]
+    },
+    {
+      "Owner": "H1_West_MossRoof_Stilt_Deck",
+      "Filter": "EA_Bld_Wood_MarshBridge_01b_LOD0",
+      "Before": 1.20009172,
+      "After": -0.20016174,
+      "Bottom": -0.18537581,
+      "Anchor": 1.77487636,
+      "LodMeshes": 3,
+      "Point": [
+        -39.46622,
+        1.914876,
+        6.69435549
+      ]
+    },
+    {
+      "Owner": "H1_West_MossRoof_Stilt_Deck",
+      "Filter": "EA_Bld_Wood_MarshBridge_01b_LOD0",
+      "Before": 1.20699286,
+      "After": -0.200149253,
+      "Bottom": -0.192264557,
+      "Anchor": 1.7674377,
+      "LodMeshes": 3,
+      "Point": [
+        -39.73771,
+        1.90557766,
+        13.2564764
+      ]
+    },
+    {
+      "Owner": "H1_West_MossRoof_Stilt_Deck",
+      "Filter": "EA_Bld_Wood_MarshBridge_01b_LOD0",
+      "Before": 1.204691,
+      "After": -0.2002131,
+      "Bottom": -0.190026522,
+      "Anchor": 1.75644445,
+      "LodMeshes": 3,
+      "Point": [
+        -39.7215042,
+        1.89183617,
+        9.871359
+      ]
+    },
+    {
+      "Owner": "H2_SouthWest_WarmWood_Stilt_Deck",
+      "Filter": "EA_Bld_Wood_MarshBridge_01b_LOD0",
+      "Before": 1.36172187,
+      "After": -0.200433388,
+      "Bottom": -0.209042549,
+      "Anchor": 1.91311145,
+      "LodMeshes": 3,
+      "Point": [
+        -44.78208,
+        2.053111,
+        -33.81018
+      ]
+    },
+    {
+      "Owner": "H2_SouthWest_WarmWood_Stilt_Deck",
+      "Filter": "EA_Bld_Wood_MarshBridge_01b_LOD0",
+      "Before": 1.19894278,
+      "After": -0.217293978,
+      "Bottom": -0.06312406,
+      "Anchor": 1.88746476,
+      "LodMeshes": 3,
+      "Point": [
+        -35.09469,
+        2.02105284,
+        -25.3711033
+      ]
+    },
+    {
+      "Owner": "H2_SouthWest_WarmWood_Stilt_Deck",
+      "Filter": "EA_Bld_Wood_MarshBridge_01b_LOD0",
+      "Before": 1.38037694,
+      "After": -0.200267419,
+      "Bottom": -0.227531672,
+      "Anchor": 1.88837123,
+      "LodMeshes": 3,
+      "Point": [
+        -35.4417419,
+        2.0221858,
+        -33.8614655
+      ]
+    },
+    {
+      "Owner": "H2_SouthWest_WarmWood_Stilt_Deck",
+      "Filter": "EA_Bld_Wood_MarshBridge_01b_LOD0",
+      "Before": 1.3503803,
+      "After": -0.2005977,
+      "Bottom": -0.197865248,
+      "Anchor": 1.90567279,
+      "LodMeshes": 3,
+      "Point": [
+        -45.06285,
+        2.04381275,
+        -25.3170052
+      ]
+    },
+    {
+      "Owner": "H2_SouthWest_WarmWood_Stilt_Deck",
+      "Filter": "EA_Bld_Wood_MarshBridge_01b_LOD0",
+      "Before": 1.36449659,
+      "After": -0.200188756,
+      "Bottom": -0.211572647,
+      "Anchor": 1.89467955,
+      "LodMeshes": 3,
+      "Point": [
+        -45.0460968,
+        2.03007126,
+        -29.6982689
+      ]
+    },
+    {
+      "Owner": "H2_SouthWest_WarmWood_Stilt_Deck",
+      "Filter": "EA_Bld_Wood_MarshBridge_01b_LOD0",
+      "Before": 1.36427569,
+      "After": -0.200664744,
+      "Bottom": -0.211827755,
+      "Anchor": 1.90231323,
+      "LodMeshes": 3,
+      "Point": [
+        -35.4820938,
+        2.03961325,
+        -29.7606926
+      ]
+    },
+    {
+      "Owner": "H3_SouthEast_Weathered_Stilt_Deck",
+      "Filter": "EA_Bld_Wood_MarshBridge_01b_LOD0",
+      "Before": 1.508472,
+      "After": -0.199929684,
+      "Bottom": -0.199511051,
+      "Anchor": 2.06888938,
+      "LodMeshes": 3,
+      "Point": [
+        32.3069,
+        2.208889,
+        -31.6425381
+      ]
+    },
+    {
+      "Owner": "H3_SouthEast_Weathered_Stilt_Deck",
+      "Filter": "EA_Bld_Wood_MarshBridge_01b_LOD0",
+      "Before": 1.504817,
+      "After": -0.2,
+      "Bottom": -0.195926428,
+      "Anchor": 2.04324269,
+      "LodMeshes": 3,
+      "Point": [
+        41.85566,
+        2.17683077,
+        -24.8261852
+      ]
+    },
+    {
+      "Owner": "H3_SouthEast_Weathered_Stilt_Deck",
+      "Filter": "EA_Bld_Wood_MarshBridge_01b_LOD0",
+      "Before": 1.492831,
+      "After": -0.200145036,
+      "Bottom": -0.184085369,
+      "Anchor": 2.04414916,
+      "LodMeshes": 3,
+      "Point": [
+        41.5135727,
+        2.17796373,
+        -31.68396
+      ]
+    },
+    {
+      "Owner": "H3_SouthEast_Weathered_Stilt_Deck",
+      "Filter": "EA_Bld_Wood_MarshBridge_01b_LOD0",
+      "Before": 1.49587464,
+      "After": -0.200210273,
+      "Bottom": -0.187194347,
+      "Anchor": 2.05809116,
+      "LodMeshes": 3,
+      "Point": [
+        41.4738,
+        2.19539118,
+        -28.3717155
+      ]
+    },
+    {
+      "Owner": "H4_East_MossRoof_Stilt_Deck",
+      "Filter": "EA_Bld_Wood_MarshBridge_01b_LOD0",
+      "Before": 1.84015,
+      "After": -0.200000152,
+      "Bottom": -0.178915977,
+      "Anchor": 2.39558625,
+      "LodMeshes": 3,
+      "Point": [
+        41.1284256,
+        2.52917433,
+        12.5730324
+      ]
+    },
+    {
+      "Owner": "H4_East_MossRoof_Stilt_Deck",
+      "Filter": "EA_Bld_Wood_MarshBridge_01b_LOD0",
+      "Before": 1.82038343,
+      "After": -0.200355187,
+      "Bottom": -0.159504414,
+      "Anchor": 2.39649272,
+      "LodMeshes": 3,
+      "Point": [
+        40.77727,
+        2.53030729,
+        5.281822
+      ]
+    },
+    {
+      "Owner": "H4_East_MossRoof_Stilt_Deck",
+      "Filter": "EA_Bld_Wood_MarshBridge_01b_LOD0",
+      "Before": 1.82285261,
+      "After": -0.200505465,
+      "Bottom": -0.162123919,
+      "Anchor": 2.41043472,
+      "LodMeshes": 3,
+      "Point": [
+        40.7364464,
+        2.54773474,
+        8.803413
+      ]
+    }
+  ]
+}

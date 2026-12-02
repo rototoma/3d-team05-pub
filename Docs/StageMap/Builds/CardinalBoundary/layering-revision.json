@@ -1,0 +1,89 @@
+{
+  "backup": "Temp/StageMap/CardinalBoundary/before-layering-20261116-073713-595.unity",
+  "oldBackdropPlacements": [
+    {
+      "name": "BoundaryCliff_0_0",
+      "position": "(-28.333, 5.877, -57.804)",
+      "scale": "(1.020, 0.600, 1.020)"
+    },
+    {
+      "name": "BoundaryCliff_0_2",
+      "position": "(-5.667, 4.388, -57.760)",
+      "scale": "(1.090, 0.740, 1.090)"
+    },
+    {
+      "name": "BoundaryCliff_0_5",
+      "position": "(28.333, 5.520, -58.053)",
+      "scale": "(1.090, 0.740, 1.090)"
+    },
+    {
+      "name": "BoundaryCliff_1_0",
+      "position": "(50.810, 4.913, -56.810)",
+      "scale": "(1.055, 0.670, 1.055)"
+    },
+    {
+      "name": "BoundaryCliff_2_0",
+      "position": "(57.623, 5.936, -28.333)",
+      "scale": "(1.090, 0.740, 1.090)"
+    },
+    {
+      "name": "BoundaryCliff_2_2",
+      "position": "(58.929, 4.914, -5.667)",
+      "scale": "(1.055, 0.670, 1.055)"
+    },
+    {
+      "name": "BoundaryCliff_2_5",
+      "position": "(57.238, 6.730, 28.333)",
+      "scale": "(1.055, 0.670, 1.055)"
+    },
+    {
+      "name": "BoundaryCliff_3_1",
+      "position": "(50.551, 7.022, 56.551)",
+      "scale": "(1.055, 0.670, 1.055)"
+    },
+    {
+      "name": "BoundaryCliff_4_0",
+      "position": "(28.333, 6.903, 57.775)",
+      "scale": "(1.055, 0.670, 1.055)"
+    },
+    {
+      "name": "BoundaryCliff_4_2",
+      "position": "(5.667, 5.512, 57.387)",
+      "scale": "(1.020, 0.600, 1.020)"
+    },
+    {
+      "name": "BoundaryCliff_4_5",
+      "position": "(-28.333, 6.398, 56.788)",
+      "scale": "(1.020, 0.600, 1.020)"
+    },
+    {
+      "name": "BoundaryCliff_5_0",
+      "position": "(-50.256, 6.554, 56.256)",
+      "scale": "(1.090, 0.740, 1.090)"
+    },
+    {
+      "name": "BoundaryCliff_6_0",
+      "position": "(-57.664, 5.934, 28.333)",
+      "scale": "(1.020, 0.600, 1.020)"
+    },
+    {
+      "name": "BoundaryCliff_6_2",
+      "position": "(-58.689, 6.799, 5.667)",
+      "scale": "(1.090, 0.740, 1.090)"
+    },
+    {
+      "name": "BoundaryCliff_6_5",
+      "position": "(-57.646, 7.618, -28.333)",
+      "scale": "(1.090, 0.740, 1.090)"
+    },
+    {
+      "name": "BoundaryCliff_7_1",
+      "position": "(-51.176, 6.225, -57.176)",
+      "scale": "(1.090, 0.740, 1.090)"
+    }
+  ],
+  "movedVisualRocks": 16,
+  "preservedColliders": 27,
+  "nav": "Assets/11.DataTables/StageMap/SleepingWoods/NavMesh-SleepingWoods-C-NatureCollision.asset",
+  "navHash": "62-99-53-2A-39-41-B3-47-B3-A6-F7-B5-37-F2-8A-23-73-8A-39-55-83-62-F6-4E-31-35-12-EC-AA-81-E0-E2"
+}

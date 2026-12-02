@@ -1,0 +1,5 @@
+{
+  "cameraInsidePlayArea": true,
+  "playGroundMeanRgbDifference": 0.0,
+  "localFogDoesNotAffectPlayGround": true
+}

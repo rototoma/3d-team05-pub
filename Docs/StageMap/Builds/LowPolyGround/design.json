@@ -1,0 +1,12 @@
+{
+  "resolution": 2048,
+  "worldRect": [
+    -88,
+    -88,
+    176,
+    176
+  ],
+  "anchors": 235,
+  "repeatedAlbedo": false,
+  "channels": "R moss / G broad facet / B sparse stone chip / A clearing"
+}

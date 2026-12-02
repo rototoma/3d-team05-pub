@@ -1,0 +1,42 @@
+{
+  "target": "H6_NorthEast_Weathered",
+  "savedSceneReloaded": true,
+  "originalRouteProbes": 83,
+  "underHouseProbes": 3,
+  "controllerTraversals": 4,
+  "walks": [
+    {
+      "home": "H6_NorthEast_Weathered",
+      "axis": 0,
+      "sign": -1.0,
+      "lane": 1.3,
+      "distance": 0.0363283865
+    },
+    {
+      "home": "H6_NorthEast_Weathered",
+      "axis": 0,
+      "sign": 1.0,
+      "lane": 1.3,
+      "distance": 0.03535184
+    },
+    {
+      "home": "H6_NorthEast_Weathered",
+      "axis": 1,
+      "sign": -1.0,
+      "lane": -1.3,
+      "distance": 0.00032272542
+    },
+    {
+      "home": "H6_NorthEast_Weathered",
+      "axis": 1,
+      "sign": 1.0,
+      "lane": 0.0,
+      "distance": 0.187500179
+    }
+  ],
+  "navMeshTriangles": 745,
+  "disconnectedNavMeshTriangles": 0,
+  "originalTerrainAssetUnchanged": true,
+  "otherSixHousesUnchanged": true,
+  "existingSourceAssetsUnchanged": true
+}

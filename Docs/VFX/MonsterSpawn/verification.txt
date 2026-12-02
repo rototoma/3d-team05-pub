@@ -1,0 +1,6 @@
+PASS: Unity prefab loads; four bounded particle systems; no missing scripts or colliders; shaders compile; three frames rendered.
+Purple pixels by phase: 14327, 20033, 16826
+PASS: reveal waits 0.5s and fires once; completion disables; replay resets; cancellation clears particles.
+Active gameplay scene preserved.
+Prefab: Assets/09.VisualEffects/Monster/Spawn/MonsterSpawn_Violet.prefab
+Preview: Assets/09.VisualEffects/Monster/Spawn/Preview/MonsterSpawn_Preview.unity

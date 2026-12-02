@@ -1,0 +1,10 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "material": "Assets/06.Materials/StageMap/LowPolyGround/C_LowPolyGround.mat",
+  "shader": "Team05/StageMap/LowPolyForestGround",
+  "protectedFiles": 406,
+  "changedExistingFiles": [],
+  "sceneComponentsPreserved": true,
+  "shaderErrors": [],
+  "applied": true
+}

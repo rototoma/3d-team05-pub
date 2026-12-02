@@ -1,0 +1,11 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "onlyGroundRendererBindingChanged": true,
+  "baseTextureColorAndUvPreserved": true,
+  "material": "Assets/06.Materials/StageMap/BioluminescentForest/C_LuminousMossGround.mat",
+  "shader": "Team05/StageMap/FungalGround",
+  "newLights": 0,
+  "newGeometry": 0,
+  "shaderErrors": [],
+  "saved": true
+}

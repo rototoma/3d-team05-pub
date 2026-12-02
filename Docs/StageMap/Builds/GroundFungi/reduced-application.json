@@ -1,0 +1,352 @@
+[
+  {
+    "original": "GlowFungus_074_V4_Cyan",
+    "replacement": "GlowFungus_074_V2_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_03_PRE.prefab",
+    "position": "(0.410592347, 0.5114413, 10.15364)",
+    "size": "(0.694085836, 1.07288265, 0.709289551)"
+  },
+  {
+    "original": "GlowFungus_015_V1_Cyan",
+    "replacement": "GlowFungus_015_V5_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_10_PRE.prefab",
+    "position": "(-37.35548, 0.2770242, -39.3046837)",
+    "size": "(0.461364746, 0.48522985, 0.477111816)"
+  },
+  {
+    "original": "GlowFungus_046_V4_Cyan",
+    "replacement": "GlowFungus_046_V6_Cyan",
+    "prefab": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_02a_PRE.prefab",
+    "position": "(36.3800621, 0.359193474, -40.6159821)",
+    "size": "(0.641464233, 0.612965763, 0.543693542)"
+  },
+  {
+    "original": "GlowFungus_068_V5_IceBlue",
+    "replacement": "GlowFungus_068_V2_IceBlue",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_03_PRE.prefab",
+    "position": "(-33.476368, 0.316596657, 42.7585754)",
+    "size": "(0.445167542, 0.6, 0.4404831)"
+  },
+  {
+    "original": "GlowFungus_075_V5_Cyan",
+    "replacement": "GlowFungus_075_V5_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_10_PRE.prefab",
+    "position": "(40.2566071, 0.2665752, 33.5529633)",
+    "size": "(0.585250854, 0.5762775, 0.5749283)"
+  },
+  {
+    "original": "GlowFungus_081_V4_Cyan",
+    "replacement": "GlowFungus_081_V6_Cyan",
+    "prefab": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_02a_PRE.prefab",
+    "position": "(41.6142235, 0.20998846, -4.38822)",
+    "size": "(0.5738678, 0.46445033, 0.564164162)"
+  },
+  {
+    "original": "GlowFungus_031_V3_Cyan",
+    "replacement": "GlowFungus_031_V2_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_03_PRE.prefab",
+    "position": "(-2.127779, 0.292181581, -40.4998474)",
+    "size": "(0.4163338, 0.6341774, 0.4249878)"
+  },
+  {
+    "original": "GlowFungus_032_V4_Cyan",
+    "replacement": "GlowFungus_032_V5_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_10_PRE.prefab",
+    "position": "(-29.7570839, 0.7635466, -0.5969605)",
+    "size": "(0.5303192, 0.549119234, 0.546003461)"
+  },
+  {
+    "original": "GlowFungus_013_V6_Cyan",
+    "replacement": "GlowFungus_013_V6_Cyan",
+    "prefab": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_02a_PRE.prefab",
+    "position": "(4.996818, 0.471166044, -15.1250162)",
+    "size": "(1.1119442, 0.908744335, 1.05478287)"
+  },
+  {
+    "original": "GlowFungus_076_V6_Cyan",
+    "replacement": "GlowFungus_076_V2_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_03_PRE.prefab",
+    "position": "(15.826889, 0.275000036, 39.4635353)",
+    "size": "(0.374229431, 0.6, 0.364570618)"
+  },
+  {
+    "original": "GlowFungus_092_V1_Cyan",
+    "replacement": "GlowFungus_092_V5_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_10_PRE.prefab",
+    "position": "(-42.7605972, 0.265206844, 19.2597542)",
+    "size": "(0.5501785, 0.5452229, 0.5382309)"
+  },
+  {
+    "original": "GlowFungus_079_V2_Mint",
+    "replacement": "GlowFungus_079_V6_Mint",
+    "prefab": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_02a_PRE.prefab",
+    "position": "(-19.4571533, 1.468321, 25.1880932)",
+    "size": "(0.387229919, 0.314825058, 0.386695862)"
+  },
+  {
+    "original": "GlowFungus_020_V6_Mint",
+    "replacement": "GlowFungus_020_V2_Mint",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_03_PRE.prefab",
+    "position": "(22.5663738, 2.54896855, 11.1607418)",
+    "size": "(0.452484131, 0.5999999, 0.4487877)"
+  },
+  {
+    "original": "GlowFungus_064_V1_Cyan",
+    "replacement": "GlowFungus_064_V5_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_10_PRE.prefab",
+    "position": "(-42.7697563, 0.2613178, -17.2497139)",
+    "size": "(0.5484009, 0.536670446, 0.5419159)"
+  },
+  {
+    "original": "GlowFungus_096_V5_Cyan",
+    "replacement": "GlowFungus_096_V6_Cyan",
+    "prefab": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_02a_PRE.prefab",
+    "position": "(-15.6053047, 0.775627255, -16.8021736)",
+    "size": "(0.61479187, 0.4982376, 0.608638763)"
+  },
+  {
+    "original": "GlowFungus_050_V1_Mint",
+    "replacement": "GlowFungus_050_V2_Mint",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_03_PRE.prefab",
+    "position": "(24.5074654, 2.78676581, -21.1783276)",
+    "size": "(0.47725296, 0.6945319, 0.468521118)"
+  },
+  {
+    "original": "GlowFungus_078_V1_IceBlue",
+    "replacement": "GlowFungus_078_V5_IceBlue",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_10_PRE.prefab",
+    "position": "(41.9087639, 0.542228162, 13.841116)",
+    "size": "(0.8162689, 1.12441087, 0.8910179)"
+  },
+  {
+    "original": "GlowFungus_082_V5_Cyan",
+    "replacement": "GlowFungus_082_V6_Cyan",
+    "prefab": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_02a_PRE.prefab",
+    "position": "(-11.4141169, 0.196815819, 40.2142029)",
+    "size": "(0.3953495, 0.443563521, 0.465644836)"
+  },
+  {
+    "original": "GlowFungus_083_V6_Cyan",
+    "replacement": "GlowFungus_083_V2_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_03_PRE.prefab",
+    "position": "(19.3824673, 0.3927035, -40.8293037)",
+    "size": "(0.633167267, 0.834500551, 0.636901855)"
+  },
+  {
+    "original": "GlowFungus_098_V7_IceBlue",
+    "replacement": "GlowFungus_098_V5_IceBlue",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_10_PRE.prefab",
+    "position": "(-22.1710415, 0.4222202, -36.61287)",
+    "size": "(0.91645813, 0.8944404, 0.912941)"
+  },
+  {
+    "original": "GlowFungus_100_V2_Mint",
+    "replacement": "GlowFungus_100_V6_Mint",
+    "prefab": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_02a_PRE.prefab",
+    "position": "(26.1571522, 0.1613179, -3.72623324)",
+    "size": "(0.448204041, 0.372623384, 0.460419178)"
+  },
+  {
+    "original": "GlowFungus_086_V2_Cyan",
+    "replacement": "GlowFungus_086_V2_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_03_PRE.prefab",
+    "position": "(24.7407379, 0.44612965, 27.1723747)",
+    "size": "(0.636512756, 0.9409381, 0.6482277)"
+  },
+  {
+    "original": "GlowFungus_045_V3_Cyan",
+    "replacement": "GlowFungus_045_V5_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_10_PRE.prefab",
+    "position": "(8.2895155, 0.251101017, -30.0404224)",
+    "size": "(0.5596237, 0.5504061, 0.563762665)"
+  },
+  {
+    "original": "GlowFungus_001_V1_Cyan",
+    "replacement": "GlowFungus_001_V6_Cyan",
+    "prefab": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_02a_PRE.prefab",
+    "position": "(-15.8254013, 0.812223554, 11.094656)",
+    "size": "(0.6290903, 0.5489664, 0.6681709)"
+  },
+  {
+    "original": "GlowFungus_007_V7_IceBlue",
+    "replacement": "GlowFungus_007_V2_IceBlue",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_03_PRE.prefab",
+    "position": "(-27.404623, 1.99836183, -21.9348717)",
+    "size": "(0.3989601, 0.51677084, 0.398731232)"
+  },
+  {
+    "original": "GlowFungus_087_V3_IceBlue",
+    "replacement": "GlowFungus_087_V5_IceBlue",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_10_PRE.prefab",
+    "position": "(41.64624, 0.532598257, -29.1376534)",
+    "size": "(0.9959183, 1.05172729, 1.03103638)"
+  },
+  {
+    "original": "GlowFungus_059_V3_Mint",
+    "replacement": "GlowFungus_059_V6_Mint",
+    "prefab": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_02a_PRE.prefab",
+    "position": "(-34.1141739, 0.7555753, 28.1758938)",
+    "size": "(0.93964386, 0.911367655, 0.790039063)"
+  },
+  {
+    "original": "GlowFungus_067_V4_IceBlue",
+    "replacement": "GlowFungus_067_V2_IceBlue",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_03_PRE.prefab",
+    "position": "(36.8944855, 0.464283735, -15.8234882)",
+    "size": "(0.6415634, 0.9546282, 0.6286478)"
+  },
+  {
+    "original": "GlowFungus_025_V4_Cyan",
+    "replacement": "GlowFungus_025_V5_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_10_PRE.prefab",
+    "position": "(27.5385342, 0.407585055, 38.979538)",
+    "size": "(0.664775848, 0.8651701, 0.6049957)"
+  },
+  {
+    "original": "GlowFungus_060_V4_Mint",
+    "replacement": "GlowFungus_060_V6_Mint",
+    "prefab": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_02a_PRE.prefab",
+    "position": "(9.517115, 0.19400318, -4.363954)",
+    "size": "(0.5316181, 0.4355291, 0.5375614)"
+  },
+  {
+    "original": "GlowFungus_026_V5_Cyan",
+    "replacement": "GlowFungus_026_V2_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_03_PRE.prefab",
+    "position": "(28.086956, 1.04700708, -31.376461)",
+    "size": "(0.7029114, 0.910543442, 0.7021904)"
+  },
+  {
+    "original": "GlowFungus_019_V5_Mint",
+    "replacement": "GlowFungus_019_V5_Mint",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_10_PRE.prefab",
+    "position": "(-21.4947128, 0.484877974, 42.92932)",
+    "size": "(0.8388634, 0.964488864, 0.885421753)"
+  },
+  {
+    "original": "GlowFungus_080_V3_Mint",
+    "replacement": "GlowFungus_080_V6_Mint",
+    "prefab": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_02a_PRE.prefab",
+    "position": "(-11.3148069, 0.258164734, -35.6618462)",
+    "size": "(0.559947968, 0.5663295, 0.4604416)"
+  },
+  {
+    "original": "GlowFungus_040_V5_Mint",
+    "replacement": "GlowFungus_040_V2_Mint",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_03_PRE.prefab",
+    "position": "(-4.25234127, 0.275000036, -11.0341835)",
+    "size": "(0.366004, 0.6, 0.3755951)"
+  },
+  {
+    "original": "GlowFungus_063_V7_Cyan",
+    "replacement": "GlowFungus_063_V5_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_10_PRE.prefab",
+    "position": "(-33.2093277, 0.7658019, 16.5274181)",
+    "size": "(0.6370926, 0.7861619, 0.5864792)"
+  },
+  {
+    "original": "GlowFungus_024_V3_Cyan",
+    "replacement": "GlowFungus_024_V6_Cyan",
+    "prefab": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_02a_PRE.prefab",
+    "position": "(32.36566, 0.373631746, 21.2934227)",
+    "size": "(0.7012787, 0.5680305, 0.692791)"
+  },
+  {
+    "original": "GlowFungus_069_V6_Mint",
+    "replacement": "GlowFungus_069_V2_Mint",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_03_PRE.prefab",
+    "position": "(-26.4139957, 4.3799, 34.7442551)",
+    "size": "(0.532562256, 0.7704487, 0.5413971)"
+  },
+  {
+    "original": "GlowFungus_057_V1_IceBlue",
+    "replacement": "GlowFungus_057_V5_IceBlue",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_10_PRE.prefab",
+    "position": "(42.4732437, 0.3935663, 23.0243664)",
+    "size": "(0.66267395, 0.812144637, 0.7082062)"
+  },
+  {
+    "original": "GlowFungus_056_V7_Cyan",
+    "replacement": "GlowFungus_056_V6_Cyan",
+    "prefab": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_02a_PRE.prefab",
+    "position": "(16.4352036, 2.49198413, -24.83679)",
+    "size": "(0.5187988, 0.444105148, 0.5447197)"
+  },
+  {
+    "original": "GlowFungus_042_V7_Cyan",
+    "replacement": "GlowFungus_042_V2_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_03_PRE.prefab",
+    "position": "(-28.22905, 0.6270193, -9.113917)",
+    "size": "(0.510376, 0.873795748, 0.494827271)"
+  },
+  {
+    "original": "GlowFungus_071_V1_Cyan",
+    "replacement": "GlowFungus_071_V5_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_10_PRE.prefab",
+    "position": "(-38.08542, 0.454714984, 36.21022)",
+    "size": "(0.9272156, 0.9496993, 0.8943405)"
+  },
+  {
+    "original": "GlowFungus_062_V6_Cyan",
+    "replacement": "GlowFungus_062_V6_Cyan",
+    "prefab": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_02a_PRE.prefab",
+    "position": "(42.24808, 0.218905285, 3.29439163)",
+    "size": "(0.560951233, 0.458312273, 0.565055847)"
+  },
+  {
+    "original": "GlowFungus_073_V3_Cyan",
+    "replacement": "GlowFungus_073_V2_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_03_PRE.prefab",
+    "position": "(12.8507013, 0.522384465, -36.7851219)",
+    "size": "(0.8106594, 1.09465313, 0.81842804)"
+  },
+  {
+    "original": "GlowFungus_061_V5_Cyan",
+    "replacement": "GlowFungus_061_V5_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_10_PRE.prefab",
+    "position": "(23.1216927, 0.5647195, 3.2401247)",
+    "size": "(0.729248047, 1.04851234, 0.802070141)"
+  },
+  {
+    "original": "GlowFungus_072_V2_Cyan",
+    "replacement": "GlowFungus_072_V6_Cyan",
+    "prefab": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_02a_PRE.prefab",
+    "position": "(25.1197929, 0.3803651, -13.6856928)",
+    "size": "(0.4160614, 0.360757172, 0.373662949)"
+  },
+  {
+    "original": "GlowFungus_039_V4_Mint",
+    "replacement": "GlowFungus_039_V2_Mint",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_03_PRE.prefab",
+    "position": "(32.91999, 0.316918284, 33.57842)",
+    "size": "(0.5169983, 0.6838365, 0.520385742)"
+  },
+  {
+    "original": "GlowFungus_021_V7_Cyan",
+    "replacement": "GlowFungus_021_V5_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_10_PRE.prefab",
+    "position": "(22.47593, 2.45574784, 18.3225441)",
+    "size": "(0.7620964, 0.871252537, 0.713604)"
+  },
+  {
+    "original": "GlowFungus_048_V6_IceBlue",
+    "replacement": "GlowFungus_048_V6_IceBlue",
+    "prefab": "Assets/EmaceArt/Swamp_Nature/Prefabs/Fungus/EA_Swamp_Fungus_02a_PRE.prefab",
+    "position": "(-18.7143383, 0.63072, 17.4914417)",
+    "size": "(0.575305939, 0.6, 0.6599884)"
+  },
+  {
+    "original": "GlowFungus_010_V3_Mint",
+    "replacement": "GlowFungus_010_V2_Mint",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_03_PRE.prefab",
+    "position": "(29.515377, 0.5109653, -39.99924)",
+    "size": "(0.639316559, 1.07192636, 0.657089233)"
+  },
+  {
+    "original": "GlowFungus_022_V1_Cyan",
+    "replacement": "GlowFungus_022_V5_Cyan",
+    "prefab": "Assets/EmaceArt/Low Poly Nature Project - Forest Meadows/Prefabs/Env/Mushroom/EA01_Env_Mushroom_10_PRE.prefab",
+    "position": "(1.06751525, 0.231397331, -20.6053753)",
+    "size": "(0.5156007, 0.512794554, 0.5229683)"
+  }
+]

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17375c8361119748a9c93cebfcf842c, type: 3}
+  m_Name: TitanStatusSO_Phase02
+  m_EditorClassIdentifier: Assembly-CSharp::TitanStatusSO
+  _maxHp: 5000
+  _initialAttribute: 0
+  _actionSpeedMultiplier: 1.25
+  _maxGroggyGauge: 600
+  _oppositeAttributeGroggyMultiplier: 1
+  _sameAttributeGroggyMultiplier: 0.5
+  _groggyDuration: 5
+  _groggyDamageMultiplier: 2
+  _maxLightStack: 6
+  _lightStackDeclineTime: 8
+  _lightStackDeclineInterval: 2
+  _moveSpeed: 12
+  _chaseMaxPredictionTime: 1
+  _chaseFullPredictionDistance: 8
+  _turnAngleThreshold: 60
+  _turnSpeed: 120
+  _maxTurnPredictionTime: 1
+  _turnAroundAngleThreshold: 135
+  _turnAroundSpeed: 180
+  _attackPower: 15
+  _chasingRange: 3

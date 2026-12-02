@@ -1,0 +1,1 @@
+For the terrain to work in the latest (2019) version of Unity you have to install a "terrain tool" from Package Manager. Then just enter the materials section and click "Create", choose Terrain>Diffuse.

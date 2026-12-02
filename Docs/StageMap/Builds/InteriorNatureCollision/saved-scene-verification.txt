@@ -1,0 +1,1 @@
+PASS: saved C scene independently reloaded; six trunk MeshColliders and Not Walkable modifiers; ten existing rock colliders; dedicated NavMesh reference; active scene preserved.

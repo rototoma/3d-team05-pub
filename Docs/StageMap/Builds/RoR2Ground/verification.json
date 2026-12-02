@@ -1,0 +1,12 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "material": "Assets/06.Materials/StageMap/RoR2Ground/C_RoR2Ground.mat",
+  "shader": "Team05/StageMap/RoR2InspiredGround",
+  "protectedFiles": 413,
+  "changedExistingFiles": [],
+  "sceneComponentsPreserved": true,
+  "shaderErrors": [],
+  "grassNewColliders": 0,
+  "applied": true,
+  "passed": true
+}

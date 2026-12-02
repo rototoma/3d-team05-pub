@@ -1,0 +1,29 @@
+{
+  "scenery": [
+    {
+      "zone": "North_RootArches",
+      "props": 3
+    },
+    {
+      "zone": "East_StoneRidge",
+      "props": 5
+    },
+    {
+      "zone": "South_LeafyGrove",
+      "props": 8
+    },
+    {
+      "zone": "West_FallenTimber",
+      "props": 8
+    }
+  ],
+  "minimumOutsideClearance": 2.73868585,
+  "addedColliders": 0,
+  "navigationExcluded": true,
+  "connectedAnchorPaths": 21,
+  "shaderErrors": [],
+  "rendererCount": 30,
+  "innerTreeColliders": 6,
+  "existingBoundaryColliders": 8,
+  "blockedBoundaryFaces": 8
+}

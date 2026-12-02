@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbf2d7cc47ecf9f418a00f2451e42dbf, type: 3}
+  m_Name: PlayerVoiceLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::SoundLibrarySO
+  _sounds:
+  - _key: PlayerHa
+    _clips:
+    - {fileID: 8300000, guid: 7907f2f7709a35a4b8a0e2623f555be0, type: 3}
+    - {fileID: 8300000, guid: a6ff40a56770631408226696f95d50f8, type: 3}
+    _volume: 0.3
+  - _key: PlayerHup
+    _clips:
+    - {fileID: 8300000, guid: 4d91ce341de211b47be60e548a95397c, type: 3}
+    - {fileID: 8300000, guid: ade68bd6777bd9e41aa97922f5c0886d, type: 3}
+    _volume: 0.3
+  - _key: PlayerHuk
+    _clips:
+    - {fileID: 8300000, guid: 5c99872841d7c2a45838faae01724259, type: 3}
+    - {fileID: 8300000, guid: 75c3259bfe9bb754884980d244aeb7e6, type: 3}
+    _volume: 0.34
+  - _key: PlayerHumha
+    _clips:
+    - {fileID: 8300000, guid: d97774fcd9b494a42a2dd462998203c3, type: 3}
+    - {fileID: 8300000, guid: 0fc94582ec5950c42bd873afe49a2dee, type: 3}
+    _volume: 0.3
+  - _key: PlayerEk
+    _clips:
+    - {fileID: 8300000, guid: e5c3dc8830fcd8143972b33576e6848e, type: 3}
+    - {fileID: 8300000, guid: 0feff9b07abbdd64b917049895fb8c66, type: 3}
+    _volume: 0.1
+  - _key: PlayerDie
+    _clips:
+    - {fileID: 8300000, guid: 1213023d569260b479e3f789158c7d0a, type: 3}
+    _volume: 0.4
+  - _key: PlayerHumhaSlow
+    _clips:
+    - {fileID: 8300000, guid: 88948e6f6afd26542a942b7ec204fb22, type: 3}
+    - {fileID: 8300000, guid: f479a41867d8dcd479f55cef51fc6caf, type: 3}
+    _volume: 0.15

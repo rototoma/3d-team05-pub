@@ -1,0 +1,130 @@
+{
+  "ramps": 12,
+  "bridges": 2,
+  "boundarySegments": 8,
+  "failed": 0,
+  "results": [
+    {
+      "id": "P1",
+      "direction": "East",
+      "climbed": true,
+      "descended": true
+    },
+    {
+      "id": "P1",
+      "direction": "North",
+      "climbed": true,
+      "descended": true
+    },
+    {
+      "id": "P2",
+      "direction": "West",
+      "climbed": true,
+      "descended": true
+    },
+    {
+      "id": "P2",
+      "direction": "North",
+      "climbed": true,
+      "descended": true
+    },
+    {
+      "id": "P3",
+      "direction": "East",
+      "climbed": true,
+      "descended": true
+    },
+    {
+      "id": "P3",
+      "direction": "North",
+      "climbed": true,
+      "descended": true
+    },
+    {
+      "id": "P4",
+      "direction": "West",
+      "climbed": true,
+      "descended": true
+    },
+    {
+      "id": "P4",
+      "direction": "North",
+      "climbed": true,
+      "descended": true
+    },
+    {
+      "id": "P5",
+      "direction": "East",
+      "climbed": true,
+      "descended": true
+    },
+    {
+      "id": "P5",
+      "direction": "South",
+      "climbed": true,
+      "descended": true
+    },
+    {
+      "id": "P6",
+      "direction": "West",
+      "climbed": true,
+      "descended": true
+    },
+    {
+      "id": "P6",
+      "direction": "South",
+      "climbed": true,
+      "descended": true
+    },
+    {
+      "bridge": "West",
+      "crossed": true,
+      "lowestY": -0.131156087
+    },
+    {
+      "bridge": "East",
+      "crossed": true,
+      "lowestY": -0.131156087
+    },
+    {
+      "boundary": 0,
+      "blocked": true,
+      "distance": -0.6800003
+    },
+    {
+      "boundary": 1,
+      "blocked": true,
+      "distance": -0.6799979
+    },
+    {
+      "boundary": 2,
+      "blocked": true,
+      "distance": -0.6800003
+    },
+    {
+      "boundary": 3,
+      "blocked": true,
+      "distance": -0.6799979
+    },
+    {
+      "boundary": 4,
+      "blocked": true,
+      "distance": -0.6800003
+    },
+    {
+      "boundary": 5,
+      "blocked": true,
+      "distance": -0.6799979
+    },
+    {
+      "boundary": 6,
+      "blocked": true,
+      "distance": -0.6800003
+    },
+    {
+      "boundary": 7,
+      "blocked": true,
+      "distance": -0.6799979
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "interiorTrees": 6,
+  "interiorRocks": 10,
+  "checks": [
+    {
+      "target": "InnerEdgeTree_0",
+      "colliders": 1,
+      "sideRayHits": 4,
+      "characterMovementBlocked": true,
+      "addedTrunk": true
+    },
+    {
+      "target": "InnerEdgeTree_1",
+      "colliders": 1,
+      "sideRayHits": 4,
+      "characterMovementBlocked": true,
+      "addedTrunk": true
+    },
+    {
+      "target": "InnerEdgeTree_2",
+      "colliders": 1,
+      "sideRayHits": 4,
+      "characterMovementBlocked": true,
+      "addedTrunk": true
+    },
+    {
+      "target": "InnerEdgeTree_3",
+      "colliders": 1,
+      "sideRayHits": 4,
+      "characterMovementBlocked": true,
+      "addedTrunk": true
+    },
+    {
+      "target": "InnerEdgeTree_4",
+      "colliders": 1,
+      "sideRayHits": 4,
+      "characterMovementBlocked": true,
+      "addedTrunk": true
+    },
+    {
+      "target": "InnerEdgeTree_5",
+      "colliders": 1,
+      "sideRayHits": 4,
+      "characterMovementBlocked": true,
+      "addedTrunk": true
+    },
+    {
+      "target": "CoverRock_1",
+      "colliders": 1,
+      "sideRayHits": 4,
+      "characterMovementBlocked": true,
+      "addedTrunk": false
+    },
+    {
+      "target": "CoverRock_2",
+      "colliders": 1,
+      "sideRayHits": 4,
+      "characterMovementBlocked": true,
+      "addedTrunk": false
+    },
+    {
+      "target": "CoverRock_3",
+      "colliders": 1,
+      "sideRayHits": 4,
+      "characterMovementBlocked": true,
+      "addedTrunk": false
+    },
+    {
+      "target": "CoverRock_4",
+      "colliders": 1,
+      "sideRayHits": 4,
+      "characterMovementBlocked": true,
+      "addedTrunk": false
+    },
+    {
+      "target": "RockObstacle_01",
+      "colliders": 1,
+      "sideRayHits": 4,
+      "characterMovementBlocked": true,
+      "addedTrunk": false
+    },
+    {
+      "target": "RockObstacle_02",
+      "colliders": 1,
+      "sideRayHits": 4,
+      "characterMovementBlocked": true,
+      "addedTrunk": false
+    },
+    {
+      "target": "RockObstacle_03",
+      "colliders": 1,
+      "sideRayHits": 4,
+      "characterMovementBlocked": true,
+      "addedTrunk": false
+    },
+    {
+      "target": "RockObstacle_04",
+      "colliders": 1,
+      "sideRayHits": 4,
+      "characterMovementBlocked": true,
+      "addedTrunk": false
+    },
+    {
+      "target": "RockObstacle_05",
+      "colliders": 1,
+      "sideRayHits": 4,
+      "characterMovementBlocked": true,
+      "addedTrunk": false
+    },
+    {
+      "target": "RockObstacle_06",
+      "colliders": 1,
+      "sideRayHits": 4,
+      "characterMovementBlocked": true,
+      "addedTrunk": false
+    }
+  ],
+  "connectedAnchorPaths": 21,
+  "navMesh": "Assets/11.DataTables/StageMap/SleepingWoods/NavMesh-SleepingWoods-C-NatureCollision.asset",
+  "originalPrefabAssetsUnchanged": true
+}

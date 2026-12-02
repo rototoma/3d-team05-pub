@@ -1,0 +1,33 @@
+#!/bin/sh
+. "$(dirname "$0")/_/husky.sh"
+
+## husky task runner examples -------------------
+## Note : for local installation use 'dotnet' prefix. e.g. 'dotnet husky'
+
+## run all tasks
+#husky run
+
+### run all tasks with group: 'group-name'
+#husky run --group group-name
+
+## run task with name: 'task-name'
+#husky run --name task-name
+
+## pass hook arguments to task
+#husky run --args "$1" "$2"
+
+## or put your custom commands -------------------
+#echo 'Husky.Net is awesome!'
+
+# 솔루션 파일 선택: slnx 우선, 없으면 sln 사용
+if [ -f "3d-team05.sln" ]; then
+    SOLUTION="3d-team05.sln"
+elif [ -f "3d-team05.slnx" ]; then
+    SOLUTION="3d-team05.slnx"
+else
+    echo "솔루션 파일(3d-team05.slnx 또는 3d-team05.sln)을 찾을 수 없습니다."
+    echo "Unity에서 Assets > Open C# Project로 솔루션을 생성해 주세요."
+    exit 1
+fi
+
+dotnet format "$SOLUTION" --verify-no-changes --severity warn --include Assets/02.Scripts/

@@ -1,0 +1,50 @@
+[
+  {
+    "index": 0,
+    "source": "EA_Swamp_Vine_01a_PRE",
+    "size": "(2.15234375, 4.04163837, 6.076172)",
+    "meshes": [
+      "EA_Swamp_Liana_01a"
+    ]
+  },
+  {
+    "index": 1,
+    "source": "EA_Swamp_Vine_01c_PRE",
+    "size": "(1.21875, 2.00362968, 3.04101563)",
+    "meshes": [
+      "EA_Swamp_Liana_01c"
+    ]
+  },
+  {
+    "index": 2,
+    "source": "EA_Swamp_Vine_03a_PRE",
+    "size": "(0.40625, 1.73908567, 0.42578125)",
+    "meshes": [
+      "EA_Swamp_Liana_03a"
+    ]
+  },
+  {
+    "index": 3,
+    "source": "EA_Swamp_Vine_04a_PRE",
+    "size": "(0.298828125, 2.13607287, 0.384765625)",
+    "meshes": [
+      "EA_Swamp_Liana_04a"
+    ]
+  },
+  {
+    "index": 4,
+    "source": "EA_Swamp_Vine_05a_PRE",
+    "size": "(0.7246094, 2.67333221, 0.6035156)",
+    "meshes": [
+      "EA_Swamp_Liana_05a"
+    ]
+  },
+  {
+    "index": 5,
+    "source": "EA_Swamp_Vine_05d_PRE",
+    "size": "(0.451171875, 3.66935277, 0.8808594)",
+    "meshes": [
+      "EA_Swamp_Liana_05d"
+    ]
+  }
+]

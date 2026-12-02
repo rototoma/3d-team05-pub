@@ -1,0 +1,49 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "backup": "Temp/StageMap/InteriorNatureCollision/before-20261116-041701-729.unity",
+  "added": [
+    {
+      "tree": "InnerEdgeTree_0",
+      "mesh": "Assets/05.Models/StageMap/InteriorNatureCollision/InnerEdgeTree_0_TrunkCollision.asset",
+      "triangles": 490,
+      "originalTriangles": 846
+    },
+    {
+      "tree": "InnerEdgeTree_1",
+      "mesh": "Assets/05.Models/StageMap/InteriorNatureCollision/InnerEdgeTree_1_TrunkCollision.asset",
+      "triangles": 934,
+      "originalTriangles": 4304
+    },
+    {
+      "tree": "InnerEdgeTree_2",
+      "mesh": "Assets/05.Models/StageMap/InteriorNatureCollision/InnerEdgeTree_2_TrunkCollision.asset",
+      "triangles": 7785,
+      "originalTriangles": 11347
+    },
+    {
+      "tree": "InnerEdgeTree_3",
+      "mesh": "Assets/05.Models/StageMap/InteriorNatureCollision/InnerEdgeTree_3_TrunkCollision.asset",
+      "triangles": 2194,
+      "originalTriangles": 2834
+    },
+    {
+      "tree": "InnerEdgeTree_4",
+      "mesh": "Assets/05.Models/StageMap/InteriorNatureCollision/InnerEdgeTree_4_TrunkCollision.asset",
+      "triangles": 3031,
+      "originalTriangles": 4003
+    },
+    {
+      "tree": "InnerEdgeTree_5",
+      "mesh": "Assets/05.Models/StageMap/InteriorNatureCollision/InnerEdgeTree_5_TrunkCollision.asset",
+      "triangles": 490,
+      "originalTriangles": 846
+    }
+  ],
+  "originalNavMesh": "Assets/11.DataTables/StageMap/SleepingWoods/NavMesh-SleepingWoods-C-Playable.asset",
+  "originalNavHash": "12-CC-A4-9F-52-CC-37-05-24-74-58-FF-20-4F-AA-10-26-04-49-18-A8-6C-7E-91-19-70-6D-78-E8-B0-F0-D1",
+  "newNavMesh": "Assets/11.DataTables/StageMap/SleepingWoods/NavMesh-SleepingWoods-C-NatureCollision.asset",
+  "protectedComponents": 1176,
+  "protectedTransforms": 1067,
+  "preservedOriginalMeshAssets": 9,
+  "existingRockCollidersPreserved": 10
+}

@@ -1,0 +1,20 @@
+{
+  "mode": "Light",
+  "actionEnabled": true,
+  "shiftBinding": [
+    "<Keyboard>/shift"
+  ],
+  "resolvedControls": [
+    "/Keyboard/shift",
+    "/C_ModeSwitchVerification/shift"
+  ],
+  "exposure": 0.6,
+  "contrast": 5.0,
+  "saturation": 15.0,
+  "colorFilter": "RGBA(1, 0.97, 0.88, 1)",
+  "bloom": 0.9,
+  "vignette": 0.1,
+  "timeScale": 1.0,
+  "priority": 20.0,
+  "weight": 1.0
+}

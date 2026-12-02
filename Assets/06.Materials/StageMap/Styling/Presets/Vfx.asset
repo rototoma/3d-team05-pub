@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc0c530bacb48d5469b2b7e1a1780181, type: 3}
+  m_Name: Vfx
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::Team05.StageMap.Editor.StageStylePreset
+  _role: 5
+  _colorPolicyVersion: 2
+  _shadowBrightness: 0.55
+  _lightBrightness: 1
+  _shadeThreshold: 0.18
+  _shadeSoftness: 0.09
+  _midtone: 0.52
+  _ambientStrength: 0.32
+  _rimStrength: 0.065
+  _rimPower: 5
+  _emissionBoost: 0
+  _preserveSourceEmission: 1
+  _vfxTint: {r: 1, g: 1, b: 1, a: 1}
+  _vfxBrightness: 1.25
+  _vfxSaturation: 0.9
+  _vfxStyleStrength: 1
+  _vfxBands: 3
+  _vfxEdgeThreshold: 0.16
+  _vfxEdgeSoftness: 0.025
+  _vfxGlow: 0.08
+  _vfxRingWidth: 0.035
+  _vfxPulse: 0.16

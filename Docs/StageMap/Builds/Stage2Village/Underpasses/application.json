@@ -1,0 +1,116 @@
+{
+  "removedSolidHouseBoxes": 7,
+  "exactGeometryColliders": 14,
+  "terrainUnchanged": false,
+  "existingSourceAssetsUnchanged": true,
+  "houses": [
+    {
+      "Name": "H1_West_MossRoof",
+      "Raise": 3.10000038,
+      "DeckY": 5.45000029,
+      "MaxGround": 2.20000029,
+      "MinimumClearance": 2.8,
+      "Center": [
+        -35.0,
+        10.000001
+      ],
+      "Size": [
+        11.2000046,
+        7.59999847
+      ]
+    },
+    {
+      "Name": "H2_SouthWest_WarmWood",
+      "Raise": 2.237804,
+      "DeckY": 4.687804,
+      "MaxGround": 1.437804,
+      "MinimumClearance": 2.8,
+      "Center": [
+        -40.1632,
+        -29.5317726
+      ],
+      "Size": [
+        11.5828323,
+        9.836472
+      ]
+    },
+    {
+      "Name": "H3_SouthEast_Weathered",
+      "Raise": 3.2,
+      "DeckY": 5.85000038,
+      "MaxGround": 2.60000014,
+      "MinimumClearance": 2.8,
+      "Center": [
+        36.85968,
+        -28.1868134
+      ],
+      "Size": [
+        11.4170685,
+        7.945053
+      ]
+    },
+    {
+      "Name": "H4_East_MossRoof",
+      "Raise": 2.65000033,
+      "DeckY": 5.65000057,
+      "MaxGround": 2.40000033,
+      "MinimumClearance": 2.8,
+      "Center": [
+        36.0,
+        9.000002
+      ],
+      "Size": [
+        11.7197418,
+        8.447201
+      ]
+    },
+    {
+      "Name": "H5_NorthWest_Dock",
+      "Raise": 2.56987929,
+      "DeckY": 3.26987934,
+      "MaxGround": 0.0198792052,
+      "MinimumClearance": 2.80000019,
+      "Center": [
+        -32.75312,
+        33.88253
+      ],
+      "Size": [
+        10.7156525,
+        13.5128937
+      ]
+    },
+    {
+      "Name": "H6_NorthEast_Weathered",
+      "Raise": 2.54253817,
+      "DeckY": 3.29253817,
+      "MaxGround": 0.04253817,
+      "MinimumClearance": 2.8,
+      "Center": [
+        30.0,
+        35.0
+      ],
+      "Size": [
+        12.1774979,
+        13.061203
+      ]
+    },
+    {
+      "Name": "H7_South_Entry_Hut",
+      "Raise": 2.54349732,
+      "DeckY": 3.29349732,
+      "MaxGround": 0.04349724,
+      "MinimumClearance": 2.80000019,
+      "Center": [
+        -18.0,
+        -39.0
+      ],
+      "Size": [
+        8.661804,
+        11.4704132
+      ]
+    }
+  ],
+  "terrainSourceAssetUnchanged": true,
+  "raisedTerrainVertices": 10664,
+  "terrainBlendDistance": 7
+}

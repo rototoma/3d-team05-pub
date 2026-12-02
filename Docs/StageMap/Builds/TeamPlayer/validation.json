@@ -1,0 +1,18 @@
+{
+  "scene": "Assets/01.Scenes/Test_Stage_Scenes/Test_Stage_Map_C.unity",
+  "movingDummyRemoved": true,
+  "activePreviewRigs": 0,
+  "player": "Player",
+  "playerPosition": "(0, 0.08, -30)",
+  "tag": "Player",
+  "playerControllerEnabled": true,
+  "teamMovementEnabled": true,
+  "humanoidAnimator": true,
+  "animatorController": "Assets/07.Animations/Player/PlayerAC.controller",
+  "cameraTargetAssigned": true,
+  "managerTargetAssigned": true,
+  "existingWorldAndPlayerComponentsUnchanged": true,
+  "changedExistingAssetFiles": [],
+  "materialTestCubeAndCapsuleRetained": true,
+  "saved": true
+}

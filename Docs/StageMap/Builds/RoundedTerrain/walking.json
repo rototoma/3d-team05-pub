@@ -1,0 +1,192 @@
+{
+  "source": "Player",
+  "height": 2.0,
+  "radius": 0.5,
+  "slopeLimit": 52.0,
+  "stepOffset": 0.5,
+  "checks": [
+    {
+      "name": "Ramp_0",
+      "reverse": false,
+      "horizontalError": 0.0,
+      "finalHeight": 2.24638915,
+      "passed": true
+    },
+    {
+      "name": "Ramp_0",
+      "reverse": true,
+      "horizontalError": 0.0,
+      "finalHeight": 0.156378984,
+      "passed": true
+    },
+    {
+      "name": "Ramp_1",
+      "reverse": false,
+      "horizontalError": 0.0,
+      "finalHeight": 2.24474049,
+      "passed": true
+    },
+    {
+      "name": "Ramp_1",
+      "reverse": true,
+      "horizontalError": 0.0,
+      "finalHeight": 0.175662041,
+      "passed": true
+    },
+    {
+      "name": "Ramp_2",
+      "reverse": false,
+      "horizontalError": 0.0,
+      "finalHeight": 2.44130015,
+      "passed": true
+    },
+    {
+      "name": "Ramp_2",
+      "reverse": true,
+      "horizontalError": 4.76837158E-07,
+      "finalHeight": 0.167570114,
+      "passed": true
+    },
+    {
+      "name": "Ramp_3",
+      "reverse": false,
+      "horizontalError": 0.0,
+      "finalHeight": 2.438871,
+      "passed": true
+    },
+    {
+      "name": "Ramp_3",
+      "reverse": true,
+      "horizontalError": 2.38418579E-07,
+      "finalHeight": 0.172181845,
+      "passed": true
+    },
+    {
+      "name": "Ramp_4",
+      "reverse": false,
+      "horizontalError": 0.0,
+      "finalHeight": 2.044936,
+      "passed": true
+    },
+    {
+      "name": "Ramp_4",
+      "reverse": true,
+      "horizontalError": 4.76837158E-07,
+      "finalHeight": 0.154079676,
+      "passed": true
+    },
+    {
+      "name": "Ramp_5",
+      "reverse": false,
+      "horizontalError": 0.0,
+      "finalHeight": 2.04733443,
+      "passed": true
+    },
+    {
+      "name": "Ramp_5",
+      "reverse": true,
+      "horizontalError": 4.76837158E-07,
+      "finalHeight": 0.405908465,
+      "passed": true
+    },
+    {
+      "name": "Ramp_6",
+      "reverse": false,
+      "horizontalError": 0.0,
+      "finalHeight": 2.542843,
+      "passed": true
+    },
+    {
+      "name": "Ramp_6",
+      "reverse": true,
+      "horizontalError": 0.0,
+      "finalHeight": 0.166899681,
+      "passed": true
+    },
+    {
+      "name": "Ramp_7",
+      "reverse": false,
+      "horizontalError": 0.0,
+      "finalHeight": 2.54721451,
+      "passed": true
+    },
+    {
+      "name": "Ramp_7",
+      "reverse": true,
+      "horizontalError": 0.0,
+      "finalHeight": 0.167959929,
+      "passed": true
+    },
+    {
+      "name": "Ramp_8",
+      "reverse": false,
+      "horizontalError": 0.0,
+      "finalHeight": 4.511801,
+      "passed": true
+    },
+    {
+      "name": "Ramp_8",
+      "reverse": true,
+      "horizontalError": 0.0,
+      "finalHeight": 2.30911446,
+      "passed": true
+    },
+    {
+      "name": "Bridge_B1",
+      "reverse": false,
+      "horizontalError": 4.76837158E-07,
+      "finalHeight": 0.07999992,
+      "passed": true
+    },
+    {
+      "name": "Bridge_B1",
+      "reverse": true,
+      "horizontalError": 0.0,
+      "finalHeight": 0.9835097,
+      "passed": true
+    },
+    {
+      "name": "Bridge_B2",
+      "reverse": false,
+      "horizontalError": 4.76837158E-07,
+      "finalHeight": 0.0987529159,
+      "passed": true
+    },
+    {
+      "name": "Bridge_B2",
+      "reverse": true,
+      "horizontalError": 0.0,
+      "finalHeight": 0.3123268,
+      "passed": true
+    },
+    {
+      "name": "Filled_Stream_Between_Bridges",
+      "reverse": false,
+      "horizontalError": 2.38418579E-07,
+      "finalHeight": 0.08019322,
+      "passed": true
+    },
+    {
+      "name": "Filled_Stream_Between_Bridges",
+      "reverse": true,
+      "horizontalError": 0.0,
+      "finalHeight": 0.983124733,
+      "passed": true
+    },
+    {
+      "name": "Filled_Stream_East",
+      "reverse": false,
+      "horizontalError": 2.38418579E-07,
+      "finalHeight": 0.08022973,
+      "passed": true
+    },
+    {
+      "name": "Filled_Stream_East",
+      "reverse": true,
+      "horizontalError": 0.0,
+      "finalHeight": 0.0960366,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

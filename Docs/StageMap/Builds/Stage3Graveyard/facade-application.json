@@ -1,0 +1,181 @@
+{
+  "buildings": 4,
+  "wallSegments": 24,
+  "masonryPanels": 84,
+  "pilasters": 80,
+  "sealedCryptGates": 16,
+  "stairSidePanels": 100,
+  "stairOpenings": 8,
+  "stairOpeningWidth": 9.2,
+  "originalMapsAndSourceAssetsUnchanged": true,
+  "records": [
+    {
+      "terrace": "T1_SouthWest",
+      "angle": 0.0,
+      "spanStart": -9.0,
+      "spanEnd": -4.6,
+      "stairOpening": true
+    },
+    {
+      "terrace": "T1_SouthWest",
+      "angle": 0.0,
+      "spanStart": 4.6,
+      "spanEnd": 9.0,
+      "stairOpening": true
+    },
+    {
+      "terrace": "T1_SouthWest",
+      "angle": 90.0,
+      "spanStart": -11.0,
+      "spanEnd": -4.6,
+      "stairOpening": true
+    },
+    {
+      "terrace": "T1_SouthWest",
+      "angle": 90.0,
+      "spanStart": 4.6,
+      "spanEnd": 11.0,
+      "stairOpening": true
+    },
+    {
+      "terrace": "T1_SouthWest",
+      "angle": 180.0,
+      "spanStart": -9.0,
+      "spanEnd": 9.0,
+      "stairOpening": false
+    },
+    {
+      "terrace": "T1_SouthWest",
+      "angle": 270.0,
+      "spanStart": -11.0,
+      "spanEnd": 11.0,
+      "stairOpening": false
+    },
+    {
+      "terrace": "T2_SouthEast",
+      "angle": 0.0,
+      "spanStart": -9.0,
+      "spanEnd": 9.0,
+      "stairOpening": false
+    },
+    {
+      "terrace": "T2_SouthEast",
+      "angle": 90.0,
+      "spanStart": -11.0,
+      "spanEnd": -4.6,
+      "stairOpening": true
+    },
+    {
+      "terrace": "T2_SouthEast",
+      "angle": 90.0,
+      "spanStart": 4.6,
+      "spanEnd": 11.0,
+      "stairOpening": true
+    },
+    {
+      "terrace": "T2_SouthEast",
+      "angle": 180.0,
+      "spanStart": -9.0,
+      "spanEnd": -4.6,
+      "stairOpening": true
+    },
+    {
+      "terrace": "T2_SouthEast",
+      "angle": 180.0,
+      "spanStart": 4.6,
+      "spanEnd": 9.0,
+      "stairOpening": true
+    },
+    {
+      "terrace": "T2_SouthEast",
+      "angle": 270.0,
+      "spanStart": -11.0,
+      "spanEnd": 11.0,
+      "stairOpening": false
+    },
+    {
+      "terrace": "T3_NorthWest",
+      "angle": 0.0,
+      "spanStart": -9.0,
+      "spanEnd": -4.6,
+      "stairOpening": true
+    },
+    {
+      "terrace": "T3_NorthWest",
+      "angle": 0.0,
+      "spanStart": 4.6,
+      "spanEnd": 9.0,
+      "stairOpening": true
+    },
+    {
+      "terrace": "T3_NorthWest",
+      "angle": 90.0,
+      "spanStart": -11.0,
+      "spanEnd": 11.0,
+      "stairOpening": false
+    },
+    {
+      "terrace": "T3_NorthWest",
+      "angle": 180.0,
+      "spanStart": -9.0,
+      "spanEnd": 9.0,
+      "stairOpening": false
+    },
+    {
+      "terrace": "T3_NorthWest",
+      "angle": 270.0,
+      "spanStart": -11.0,
+      "spanEnd": -4.6,
+      "stairOpening": true
+    },
+    {
+      "terrace": "T3_NorthWest",
+      "angle": 270.0,
+      "spanStart": 4.6,
+      "spanEnd": 11.0,
+      "stairOpening": true
+    },
+    {
+      "terrace": "T4_NorthEast",
+      "angle": 0.0,
+      "spanStart": -9.0,
+      "spanEnd": 9.0,
+      "stairOpening": false
+    },
+    {
+      "terrace": "T4_NorthEast",
+      "angle": 90.0,
+      "spanStart": -11.0,
+      "spanEnd": 11.0,
+      "stairOpening": false
+    },
+    {
+      "terrace": "T4_NorthEast",
+      "angle": 180.0,
+      "spanStart": -9.0,
+      "spanEnd": -4.6,
+      "stairOpening": true
+    },
+    {
+      "terrace": "T4_NorthEast",
+      "angle": 180.0,
+      "spanStart": 4.6,
+      "spanEnd": 9.0,
+      "stairOpening": true
+    },
+    {
+      "terrace": "T4_NorthEast",
+      "angle": 270.0,
+      "spanStart": -11.0,
+      "spanEnd": -4.6,
+      "stairOpening": true
+    },
+    {
+      "terrace": "T4_NorthEast",
+      "angle": 270.0,
+      "spanStart": 4.6,
+      "spanEnd": 11.0,
+      "stairOpening": true
+    }
+  ]
+}

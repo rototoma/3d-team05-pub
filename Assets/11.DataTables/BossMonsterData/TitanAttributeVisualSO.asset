@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 194f9946042118c40b008445af4accd3, type: 3}
+  m_Name: TitanAttributeVisualSO
+  m_EditorClassIdentifier: Assembly-CSharp::BossAttributeVisualSO
+  _lightMaterial: {fileID: 2100000, guid: 316aed94e74e59c4586bd0fde3ac1bfd, type: 2}
+  _darkMaterial: {fileID: 2100000, guid: d8afbacbc933a7b4ebfb65d5f619eed7, type: 2}

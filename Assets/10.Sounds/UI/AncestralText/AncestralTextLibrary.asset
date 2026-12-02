@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbf2d7cc47ecf9f418a00f2451e42dbf, type: 3}
+  m_Name: AncestralTextLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::SoundLibrarySO
+  _sounds:
+  - _key: AncestralFirstStage
+    _clips:
+    - {fileID: 8300000, guid: 398509807a796334da40d05c8d7b1384, type: 3}
+    _volume: 0.45
+  - _key: AncestralPortalOpened
+    _clips:
+    - {fileID: 8300000, guid: 7cc26cba6491bd64a8d2760214b84067, type: 3}
+    _volume: 0.45
+  - _key: AncestralPlayerDied
+    _clips:
+    - {fileID: 8300000, guid: a230af684266d4d42b1261c9edfe4b50, type: 3}
+    _volume: 0.45
+  - _key: AncestralNewJourney
+    _clips:
+    - {fileID: 8300000, guid: 462394511f920644cb88c38afd5821de, type: 3}
+    _volume: 0.45
+  - _key: AncestralFirstAugment
+    _clips:
+    - {fileID: 8300000, guid: 6acd0dece0fb758498fa5f9921ead2f8, type: 3}
+    _volume: 0.45
+  - _key: AncestralFirstLightStack
+    _clips:
+    - {fileID: 8300000, guid: 175b625f970eec14bb5f2fe1c1877b67, type: 3}
+    _volume: 0.45
+  - _key: AncestralLowHealth
+    _clips:
+    - {fileID: 8300000, guid: 0353a546bb8e53c4aae66594a928eea9, type: 3}
+    _volume: 0.45

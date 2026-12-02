@@ -1,0 +1,400 @@
+{
+  "actualFlatTreadSamples": 294,
+  "controllerTraversals": 48,
+  "sourceController": "Assets/03.Prefabs/Player/Player.prefab",
+  "height": 2.0,
+  "radius": 0.5,
+  "stepOffset": 0.5,
+  "slopeLimit": 52.0,
+  "speed": 4,
+  "gravity": 26,
+  "noJump": true,
+  "spatiallyIsolatedTestGeometry": true,
+  "mapObstacleCollidersIncluded": true,
+  "traversals": [
+    {
+      "terrace": "T1_SouthWest",
+      "angle": 0.0,
+      "lane": -2.5,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.0799560547
+    },
+    {
+      "terrace": "T1_SouthWest",
+      "angle": 0.0,
+      "lane": -2.5,
+      "ascending": false,
+      "distance": 0.033203125,
+      "heightError": 0.0801546
+    },
+    {
+      "terrace": "T1_SouthWest",
+      "angle": 0.0,
+      "lane": 0.0,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.0799560547
+    },
+    {
+      "terrace": "T1_SouthWest",
+      "angle": 0.0,
+      "lane": 0.0,
+      "ascending": false,
+      "distance": 0.033203125,
+      "heightError": 0.08007156
+    },
+    {
+      "terrace": "T1_SouthWest",
+      "angle": 0.0,
+      "lane": 2.5,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.08001709
+    },
+    {
+      "terrace": "T1_SouthWest",
+      "angle": 0.0,
+      "lane": 2.5,
+      "ascending": false,
+      "distance": 0.033203125,
+      "heightError": 0.08014666
+    },
+    {
+      "terrace": "T1_SouthWest",
+      "angle": 90.0,
+      "lane": -2.5,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.08001709
+    },
+    {
+      "terrace": "T1_SouthWest",
+      "angle": 90.0,
+      "lane": -2.5,
+      "ascending": false,
+      "distance": 0.0332032442,
+      "heightError": 0.08000532
+    },
+    {
+      "terrace": "T1_SouthWest",
+      "angle": 90.0,
+      "lane": 0.0,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.0799560547
+    },
+    {
+      "terrace": "T1_SouthWest",
+      "angle": 90.0,
+      "lane": 0.0,
+      "ascending": false,
+      "distance": 0.033203125,
+      "heightError": 0.0800180957
+    },
+    {
+      "terrace": "T1_SouthWest",
+      "angle": 90.0,
+      "lane": 2.5,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.0799560547
+    },
+    {
+      "terrace": "T1_SouthWest",
+      "angle": 90.0,
+      "lane": 2.5,
+      "ascending": false,
+      "distance": 0.0332030058,
+      "heightError": 0.0800517946
+    },
+    {
+      "terrace": "T2_SouthEast",
+      "angle": 180.0,
+      "lane": -2.5,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.08001709
+    },
+    {
+      "terrace": "T2_SouthEast",
+      "angle": 180.0,
+      "lane": -2.5,
+      "ascending": false,
+      "distance": 0.0332033634,
+      "heightError": 0.0788519
+    },
+    {
+      "terrace": "T2_SouthEast",
+      "angle": 180.0,
+      "lane": 0.0,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.0799560547
+    },
+    {
+      "terrace": "T2_SouthEast",
+      "angle": 180.0,
+      "lane": 0.0,
+      "ascending": false,
+      "distance": 0.033203125,
+      "heightError": 0.0793736354
+    },
+    {
+      "terrace": "T2_SouthEast",
+      "angle": 180.0,
+      "lane": 2.5,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.0799560547
+    },
+    {
+      "terrace": "T2_SouthEast",
+      "angle": 180.0,
+      "lane": 2.5,
+      "ascending": false,
+      "distance": 0.0332028866,
+      "heightError": 0.07883743
+    },
+    {
+      "terrace": "T2_SouthEast",
+      "angle": 90.0,
+      "lane": -2.5,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.0799560547
+    },
+    {
+      "terrace": "T2_SouthEast",
+      "angle": 90.0,
+      "lane": -2.5,
+      "ascending": false,
+      "distance": 0.0332032442,
+      "heightError": 0.08006725
+    },
+    {
+      "terrace": "T2_SouthEast",
+      "angle": 90.0,
+      "lane": 0.0,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.08001709
+    },
+    {
+      "terrace": "T2_SouthEast",
+      "angle": 90.0,
+      "lane": 0.0,
+      "ascending": false,
+      "distance": 0.033203125,
+      "heightError": 0.080066286
+    },
+    {
+      "terrace": "T2_SouthEast",
+      "angle": 90.0,
+      "lane": 2.5,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.08001709
+    },
+    {
+      "terrace": "T2_SouthEast",
+      "angle": 90.0,
+      "lane": 2.5,
+      "ascending": false,
+      "distance": 0.0332030058,
+      "heightError": 0.08015658
+    },
+    {
+      "terrace": "T3_NorthWest",
+      "angle": 0.0,
+      "lane": -2.5,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.08001709
+    },
+    {
+      "terrace": "T3_NorthWest",
+      "angle": 0.0,
+      "lane": -2.5,
+      "ascending": false,
+      "distance": 0.033203125,
+      "heightError": 0.0794741
+    },
+    {
+      "terrace": "T3_NorthWest",
+      "angle": 0.0,
+      "lane": 0.0,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.08001709
+    },
+    {
+      "terrace": "T3_NorthWest",
+      "angle": 0.0,
+      "lane": 0.0,
+      "ascending": false,
+      "distance": 0.033203125,
+      "heightError": 0.0799315
+    },
+    {
+      "terrace": "T3_NorthWest",
+      "angle": 0.0,
+      "lane": 2.5,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.08001709
+    },
+    {
+      "terrace": "T3_NorthWest",
+      "angle": 0.0,
+      "lane": 2.5,
+      "ascending": false,
+      "distance": 0.033203125,
+      "heightError": 0.08002976
+    },
+    {
+      "terrace": "T3_NorthWest",
+      "angle": -90.0,
+      "lane": -2.5,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.0799560547
+    },
+    {
+      "terrace": "T3_NorthWest",
+      "angle": -90.0,
+      "lane": -2.5,
+      "ascending": false,
+      "distance": 0.033203125,
+      "heightError": 0.07994071
+    },
+    {
+      "terrace": "T3_NorthWest",
+      "angle": -90.0,
+      "lane": 0.0,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.0799560547
+    },
+    {
+      "terrace": "T3_NorthWest",
+      "angle": -90.0,
+      "lane": 0.0,
+      "ascending": false,
+      "distance": 0.033203125,
+      "heightError": 0.07931911
+    },
+    {
+      "terrace": "T3_NorthWest",
+      "angle": -90.0,
+      "lane": 2.5,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.08001709
+    },
+    {
+      "terrace": "T3_NorthWest",
+      "angle": -90.0,
+      "lane": 2.5,
+      "ascending": false,
+      "distance": 0.033203125,
+      "heightError": 0.0800256953
+    },
+    {
+      "terrace": "T4_NorthEast",
+      "angle": 180.0,
+      "lane": -2.5,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.08000493
+    },
+    {
+      "terrace": "T4_NorthEast",
+      "angle": 180.0,
+      "lane": -2.5,
+      "ascending": false,
+      "distance": 0.0332033634,
+      "heightError": 0.0799516
+    },
+    {
+      "terrace": "T4_NorthEast",
+      "angle": 180.0,
+      "lane": 0.0,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.08000493
+    },
+    {
+      "terrace": "T4_NorthEast",
+      "angle": 180.0,
+      "lane": 0.0,
+      "ascending": false,
+      "distance": 0.033203125,
+      "heightError": 0.079945676
+    },
+    {
+      "terrace": "T4_NorthEast",
+      "angle": 180.0,
+      "lane": 2.5,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.08000517
+    },
+    {
+      "terrace": "T4_NorthEast",
+      "angle": 180.0,
+      "lane": 2.5,
+      "ascending": false,
+      "distance": 0.0332028866,
+      "heightError": 0.07992625
+    },
+    {
+      "terrace": "T4_NorthEast",
+      "angle": -90.0,
+      "lane": -2.5,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.07994366
+    },
+    {
+      "terrace": "T4_NorthEast",
+      "angle": -90.0,
+      "lane": -2.5,
+      "ascending": false,
+      "distance": 0.033203125,
+      "heightError": 0.07988017
+    },
+    {
+      "terrace": "T4_NorthEast",
+      "angle": -90.0,
+      "lane": 0.0,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.08000493
+    },
+    {
+      "terrace": "T4_NorthEast",
+      "angle": -90.0,
+      "lane": 0.0,
+      "ascending": false,
+      "distance": 0.033203125,
+      "heightError": 0.07987733
+    },
+    {
+      "terrace": "T4_NorthEast",
+      "angle": -90.0,
+      "lane": 2.5,
+      "ascending": true,
+      "distance": 0.033203125,
+      "heightError": 0.0799438953
+    },
+    {
+      "terrace": "T4_NorthEast",
+      "angle": -90.0,
+      "lane": 2.5,
+      "ascending": false,
+      "distance": 0.033203125,
+      "heightError": 0.0799288154
+    }
+  ]
+}

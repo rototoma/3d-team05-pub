@@ -1,0 +1,79 @@
+{
+  "blockedAttempts": 8,
+  "controllerHeight": 2.0,
+  "controllerRadius": 0.5,
+  "checks": [
+    {
+      "house": "H1_West_MossRoof",
+      "direction": [
+        -1.0,
+        0.0
+      ],
+      "blocked": true,
+      "remainingOutside": 0.578904152
+    },
+    {
+      "house": "H1_West_MossRoof",
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "blocked": true,
+      "remainingOutside": 0.578904152
+    },
+    {
+      "house": "H1_West_MossRoof",
+      "direction": [
+        0.0,
+        1.0
+      ],
+      "blocked": true,
+      "remainingOutside": 0.5790529
+    },
+    {
+      "house": "H1_West_MossRoof",
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "blocked": true,
+      "remainingOutside": 0.579054832
+    },
+    {
+      "house": "H4_East_MossRoof",
+      "direction": [
+        -1.0,
+        0.0
+      ],
+      "blocked": true,
+      "remainingOutside": 0.579048157
+    },
+    {
+      "house": "H4_East_MossRoof",
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "blocked": true,
+      "remainingOutside": 0.579048157
+    },
+    {
+      "house": "H4_East_MossRoof",
+      "direction": [
+        0.0,
+        1.0
+      ],
+      "blocked": true,
+      "remainingOutside": 0.5790148
+    },
+    {
+      "house": "H4_East_MossRoof",
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "blocked": true,
+      "remainingOutside": 0.5790167
+    }
+  ]
+}

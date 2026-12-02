@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0e32ef180bddbb4ead3e558e7894868, type: 3}
+  m_Name: JumpSlamPatternSO
+  m_EditorClassIdentifier: Assembly-CSharp::JumpSlamPatternSO
+  _minRange: 0
+  _maxRange: 200
+  _coolTime: 10
+  _weight: 1
+  _windUpTime: 2.9583333
+  _recoveryTime: 0.6
+  _damageRate: 1.5
+  _jumpHeight: 0
+  _airTime: 0.85
+  _trackTargetInAir: 0
+  _travelPortion: 0.4
+  _landingRadius: 4
+  _indicatorPrefab: {fileID: 7098296764373244550, guid: e8c52dde86369144da10e969efcfb846, type: 3}
+  _landingVfxPrefab: {fileID: 5170161192923002999, guid: 2426e22c990e1984897e9c9f97b4a6bb, type: 3}
